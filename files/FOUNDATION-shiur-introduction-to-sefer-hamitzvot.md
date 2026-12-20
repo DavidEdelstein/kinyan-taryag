@@ -186,3 +186,23 @@ Torah, l
 'Yisba Torah. And by the Hashem, we should be ṭochet to go mitzvah by mitzvah day by day. And by ṭashem, coming close to ṭakar ṭishpārakhu, through all the learning that we do, and appreciating
 
 every mitzvah as we go through them.
+
+---
+
+## Source verification: the SMaG on shmirah (added 2026-12-20)
+
+David asked that the shiur's central citation be verified against the SMaG's exact words and added here for legitimacy. It checks out in full.
+
+**Source:** Sefer Mitzvos Gadol (SMaG), Rabbi Moshe ben Yaakov of Coucy, **hakdamah to the Mitzvos Aseh** (Positive Commandments, Introduction), text as printed in the Munkatch 1901 edition (via Sefaria, frozen at `files/sources/smag/smag-aseh-introduction.json`).
+
+**The SMaG's exact words:**
+
+> ויש מהמון עם שאומרין מה לנו ולמצות סדר קדשים קל וחומר למצות סדר זרעים ולמצות סדר טהרות ולדברים שאין נוהגין בזמן הזה אל יאמר אדם כן כי המצות אשר צוה אדון העולם יש לידע יסודותיהם אף על פי שאינם צריכין עתה כי על כל המצות נצטוינו ולמדתם אותם ונאמר שמור את כל המצוה אשר אנכי מצוה אתכם וגומר ונאמר ושמרתם מצותי ועשיתם אותם הא למדת שהשמירה והעשייה שני דברים הם כי אין שמירה אלא בלב שנא' כי נעים כי תשמרם בבטנך יכונו יחדו על שפתיך וכן אמרו רבותינו (בת"כ פרשת אמור פ"ט) ושמרתם זו המשנה ועשיתם זו העשייה
+
+**Translation:** "There are some among the masses who say: what have we to do with the mitzvos of Seder Kodashim — and all the more so the mitzvos of Seder Zeraim and Seder Taharos, and things not practiced nowadays? A person must not say this. For the mitzvos that the Master of the world commanded — one must know their foundations, even though they are not needed now. For concerning all the mitzvos we were commanded: 'and you shall learn them' (Devarim 5:1); and it is said, 'Guard the entire mitzvah that I command you…' (Devarim 27:1); and it is said, 'And you shall guard My mitzvos and do them' (Vayikra 22:31). From this you learn that guarding (shmirah) and doing (asiyah) are two different things — for guarding is only in the heart, as it is said, 'For it is pleasant if you guard them within you, established together on your lips' (Mishlei 22:18). And so our Rabbis said (Toras Kohanim, Parshas Emor, perek 9): 'And you shall guard' — this is the Mishnah (learning); 'and do them' — this is the doing."
+
+**Verification notes:**
+- The shiur's paraphrase is accurate in every particular: the hamon ha'am objection (Kodashim, Zeraim, Taharos, non-applicable mitzvos), "yesh leida yesodoseihem af al pi she'einam tzerichim atah," shmirah vs. asiyah as two things, "ein shmirah ela balev," and the Toras Kohanim citation. Nothing overstated.
+- One nuance worth keeping precise: the SMaG's obligation is to know the mitzvos' **yesodos** (foundations) — he is explicit elsewhere in the same hakdamah that his sefer teaches "yesod hamitzvos al pi hakabalah, velo chilukeihem be'orech" (the foundations of the mitzvos according to the received tradition, not their details at length). The claim is knowledge of every mitzvah's foundation, not mastery of every detail — which matches this program's daily unit (be'ur of the mitzvah's shape, not the sugya).
+- The pesukim he anchors on: Devarim 5:1 (velimadtem osam), Devarim 27:1 (shmor es kol hamitzvah), Vayikra 22:31 (ushmartem mitzvosai va'asisem osam — the pasuk behind the program's "tishmaru" shorthand), Mishlei 22:18 (tishmerem bevitnecha), and Toras Kohanim on Emor.
+- **Later authorities quote this passage for exactly this obligation.** Likkutei Sichos vol. 36 quotes it verbatim and identifies the SMaG as the Alter Rebbe's source for the obligation to learn the halachos of mitzvos not practiced nowadays (Shulchan Aruch HaRav, Hilchos Talmud Torah). The Chofetz Chaim likewise brings the SMaG's words in Kuntres Torah Ohr (perek 9) on the obligation to bring all of Torah into one's heart, Kodashim included.
