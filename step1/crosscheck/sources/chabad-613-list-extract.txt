@@ -1,0 +1,19 @@
+# Chabad.org — "What are the 613 Mitzvot? The Full List of the Mitzvot" — extract
+# Source URL: https://www.chabad.org/library/article_cdo/aid/756432/jewish/The-613-Commandments-Mitzvot.htm
+# Fetched: 2026-11-30 via the reading service (page crawl dated 2026-11-30). The raw HTML could
+# not be frozen: chabad.org serves a Cloudflare "Just a moment..." challenge to direct fetches.
+# The full 613-item list was read in full through the reading service; only the items actually
+# quoted in CROSSCHECK.md are reproduced below, verbatim, with their list numbers.
+# The list is ordered by Mishneh Torah (Yad) placement, which is what makes it a placement witness.
+
+17. Not to embarrass others—Leviticus 19:17
+82. To write a Sefer Torah—Deuteronomy 31:19
+83. The king must have a separate Sefer Torah for himself—Deuteronomy 17:18
+124. Not to withhold food, clothing, and sexual relations from your wife—Exodus 21:10
+297. The Levites must not take a portion in the Land—Deuteronomy 18:1
+298. The Levites must not take a share in the spoils of war—Deuteronomy 18:1
+314. The Levites must work in the Temple—Numbers 18:23
+358. A non-Kohen must not eat [certain] sacrificial meats—Exodus 29:33
+381. To make the show bread—Exodus 25:30
+539. Carry out the laws of the order of inheritance—Numbers 27:8
+602. Offer peace terms to the inhabitants of a city while holding siege, and treat them according to the Torah if they accept the terms—Deuteronomy 20:10

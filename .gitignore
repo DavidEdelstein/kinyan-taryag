@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Reassembled locally by step1/sources/join_links.py; stored split in links-parts/
+step1/sources/sefer-hamitzvot-links.json
