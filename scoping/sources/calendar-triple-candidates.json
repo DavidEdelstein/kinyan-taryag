@@ -1,0 +1,442 @@
+[
+ {
+  "start": 8,
+  "parsha": "Bo",
+  "total_words": 381,
+  "mitzvos": [
+   {
+    "n": 8,
+    "title_en": "To not leave from the meat of the Pesach sacrifice",
+    "words": 129
+   },
+   {
+    "n": 9,
+    "title_en": "The commandment of disposing of chamets",
+    "words": 156
+   },
+   {
+    "n": 10,
+    "title_en": "The commandment of eating matsah",
+    "words": 96
+   }
+  ]
+ },
+ {
+  "start": 44,
+  "parsha": "Mishpatim",
+  "total_words": 376,
+  "mitzvos": [
+   {
+    "n": 44,
+    "title_en": "The commandment of redemption of a Hebrew bondwoman",
+    "words": 108
+   },
+   {
+    "n": 45,
+    "title_en": "That the one who acquires the Hebrew bondwoman from the father not sell her",
+    "words": 73
+   },
+   {
+    "n": 46,
+    "title_en": "Not to reduce her flesh, covering and time period",
+    "words": 195
+   }
+  ]
+ },
+ {
+  "start": 79,
+  "parsha": "Mishpatim",
+  "total_words": 498,
+  "mitzvos": [
+   {
+    "n": 79,
+    "title_en": "To not have mercy upon a poor person in his case",
+    "words": 110
+   },
+   {
+    "n": 80,
+    "title_en": "The commandment of removing a burden",
+    "words": 279
+   },
+   {
+    "n": 81,
+    "title_en": "To not tip the judgment of an evildoer",
+    "words": 109
+   }
+  ]
+ },
+ {
+  "start": 108,
+  "parsha": "Ki Sisa",
+  "total_words": 511,
+  "mitzvos": [
+   {
+    "n": 108,
+    "title_en": "To not rub a foreigner (layman) with anointing oil",
+    "words": 249
+   },
+   {
+    "n": 109,
+    "title_en": "To not make [oil] according to the specification of the anointing oil",
+    "words": 106
+   },
+   {
+    "n": 110,
+    "title_en": "To not make [incense] according to the specification of the incense",
+    "words": 156
+   }
+  ]
+ },
+ {
+  "start": 133,
+  "parsha": "Tzav",
+  "total_words": 445,
+  "mitzvos": [
+   {
+    "n": 133,
+    "title_en": "To not extinguish the fire upon the altar",
+    "words": 136
+   },
+   {
+    "n": 134,
+    "title_en": "The commandment of eating the remainders of the meal-offering",
+    "words": 183
+   },
+   {
+    "n": 135,
+    "title_en": "To not make the remainders of the meal-offering chamets (leavened)",
+    "words": 126
+   }
+  ]
+ },
+ {
+  "start": 179,
+  "parsha": "Metzora",
+  "total_words": 464,
+  "mitzvos": [
+   {
+    "n": 179,
+    "title_en": "The commandment of the sacrifice of the zav when he is healed from his discharge",
+    "words": 133
+   },
+   {
+    "n": 180,
+    "title_en": "The commandment of the matter of the impurity of semen, which is impure and renders impure",
+    "words": 265
+   },
+   {
+    "n": 181,
+    "title_en": "The commandment of the matter of the impurity of the menstruant, that is impure and renders impure",
+    "words": 66
+   }
+  ]
+ },
+ {
+  "start": 197,
+  "parsha": "Acharei Mos",
+  "total_words": 278,
+  "mitzvos": [
+   {
+    "n": 197,
+    "title_en": "To not reveal the nakedness of the sister of the father",
+    "words": 100
+   },
+   {
+    "n": 198,
+    "title_en": "The nakedness of the sister of your mother you shall not reveal",
+    "words": 28
+   },
+   {
+    "n": 199,
+    "title_en": "The nakedness of the brother of your father you shall not reveal",
+    "words": 150
+   }
+  ]
+ },
+ {
+  "start": 218,
+  "parsha": "Kedoshim",
+  "total_words": 266,
+  "mitzvos": [
+   {
+    "n": 218,
+    "title_en": "To leave the gleanings in the field",
+    "words": 136
+   },
+   {
+    "n": 219,
+    "title_en": "To not take the sheaves that fall at the time of the harvesting",
+    "words": 49
+   },
+   {
+    "n": 220,
+    "title_en": "The commandment of leaving over the corner of the vineyard",
+    "words": 81
+   }
+  ]
+ },
+ {
+  "start": 254,
+  "parsha": "Kedoshim",
+  "total_words": 664,
+  "mitzvos": [
+   {
+    "n": 254,
+    "title_en": "The commandment of awe for the Temple",
+    "words": 297
+   },
+   {
+    "n": 255,
+    "title_en": "To not do an act of ov",
+    "words": 212
+   },
+   {
+    "n": 256,
+    "title_en": "To not do an act of yida’aoni",
+    "words": 155
+   }
+  ]
+ },
+ {
+  "start": 288,
+  "parsha": "Emor",
+  "total_words": 215,
+  "mitzvos": [
+   {
+    "n": 288,
+    "title_en": "That we not sprinkle blood of an [animal] with a blemish on the altar",
+    "words": 100
+   },
+   {
+    "n": 289,
+    "title_en": "That we not slaughter an [animal with a blemish] for the sake of a sacrifice",
+    "words": 55
+   },
+   {
+    "n": 290,
+    "title_en": "That we not incinerate the entrails of [animals] with blemishes",
+    "words": 60
+   }
+  ]
+ },
+ {
+  "start": 314,
+  "parsha": "Emor",
+  "total_words": 198,
+  "mitzvos": [
+   {
+    "n": 314,
+    "title_en": "The commandment of the additional sacrifice of Yom Kippur",
+    "words": 89
+   },
+   {
+    "n": 315,
+    "title_en": "To not do work on the tenth of Tishrei",
+    "words": 69
+   },
+   {
+    "n": 316,
+    "title_en": "To not eat and drink on Yom Kippur",
+    "words": 40
+   }
+  ]
+ },
+ {
+  "start": 344,
+  "parsha": "Behar",
+  "total_words": 850,
+  "mitzvos": [
+   {
+    "n": 344,
+    "title_en": "That we not make a Hebrew slave perform demeaning work, like the work of a Canaanite (gentile) slave",
+    "words": 495
+   },
+   {
+    "n": 345,
+    "title_en": "That we not sell a Hebrew slave upon the auctioning stone",
+    "words": 123
+   },
+   {
+    "n": 346,
+    "title_en": "To not make a Hebrew slave perform oppressive work",
+    "words": 232
+   }
+  ]
+ },
+ {
+  "start": 369,
+  "parsha": "Nasso",
+  "total_words": 124,
+  "mitzvos": [
+   {
+    "n": 369,
+    "title_en": "That the nazirite not eat damp grapes",
+    "words": 52
+   },
+   {
+    "n": 370,
+    "title_en": "That the nazirite not eat raisins",
+    "words": 43
+   },
+   {
+    "n": 371,
+    "title_en": "That the nazirite not eat the seeds of the grapes",
+    "words": 29
+   }
+  ]
+ },
+ {
+  "start": 402,
+  "parsha": "Pinchas",
+  "total_words": 487,
+  "mitzvos": [
+   {
+    "n": 402,
+    "title_en": "The commandment of the additional sacrifice of Shabbat",
+    "words": 100
+   },
+   {
+    "n": 403,
+    "title_en": "The commandment of the additional sacrifice on each and every month",
+    "words": 341
+   },
+   {
+    "n": 404,
+    "title_en": "The commandment of the additional sacrifice on the day of the festival of Shavuot",
+    "words": 46
+   }
+  ]
+ },
+ {
+  "start": 458,
+  "parsha": "Reeh",
+  "total_words": 205,
+  "mitzvos": [
+   {
+    "n": 458,
+    "title_en": "To not leave the hatred towards the seducer",
+    "words": 101
+   },
+   {
+    "n": 459,
+    "title_en": "To not save the seducer",
+    "words": 59
+   },
+   {
+    "n": 460,
+    "title_en": "Not to advocate innocence for a seducer",
+    "words": 45
+   }
+  ]
+ },
+ {
+  "start": 474,
+  "parsha": "Reeh",
+  "total_words": 442,
+  "mitzvos": [
+   {
+    "n": 474,
+    "title_en": "To separate the poor tithe",
+    "words": 192
+   },
+   {
+    "n": 475,
+    "title_en": "To not claim a debt that the seventh year passed",
+    "words": 65
+   },
+   {
+    "n": 476,
+    "title_en": "The commandment to press the foreigner",
+    "words": 185
+   }
+  ]
+ },
+ {
+  "start": 513,
+  "parsha": "Shoftim",
+  "total_words": 340,
+  "mitzvos": [
+   {
+    "n": 513,
+    "title_en": "To not ask a master of ov",
+    "words": 92
+   },
+   {
+    "n": 514,
+    "title_en": "To not ask a yidaaoni",
+    "words": 133
+   },
+   {
+    "n": 515,
+    "title_en": "To not inquire of the dead",
+    "words": 115
+   }
+  ]
+ },
+ {
+  "start": 539,
+  "parsha": "Ki Seitzei",
+  "total_words": 245,
+  "mitzvos": [
+   {
+    "n": 539,
+    "title_en": "To not avoid his eyes from it",
+    "words": 37
+   },
+   {
+    "n": 540,
+    "title_en": "To not leave the beast of his fellow falling under its load",
+    "words": 118
+   },
+   {
+    "n": 541,
+    "title_en": "To load the load that has fallen [together] with his fellow",
+    "words": 90
+   }
+  ]
+ },
+ {
+  "start": 567,
+  "parsha": "Ki Seitzei",
+  "total_words": 485,
+  "mitzvos": [
+   {
+    "n": 567,
+    "title_en": "The commandment to set up a spike to dig with",
+    "words": 112
+   },
+   {
+    "n": 568,
+    "title_en": "Not to turn over a slave that fled from his master",
+    "words": 182
+   },
+   {
+    "n": 569,
+    "title_en": "To not oppress a slave who has fled to us, from outside the Land, to the Land [of Israel]",
+    "words": 191
+   }
+  ]
+ },
+ {
+  "start": 590,
+  "parsha": "Ki Seitzei",
+  "total_words": 523,
+  "mitzvos": [
+   {
+    "n": 590,
+    "title_en": "To not sway the judgment of a stranger or an orphan",
+    "words": 111
+   },
+   {
+    "n": 591,
+    "title_en": "To not take the garment of a widow as surety",
+    "words": 184
+   },
+   {
+    "n": 592,
+    "title_en": "To leave what is forgotten to the poor",
+    "words": 228
+   }
+  ]
+ }
+]

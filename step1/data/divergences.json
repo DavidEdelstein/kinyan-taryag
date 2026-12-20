@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "project": "Kinyan Taryag — genuine counting divergences",
+  "built": "2026-11-30",
+  "note": "Structured seed for the List orphan lines and the Matrix empty cells (David's decision, 2026-11-30). Source: CROSSCHECK.md §3; texts from frozen sources in step1/sources/."
+ },
+ "divergences": [
+  {
+   "id": "chinuch-487",
+   "kind": "counted_by_chinuch_not_rambam",
+   "chinuch": {
+    "number": 487,
+    "title_he": "שֶׁלֹּא לְהַקְרִיב קָרְבַּן פֶּסַח בְּבָמַת יָחִיד",
+    "title_en": "To not sacrifice the Pesach sacrifice on the bamah (altar) of an individual:",
+    "description_he": "שֶׁלֹּא לְהַקְרִיב קָרְבַּן פֶּסַח בְּבָמַת יָחִיד – שֶׁנִּמְנַעְנוּ מֵהַקְרִיב שֵׂה הַפֶּסַח בְּבָמַת יָחִיד, וַאֲפִלּוּ בִּשְׁעַת הֶתֵּר הַבָּמוֹת. וְעִנְיַן הַבָּמוֹת הוּא, שֶׁהָיָה כָּל יָחִיד וְיָחִיד מִיִּשְׂרָאֵל שֶׁרְצוֹנוֹ לְהַקְרִיב קָרְבָּן בּוֹנֶה בִּנְיָן בְּכָל מָקוֹם שֶׁיִּרְצֶה וּמַקְרִיב שָׁם קָרְבְּנוֹתָיו לַשֵּׁם יִתְבָּרַךְ קֹדֶם בִּנְיַן בֵּית הַבְּחִירָה, וַאֲפִלּוּ בַּזְּמַן הַהוּא שֶׁהָיָה מֻתָּר לָהֶם לַעֲשׂוֹת כֵּן, דַּוְקָא בִּשְׁאָר הַקָּרְבָּנוֹת, אֲבָל קָרְבַּן הַפֶּסַח אֵין מַקְרִיבִין אוֹתוֹ לְעוֹלָם אֶלָּא בְּבָמַת רַבִּים, וְהוּא הַמָּקוֹם שֶׁהָיָה הַמִּשְׁכָּן שָׁם, וְעַל זֶה נֶאֱמַר (דברים טז ה) לֹא תוּכַל לִזְבֹּחַ אֶת הַפָּסַח בְּאַחַד שְׁעָרֶיךָ. וְכֵן אָמְרוּ זִכְרוֹנָם לִבְרָכָה בְּסוֹף פֶּרֶק רִאשׁוֹן מִמַּסֶּכֶת מְגִלָּה (ט, ב) אֵין בֵּין בָּמָה גְּדוֹלָה לְבָמָה קְטַנָּה אֶלָּא פְּסָחִים.",
+    "description_en": "To not sacrifice the Pesach sacrifice on the bamah (altar) of an individual: That we were prevented from sacrificing the Pesach lamb on the bamah of an individual, and even during the time that [a bamah was] permissible. And the matter of the bamah is that before the building of the Choice House, each and every individual from Israel who wanted to offer a sacrifice would build an edifice in any place he wanted and offer his sacrifices there to God, may He be blessed. And even at that time when it was permitted for them to do so, [that was] specifically with the other sacrifices. But we always only offer the Pesach sacrifice on the community altar, and that is the place where there was the tabernacle there. And about this is it stated (Deuteronomy 16:5), “You may not slaughter the Pesach in one of your gates.” And likewise they, may their memory be blessed, said at the end of the first chapter of Megillah 9b, “There is no difference between a large (communal) bamah and a small (private) bamah besides Pesach sacrifices.”",
+    "pasuk_ref_en": "Deuteronomy 16:5",
+    "pasuk_ref_he": "דברים טז ה"
+   },
+   "rambam_counterpart": null,
+   "paired_divergence": "lo-saaseh-148",
+   "evidence": {
+    "sefer_hachinuch_he": "<b>שֶׁלֹּא לְהַקְרִיב קָרְבַּן פֶּסַח בְּבָמַת יָחִיד</b> – שֶׁנִּמְנַעְנוּ מֵהַקְרִיב שֵׂה הַפֶּסַח בְּבָמַת יָחִיד, וַאֲפִלּוּ בִּשְׁעַת הֶתֵּר הַבָּמוֹת. וְעִנְיַן הַבָּמוֹת הוּא, שֶׁהָיָה כָּל יָחִיד וְיָחִיד מִיִּשְׂרָאֵל שֶׁרְצוֹנוֹ לְהַקְרִיב קָרְבָּן בּוֹנֶה בִּנְיָן בְּכָל מָקוֹם שֶׁיִּרְצֶה וּמַקְרִיב שָׁם קָרְבְּנוֹתָיו לַשֵּׁם יִתְבָּרַךְ קֹדֶם בִּנְיַן בֵּית הַבְּחִירָה, וַאֲפִלּוּ בַּזְּמַן הַהוּא שֶׁהָיָה מֻתָּר לָהֶם לַעֲשׂוֹת כֵּן, דַּוְקָא בִּשְׁאָר הַקָּרְבָּנוֹת, אֲבָל קָרְבַּן הַפֶּסַח אֵין מַקְרִיבִין אוֹתוֹ לְעוֹלָם אֶלָּא בְּבָמַת רַבִּים, וְהוּא הַמָּקוֹם שֶׁהָיָה הַמִּשְׁכָּן שָׁם, וְעַל זֶה נֶאֱמַר (דברים טז ה) לֹא תוּכַל לִזְבֹּחַ אֶת הַפָּסַח בְּאַחַד שְׁעָרֶיךָ. וְכֵן אָמְרוּ זִכְרוֹנָם לִבְרָכָה בְּסוֹף פֶּרֶק רִאשׁוֹן מִמַּסֶּכֶת מְגִלָּה (ט, ב) אֵין בֵּין בָּמָה גְּדוֹלָה לְבָמָה קְטַנָּה אֶלָּא פְּסָחִים."
+   },
+   "witnesses": [
+    "OU Torah, Taryag on Chinuch 487: \"This mitzvah is exceptional in that it is the only one in the Sefer HaChinuch that is not in the Rambam's Sefer HaMitzvos… he appears to have based this mitzvah on an earlier draft of the Rambam's Sefer HaMitzvos. In any event, the Rambam removed this mitzvah from his revised list and replaced it with his negative mitzvah #149, a prohibition against non-kohanim eating certain sacrifices based on Exodus 29:33.\"",
+    "HaMichlol, introduction: \"חידוש נוסף הוא הוספת מצווה תפ״ז לפי מניין החינוך: איסור הקרבת הפסח בבמת יחיד בזמן היתר במות. במקומה החסיר החינוך את איסור אכילת קדשי קדשים לזר\" (CROSSCHECK.md §3)."
+   ]
+  },
+  {
+   "id": "lo-saaseh-148",
+   "kind": "counted_by_rambam_not_chinuch",
+   "rambam": {
+    "type": "lo-saaseh",
+    "number": 148,
+    "description_he": "שהזהירנו שלא לאכול זר מבשר קדשי הקדשים. והוא אמרו יתעלה וזר לא יאכל כי קדש הם. ואינו חייב מלקות עד שיאכל בעזרה אחר זריקת דמים. (ואתה תצוה, שם):",
+    "description_en": "That He prohibited us - that an outsider not eat higher consecrated food (kodeshei hakodashim). And that is His, may He be exalted, saying, \"but an outsider may not eat from there, for they are holy\" (Exodus 29:33). But he is not liable for lashes until he eats [it] in the courtyard after the sprinkling of the blood. (See Parashat Tetzaveh; Mishneh Torah, Sacrificial Procedure 11.)",
+    "mishneh_torah_intro_he": "שלא יאכל זר בשר קודשי קודשים, שנאמר \"וזר לא יאכל, כי קודש הם\" (שמות כט,לג).",
+    "pasuk_ref_en": "Exodus 29:33",
+    "pasuk_ref_he": "שמות כט לג"
+   },
+   "chinuch_counterpart": null,
+   "paired_divergence": "chinuch-487",
+   "evidence": {
+    "sefer_hamitzvot_he": "שהזהירנו שלא לאכול זר מבשר קדשי הקדשים. והוא אמרו יתעלה וזר לא יאכל כי קדש הם. ואינו חייב מלקות עד שיאכל בעזרה אחר זריקת דמים. (ואתה תצוה, שם):"
+   },
+   "numbering_note": "OU Torah and HaMichlol call this mitzvah negative #149 (לאו קמ״ט); in the dataset's numbering (Warsaw Sefer HaMitzvos, agreeing with Mechon Mamre's Hakdamah) it is 148 and bikkurim is 149. Topic identity is unambiguous (CROSSCHECK.md §3).",
+   "witnesses": [
+    "HaMichlol, introduction: \"במקומה החסיר החינוך את איסור אכילת קדשי קדשים לזר, המופיע כלאו קמ״ט במניין המצוות של הרמב״ם\" (CROSSCHECK.md §3)."
+   ]
+  }
+ ]
+}

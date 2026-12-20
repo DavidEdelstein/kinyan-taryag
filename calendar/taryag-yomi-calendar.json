@@ -1,0 +1,4982 @@
+{
+ "meta": {
+  "program": "Taryag Yomi",
+  "headline": "From Purim to Purim: all 613",
+  "anchor": "Cycle starts 16 Adar (16 Adar II in leap years); siyum Chinuch 613 alone on Purim (14 Adar); Shushan Purim (15 Adar) chazara/celebration.",
+  "template": "shalem year, 355 days; 30 Cheshvan and 30 Kislev are chazara days (absent in shorter years, losing only review); template Adar = Adar II; leap-year Adar I entirely grand chazara, resume 1 Adar II.",
+  "learning_days": 307,
+  "chazara_days_template": 48,
+  "placement": "Deterministic constrained optimization (see build_calendar.py); hard constraints: protected Yamim Tovim, 30 Cheshvan, 30 Kislev, 15 Adar chazara; 16 Adar, 14 Adar learning.",
+  "optimization_cost": 1815.4791666666663,
+  "shifts_vs_v2_pattern": {
+   "chazara_added_for_yom_tov_protection": [
+    "24 Adar",
+    "5 Nisan",
+    "16 Nisan",
+    "21 Nisan",
+    "22 Nisan",
+    "8 Iyar",
+    "17 Iyar",
+    "26 Iyar",
+    "6 Sivan",
+    "7 Sivan",
+    "1 Tammuz",
+    "10 Tammuz",
+    "19 Tammuz",
+    "28 Tammuz",
+    "16 Av",
+    "25 Av",
+    "4 Elul",
+    "13 Elul",
+    "2 Tishrei",
+    "10 Tishrei",
+    "15 Tishrei",
+    "22 Tishrei",
+    "2 Cheshvan",
+    "11 Cheshvan",
+    "20 Cheshvan",
+    "9 Teves",
+    "18 Teves",
+    "26 Teves",
+    "5 Shevat",
+    "13 Shevat",
+    "21 Shevat",
+    "29 Shevat"
+   ],
+   "chazara_moved_from_v2_pattern": [
+    "22 Adar",
+    "29 Adar",
+    "8 Nisan",
+    "23 Nisan",
+    "7 Iyar",
+    "15 Iyar",
+    "22 Iyar",
+    "29 Iyar",
+    "8 Sivan",
+    "30 Sivan",
+    "7 Tammuz",
+    "15 Tammuz",
+    "22 Tammuz",
+    "1 Av",
+    "15 Av",
+    "23 Av",
+    "30 Av",
+    "8 Elul",
+    "15 Elul",
+    "8 Tishrei",
+    "30 Tishrei",
+    "8 Cheshvan",
+    "15 Cheshvan",
+    "23 Cheshvan",
+    "7 Teves",
+    "14 Teves",
+    "22 Teves",
+    "29 Teves",
+    "8 Shevat",
+    "15 Shevat",
+    "22 Shevat",
+    "30 Shevat"
+   ]
+  },
+  "decided": "David, 2026-12-20"
+ },
+ "days": [
+  {
+   "date": "16 Adar",
+   "day": 16,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    1,
+    2
+   ],
+   "parsha": [
+    "Bereishis",
+    "Lech Lecha"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Adar",
+   "day": 17,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    3,
+    4
+   ],
+   "parsha": [
+    "Vayishlach",
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Adar",
+   "day": 18,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    5,
+    6
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Adar",
+   "day": 19,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    7,
+    8
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Adar",
+   "day": 20,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    9,
+    10
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Adar",
+   "day": 21,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    11,
+    12
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Adar",
+   "day": 22,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    13,
+    14
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Adar",
+   "day": 23,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    15,
+    16
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Adar",
+   "day": 24,
+   "month": "Adar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    1,
+    16
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Adar",
+   "day": 25,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    17,
+    18
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Adar",
+   "day": 26,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    19,
+    20
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Adar",
+   "day": 27,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    21,
+    22
+   ],
+   "parsha": [
+    "Bo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Adar",
+   "day": 28,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    23,
+    24
+   ],
+   "parsha": [
+    "Bo",
+    "Beshalach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Adar",
+   "day": 29,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    25,
+    26
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Nisan",
+   "day": 1,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    27,
+    28
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Nisan",
+   "day": 2,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    29,
+    30
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Nisan",
+   "day": 3,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    31,
+    32
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Nisan",
+   "day": 4,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    33,
+    34
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Nisan",
+   "day": 5,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    17,
+    34
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Nisan",
+   "day": 6,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    35,
+    36
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Nisan",
+   "day": 7,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    37,
+    38
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Nisan",
+   "day": 8,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    39,
+    40
+   ],
+   "parsha": [
+    "Yisro"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Nisan",
+   "day": 9,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    41,
+    42
+   ],
+   "parsha": [
+    "Yisro",
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Nisan",
+   "day": 10,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    43,
+    44
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Nisan",
+   "day": 11,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    45,
+    46
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Nisan",
+   "day": 12,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    47,
+    48
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Nisan",
+   "day": 13,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    49,
+    50
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Nisan",
+   "day": 14,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    51,
+    52
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Nisan",
+   "day": 15,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    35,
+    52
+   ],
+   "yom_tov": "Pesach I"
+  },
+  {
+   "date": "16 Nisan",
+   "day": 16,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    35,
+    52
+   ],
+   "yom_tov": "Pesach II"
+  },
+  {
+   "date": "17 Nisan",
+   "day": 17,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    53,
+    54
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Nisan",
+   "day": 18,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    55,
+    56
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Nisan",
+   "day": 19,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    57,
+    58
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Nisan",
+   "day": 20,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    59,
+    60
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Nisan",
+   "day": 21,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    53,
+    60
+   ],
+   "yom_tov": "Pesach VII"
+  },
+  {
+   "date": "22 Nisan",
+   "day": 22,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    53,
+    60
+   ],
+   "yom_tov": "Pesach VIII"
+  },
+  {
+   "date": "23 Nisan",
+   "day": 23,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    61,
+    62
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Nisan",
+   "day": 24,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    63,
+    64
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Nisan",
+   "day": 25,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    65,
+    66
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Nisan",
+   "day": 26,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    67,
+    68
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Nisan",
+   "day": 27,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    69,
+    70
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Nisan",
+   "day": 28,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    71,
+    72
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Nisan",
+   "day": 29,
+   "month": "Nisan",
+   "type": "learning",
+   "chinuch": [
+    73,
+    74
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Nisan",
+   "day": 30,
+   "month": "Nisan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    61,
+    74
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Iyar",
+   "day": 1,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    75,
+    76
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Iyar",
+   "day": 2,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    77,
+    78
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Iyar",
+   "day": 3,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    79,
+    80
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Iyar",
+   "day": 4,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    81,
+    82
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Iyar",
+   "day": 5,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    83,
+    84
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Iyar",
+   "day": 6,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    85,
+    86
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Iyar",
+   "day": 7,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    87,
+    88
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Iyar",
+   "day": 8,
+   "month": "Iyar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    75,
+    88
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Iyar",
+   "day": 9,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    89,
+    90
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Iyar",
+   "day": 10,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    91,
+    92
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Iyar",
+   "day": 11,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    93,
+    94
+   ],
+   "parsha": [
+    "Mishpatim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Iyar",
+   "day": 12,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    95,
+    96
+   ],
+   "parsha": [
+    "Terumah"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Iyar",
+   "day": 13,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    97,
+    98
+   ],
+   "parsha": [
+    "Terumah",
+    "תצווה"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Iyar",
+   "day": 14,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    99,
+    100
+   ],
+   "parsha": [
+    "תצווה"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Iyar",
+   "day": 15,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    101,
+    102
+   ],
+   "parsha": [
+    "תצווה"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Iyar",
+   "day": 16,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    103,
+    104
+   ],
+   "parsha": [
+    "תצווה"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Iyar",
+   "day": 17,
+   "month": "Iyar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    89,
+    104
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Iyar",
+   "day": 18,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    105,
+    106
+   ],
+   "parsha": [
+    "Ki Sisa"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Iyar",
+   "day": 19,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    107,
+    108
+   ],
+   "parsha": [
+    "Ki Sisa"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Iyar",
+   "day": 20,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    109,
+    110
+   ],
+   "parsha": [
+    "Ki Sisa"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Iyar",
+   "day": 21,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    111,
+    112
+   ],
+   "parsha": [
+    "Ki Sisa"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Iyar",
+   "day": 22,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    113,
+    114
+   ],
+   "parsha": [
+    "Ki Sisa",
+    "Vayakhel"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Iyar",
+   "day": 23,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    115,
+    116
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Iyar",
+   "day": 24,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    117,
+    118
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Iyar",
+   "day": 25,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    119,
+    120
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Iyar",
+   "day": 26,
+   "month": "Iyar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    105,
+    120
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Iyar",
+   "day": 27,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    121,
+    122
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Iyar",
+   "day": 28,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    123,
+    124
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Iyar",
+   "day": 29,
+   "month": "Iyar",
+   "type": "learning",
+   "chinuch": [
+    125,
+    126
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Sivan",
+   "day": 1,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    127,
+    128
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Sivan",
+   "day": 2,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    129,
+    130
+   ],
+   "parsha": [
+    "Vayikra"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Sivan",
+   "day": 3,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    131,
+    132
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Sivan",
+   "day": 4,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    133,
+    134
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Sivan",
+   "day": 5,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    135,
+    136
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Sivan",
+   "day": 6,
+   "month": "Sivan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    121,
+    136
+   ],
+   "yom_tov": "Shavuos I"
+  },
+  {
+   "date": "7 Sivan",
+   "day": 7,
+   "month": "Sivan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    121,
+    136
+   ],
+   "yom_tov": "Shavuos II"
+  },
+  {
+   "date": "8 Sivan",
+   "day": 8,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    137,
+    138
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Sivan",
+   "day": 9,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    139,
+    140
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Sivan",
+   "day": 10,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    141,
+    142
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Sivan",
+   "day": 11,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    143,
+    144
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Sivan",
+   "day": 12,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    145,
+    146
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Sivan",
+   "day": 13,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    147,
+    148
+   ],
+   "parsha": [
+    "Tzav"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Sivan",
+   "day": 14,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    149,
+    150
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Sivan",
+   "day": 15,
+   "month": "Sivan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    137,
+    150
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Sivan",
+   "day": 16,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    151,
+    152
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Sivan",
+   "day": 17,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    153,
+    154
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Sivan",
+   "day": 18,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    155,
+    156
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Sivan",
+   "day": 19,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    157,
+    158
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Sivan",
+   "day": 20,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    159,
+    160
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Sivan",
+   "day": 21,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    161,
+    162
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Sivan",
+   "day": 22,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    163,
+    164
+   ],
+   "parsha": [
+    "Shemini"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Sivan",
+   "day": 23,
+   "month": "Sivan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    151,
+    164
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Sivan",
+   "day": 24,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    165,
+    166
+   ],
+   "parsha": [
+    "Shemini",
+    "Tazria"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Sivan",
+   "day": 25,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    167,
+    168
+   ],
+   "parsha": [
+    "Tazria"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Sivan",
+   "day": 26,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    169,
+    170
+   ],
+   "parsha": [
+    "Tazria"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Sivan",
+   "day": 27,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    171,
+    172
+   ],
+   "parsha": [
+    "Tazria"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Sivan",
+   "day": 28,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    173,
+    174
+   ],
+   "parsha": [
+    "Metzora"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Sivan",
+   "day": 29,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    175,
+    176
+   ],
+   "parsha": [
+    "Metzora"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Sivan",
+   "day": 30,
+   "month": "Sivan",
+   "type": "learning",
+   "chinuch": [
+    177,
+    178
+   ],
+   "parsha": [
+    "Metzora"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Tammuz",
+   "day": 1,
+   "month": "Tammuz",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    165,
+    178
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Tammuz",
+   "day": 2,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    179,
+    180
+   ],
+   "parsha": [
+    "Metzora"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Tammuz",
+   "day": 3,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    181,
+    182
+   ],
+   "parsha": [
+    "Metzora"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Tammuz",
+   "day": 4,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    183,
+    184
+   ],
+   "parsha": [
+    "Metzora",
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Tammuz",
+   "day": 5,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    185,
+    186
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Tammuz",
+   "day": 6,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    187,
+    188
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Tammuz",
+   "day": 7,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    189,
+    190
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Tammuz",
+   "day": 8,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    191,
+    192
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Tammuz",
+   "day": 9,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    193,
+    194
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Tammuz",
+   "day": 10,
+   "month": "Tammuz",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    179,
+    194
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Tammuz",
+   "day": 11,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    195,
+    196
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Tammuz",
+   "day": 12,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    197,
+    198
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Tammuz",
+   "day": 13,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    199,
+    200
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Tammuz",
+   "day": 14,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    201,
+    202
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Tammuz",
+   "day": 15,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    203,
+    204
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Tammuz",
+   "day": 16,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    205,
+    206
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Tammuz",
+   "day": 17,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    207,
+    208
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Tammuz",
+   "day": 18,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    209,
+    210
+   ],
+   "parsha": [
+    "Acharei Mos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Tammuz",
+   "day": 19,
+   "month": "Tammuz",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    195,
+    210
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Tammuz",
+   "day": 20,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    211,
+    212
+   ],
+   "parsha": [
+    "Acharei Mos",
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Tammuz",
+   "day": 21,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    213,
+    214
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Tammuz",
+   "day": 22,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    215,
+    216
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Tammuz",
+   "day": 23,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    217,
+    218
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Tammuz",
+   "day": 24,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    219,
+    220
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Tammuz",
+   "day": 25,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    221,
+    222
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Tammuz",
+   "day": 26,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    223,
+    224
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Tammuz",
+   "day": 27,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    225,
+    226
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Tammuz",
+   "day": 28,
+   "month": "Tammuz",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    211,
+    226
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Tammuz",
+   "day": 29,
+   "month": "Tammuz",
+   "type": "learning",
+   "chinuch": [
+    227,
+    228
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Av",
+   "day": 1,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    229,
+    230
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Av",
+   "day": 2,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    231,
+    232
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Av",
+   "day": 3,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    233,
+    234
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Av",
+   "day": 4,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    235,
+    236
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Av",
+   "day": 5,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    237,
+    238
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Av",
+   "day": 6,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    239,
+    240
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Av",
+   "day": 7,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    241,
+    242
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Av",
+   "day": 8,
+   "month": "Av",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    227,
+    242
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Av",
+   "day": 9,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    243,
+    244
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Av",
+   "day": 10,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    245,
+    246
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Av",
+   "day": 11,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    247,
+    248
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Av",
+   "day": 12,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    249,
+    250
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Av",
+   "day": 13,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    251,
+    252
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Av",
+   "day": 14,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    253,
+    254
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Av",
+   "day": 15,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    255,
+    256
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Av",
+   "day": 16,
+   "month": "Av",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    243,
+    256
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Av",
+   "day": 17,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    257,
+    258
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Av",
+   "day": 18,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    259,
+    260
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Av",
+   "day": 19,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    261,
+    262
+   ],
+   "parsha": [
+    "Kedoshim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Av",
+   "day": 20,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    263,
+    264
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Av",
+   "day": 21,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    265,
+    266
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Av",
+   "day": 22,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    267,
+    268
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Av",
+   "day": 23,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    269,
+    270
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Av",
+   "day": 24,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    271,
+    272
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Av",
+   "day": 25,
+   "month": "Av",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    257,
+    272
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Av",
+   "day": 26,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    273,
+    274
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Av",
+   "day": 27,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    275,
+    276
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Av",
+   "day": 28,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    277,
+    278
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Av",
+   "day": 29,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    279,
+    280
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Av",
+   "day": 30,
+   "month": "Av",
+   "type": "learning",
+   "chinuch": [
+    281,
+    282
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Elul",
+   "day": 1,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    283,
+    284
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Elul",
+   "day": 2,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    285,
+    286
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Elul",
+   "day": 3,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    287,
+    288
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Elul",
+   "day": 4,
+   "month": "Elul",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    273,
+    288
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Elul",
+   "day": 5,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    289,
+    290
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Elul",
+   "day": 6,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    291,
+    292
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Elul",
+   "day": 7,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    293,
+    294
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Elul",
+   "day": 8,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    295,
+    296
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Elul",
+   "day": 9,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    297,
+    298
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Elul",
+   "day": 10,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    299,
+    300
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Elul",
+   "day": 11,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    301,
+    302
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Elul",
+   "day": 12,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    303,
+    304
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Elul",
+   "day": 13,
+   "month": "Elul",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    289,
+    304
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Elul",
+   "day": 14,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    305,
+    306
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Elul",
+   "day": 15,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    307,
+    308
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Elul",
+   "day": 16,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    309,
+    310
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Elul",
+   "day": 17,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    311,
+    312
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Elul",
+   "day": 18,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    313,
+    314
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Elul",
+   "day": 19,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    315,
+    316
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Elul",
+   "day": 20,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    317,
+    318
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Elul",
+   "day": 21,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    319,
+    320
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Elul",
+   "day": 22,
+   "month": "Elul",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    305,
+    320
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Elul",
+   "day": 23,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    321,
+    322
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Elul",
+   "day": 24,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    323,
+    324
+   ],
+   "parsha": [
+    "Emor"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Elul",
+   "day": 25,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    325,
+    326
+   ],
+   "parsha": [
+    "Emor",
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Elul",
+   "day": 26,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    327,
+    328
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Elul",
+   "day": 27,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    329,
+    330
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Elul",
+   "day": 28,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    331,
+    332
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Elul",
+   "day": 29,
+   "month": "Elul",
+   "type": "learning",
+   "chinuch": [
+    333,
+    334
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Tishrei",
+   "day": 1,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    321,
+    334
+   ],
+   "yom_tov": "Rosh Hashana I"
+  },
+  {
+   "date": "2 Tishrei",
+   "day": 2,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    321,
+    334
+   ],
+   "yom_tov": "Rosh Hashana II"
+  },
+  {
+   "date": "3 Tishrei",
+   "day": 3,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    335,
+    336
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Tishrei",
+   "day": 4,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    337,
+    338
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Tishrei",
+   "day": 5,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    339,
+    340
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Tishrei",
+   "day": 6,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    341,
+    342
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Tishrei",
+   "day": 7,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    343,
+    344
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Tishrei",
+   "day": 8,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    345,
+    346
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Tishrei",
+   "day": 9,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    347,
+    348
+   ],
+   "parsha": [
+    "Behar"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Tishrei",
+   "day": 10,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    335,
+    348
+   ],
+   "yom_tov": "Yom Kippur"
+  },
+  {
+   "date": "11 Tishrei",
+   "day": 11,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    349,
+    350
+   ],
+   "parsha": [
+    "Behar",
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Tishrei",
+   "day": 12,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    351,
+    352
+   ],
+   "parsha": [
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Tishrei",
+   "day": 13,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    353,
+    354
+   ],
+   "parsha": [
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Tishrei",
+   "day": 14,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    355,
+    356
+   ],
+   "parsha": [
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Tishrei",
+   "day": 15,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    349,
+    356
+   ],
+   "yom_tov": "Sukkos I"
+  },
+  {
+   "date": "16 Tishrei",
+   "day": 16,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    349,
+    356
+   ],
+   "yom_tov": "Sukkos II"
+  },
+  {
+   "date": "17 Tishrei",
+   "day": 17,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    357,
+    358
+   ],
+   "parsha": [
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Tishrei",
+   "day": 18,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    359,
+    360
+   ],
+   "parsha": [
+    "Bechukosai"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Tishrei",
+   "day": 19,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    361,
+    362
+   ],
+   "parsha": [
+    "Bechukosai",
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Tishrei",
+   "day": 20,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    363,
+    364
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Tishrei",
+   "day": 21,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    365,
+    366
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Tishrei",
+   "day": 22,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    357,
+    366
+   ],
+   "yom_tov": "Shemini Atzeres"
+  },
+  {
+   "date": "23 Tishrei",
+   "day": 23,
+   "month": "Tishrei",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    357,
+    366
+   ],
+   "yom_tov": "Simchas Torah"
+  },
+  {
+   "date": "24 Tishrei",
+   "day": 24,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    367,
+    368
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Tishrei",
+   "day": 25,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    369,
+    370
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Tishrei",
+   "day": 26,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    371,
+    372
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Tishrei",
+   "day": 27,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    373,
+    374
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Tishrei",
+   "day": 28,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    375,
+    376
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Tishrei",
+   "day": 29,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    377,
+    378
+   ],
+   "parsha": [
+    "Nasso"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Tishrei",
+   "day": 30,
+   "month": "Tishrei",
+   "type": "learning",
+   "chinuch": [
+    379,
+    380
+   ],
+   "parsha": [
+    "Nasso",
+    "Behaaloscha"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Cheshvan",
+   "day": 1,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    381,
+    382
+   ],
+   "parsha": [
+    "Behaaloscha"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Cheshvan",
+   "day": 2,
+   "month": "Cheshvan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    367,
+    382
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Cheshvan",
+   "day": 3,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    383,
+    384
+   ],
+   "parsha": [
+    "Behaaloscha"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Cheshvan",
+   "day": 4,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    385,
+    386
+   ],
+   "parsha": [
+    "שלח לך"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Cheshvan",
+   "day": 5,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    387,
+    388
+   ],
+   "parsha": [
+    "שלח לך",
+    "Korach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Cheshvan",
+   "day": 6,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    389,
+    390
+   ],
+   "parsha": [
+    "Korach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Cheshvan",
+   "day": 7,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    391,
+    392
+   ],
+   "parsha": [
+    "Korach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Cheshvan",
+   "day": 8,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    393,
+    394
+   ],
+   "parsha": [
+    "Korach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Cheshvan",
+   "day": 9,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    395,
+    396
+   ],
+   "parsha": [
+    "Korach"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Cheshvan",
+   "day": 10,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    397,
+    398
+   ],
+   "parsha": [
+    "חקת"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Cheshvan",
+   "day": 11,
+   "month": "Cheshvan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    383,
+    398
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Cheshvan",
+   "day": 12,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    399,
+    400
+   ],
+   "parsha": [
+    "חקת",
+    "Pinchas"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Cheshvan",
+   "day": 13,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    401,
+    402
+   ],
+   "parsha": [
+    "Pinchas"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Cheshvan",
+   "day": 14,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    403,
+    404
+   ],
+   "parsha": [
+    "Pinchas"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Cheshvan",
+   "day": 15,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    405,
+    406
+   ],
+   "parsha": [
+    "Pinchas",
+    "Mattos"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Cheshvan",
+   "day": 16,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    407,
+    408
+   ],
+   "parsha": [
+    "Mattos",
+    "Masei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Cheshvan",
+   "day": 17,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    409,
+    410
+   ],
+   "parsha": [
+    "Masei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Cheshvan",
+   "day": 18,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    411,
+    412
+   ],
+   "parsha": [
+    "Masei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Cheshvan",
+   "day": 19,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    413,
+    414
+   ],
+   "parsha": [
+    "Masei",
+    "Devarim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Cheshvan",
+   "day": 20,
+   "month": "Cheshvan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    399,
+    414
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Cheshvan",
+   "day": 21,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    415,
+    416
+   ],
+   "parsha": [
+    "Devarim",
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Cheshvan",
+   "day": 22,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    417,
+    418
+   ],
+   "parsha": [
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Cheshvan",
+   "day": 23,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    419,
+    420
+   ],
+   "parsha": [
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Cheshvan",
+   "day": 24,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    421,
+    422
+   ],
+   "parsha": [
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Cheshvan",
+   "day": 25,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    423,
+    424
+   ],
+   "parsha": [
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Cheshvan",
+   "day": 26,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    425,
+    426
+   ],
+   "parsha": [
+    "Vaeschanan"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Cheshvan",
+   "day": 27,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    427,
+    428
+   ],
+   "parsha": [
+    "Vaeschanan",
+    "Eikev"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Cheshvan",
+   "day": 28,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    429,
+    430
+   ],
+   "parsha": [
+    "Eikev"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Cheshvan",
+   "day": 29,
+   "month": "Cheshvan",
+   "type": "learning",
+   "chinuch": [
+    431,
+    432
+   ],
+   "parsha": [
+    "Eikev"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Cheshvan",
+   "day": 30,
+   "month": "Cheshvan",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    415,
+    432
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Kislev",
+   "day": 1,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    433,
+    434
+   ],
+   "parsha": [
+    "Eikev"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Kislev",
+   "day": 2,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    435,
+    436
+   ],
+   "parsha": [
+    "Eikev",
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Kislev",
+   "day": 3,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    437,
+    438
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Kislev",
+   "day": 4,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    439,
+    440
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Kislev",
+   "day": 5,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    441,
+    442
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Kislev",
+   "day": 6,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    443,
+    444
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Kislev",
+   "day": 7,
+   "month": "Kislev",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    433,
+    444
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Kislev",
+   "day": 8,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    445,
+    446
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Kislev",
+   "day": 9,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    447,
+    448
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Kislev",
+   "day": 10,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    449,
+    450
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Kislev",
+   "day": 11,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    451,
+    452
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Kislev",
+   "day": 12,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    453,
+    454
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Kislev",
+   "day": 13,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    455,
+    456
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Kislev",
+   "day": 14,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    457,
+    458
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Kislev",
+   "day": 15,
+   "month": "Kislev",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    445,
+    458
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Kislev",
+   "day": 16,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    459,
+    460
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Kislev",
+   "day": 17,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    461,
+    462
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Kislev",
+   "day": 18,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    463,
+    464
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Kislev",
+   "day": 19,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    465,
+    466
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Kislev",
+   "day": 20,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    467,
+    468
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Kislev",
+   "day": 21,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    469,
+    470
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Kislev",
+   "day": 22,
+   "month": "Kislev",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    459,
+    470
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Kislev",
+   "day": 23,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    471,
+    472
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Kislev",
+   "day": 24,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    473,
+    474
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Kislev",
+   "day": 25,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    475,
+    476
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Kislev",
+   "day": 26,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    477,
+    478
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Kislev",
+   "day": 27,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    479,
+    480
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Kislev",
+   "day": 28,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    481,
+    482
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Kislev",
+   "day": 29,
+   "month": "Kislev",
+   "type": "learning",
+   "chinuch": [
+    483,
+    484
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Kislev",
+   "day": 30,
+   "month": "Kislev",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    471,
+    484
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Teves",
+   "day": 1,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    485,
+    486
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Teves",
+   "day": 2,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    487,
+    488
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Teves",
+   "day": 3,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    489,
+    490
+   ],
+   "parsha": [
+    "Reeh"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Teves",
+   "day": 4,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    491,
+    492
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Teves",
+   "day": 5,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    493,
+    494
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Teves",
+   "day": 6,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    495,
+    496
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Teves",
+   "day": 7,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    497,
+    498
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Teves",
+   "day": 8,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    499,
+    500
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Teves",
+   "day": 9,
+   "month": "Teves",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    485,
+    500
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Teves",
+   "day": 10,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    501,
+    502
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Teves",
+   "day": 11,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    503,
+    504
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Teves",
+   "day": 12,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    505,
+    506
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Teves",
+   "day": 13,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    507,
+    508
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Teves",
+   "day": 14,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    509,
+    510
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Teves",
+   "day": 15,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    511,
+    512
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Teves",
+   "day": 16,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    513,
+    514
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Teves",
+   "day": 17,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    515,
+    516
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Teves",
+   "day": 18,
+   "month": "Teves",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    501,
+    516
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Teves",
+   "day": 19,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    517,
+    518
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Teves",
+   "day": 20,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    519,
+    520
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Teves",
+   "day": 21,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    521,
+    522
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Teves",
+   "day": 22,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    523,
+    524
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Teves",
+   "day": 23,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    525,
+    526
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Teves",
+   "day": 24,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    527,
+    528
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Teves",
+   "day": 25,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    529,
+    530
+   ],
+   "parsha": [
+    "Shoftim"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Teves",
+   "day": 26,
+   "month": "Teves",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    517,
+    530
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Teves",
+   "day": 27,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    531,
+    532
+   ],
+   "parsha": [
+    "Shoftim",
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Teves",
+   "day": 28,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    533,
+    534
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Teves",
+   "day": 29,
+   "month": "Teves",
+   "type": "learning",
+   "chinuch": [
+    535,
+    536
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Shevat",
+   "day": 1,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    537,
+    538
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Shevat",
+   "day": 2,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    539,
+    540
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Shevat",
+   "day": 3,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    541,
+    542
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Shevat",
+   "day": 4,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    543,
+    544
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Shevat",
+   "day": 5,
+   "month": "Shevat",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    531,
+    544
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Shevat",
+   "day": 6,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    545,
+    546
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Shevat",
+   "day": 7,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    547,
+    548
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Shevat",
+   "day": 8,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    549,
+    550
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Shevat",
+   "day": 9,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    551,
+    552
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Shevat",
+   "day": 10,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    553,
+    554
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Shevat",
+   "day": 11,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    555,
+    556
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Shevat",
+   "day": 12,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    557,
+    558
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Shevat",
+   "day": 13,
+   "month": "Shevat",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    545,
+    558
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Shevat",
+   "day": 14,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    559,
+    560
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "15 Shevat",
+   "day": 15,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    561,
+    562
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "16 Shevat",
+   "day": 16,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    563,
+    564
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "17 Shevat",
+   "day": 17,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    565,
+    566
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "18 Shevat",
+   "day": 18,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    567,
+    568
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "19 Shevat",
+   "day": 19,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    569,
+    570
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "20 Shevat",
+   "day": 20,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    571,
+    572
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "21 Shevat",
+   "day": 21,
+   "month": "Shevat",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    559,
+    572
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "22 Shevat",
+   "day": 22,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    573,
+    574
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "23 Shevat",
+   "day": 23,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    575,
+    576
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "24 Shevat",
+   "day": 24,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    577,
+    578
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "25 Shevat",
+   "day": 25,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    579,
+    580
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "26 Shevat",
+   "day": 26,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    581,
+    582
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "27 Shevat",
+   "day": 27,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    583,
+    584
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "28 Shevat",
+   "day": 28,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    585,
+    586
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "29 Shevat",
+   "day": 29,
+   "month": "Shevat",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    573,
+    586
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "30 Shevat",
+   "day": 30,
+   "month": "Shevat",
+   "type": "learning",
+   "chinuch": [
+    587,
+    588
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "1 Adar",
+   "day": 1,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    589,
+    590
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "2 Adar",
+   "day": 2,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    591,
+    592
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "3 Adar",
+   "day": 3,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    593,
+    594
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "4 Adar",
+   "day": 4,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    595,
+    596
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "5 Adar",
+   "day": 5,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    597,
+    598
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "6 Adar",
+   "day": 6,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    599,
+    600
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "7 Adar",
+   "day": 7,
+   "month": "Adar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    587,
+    600
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "8 Adar",
+   "day": 8,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    601,
+    602
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "9 Adar",
+   "day": 9,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    603,
+    604
+   ],
+   "parsha": [
+    "Ki Seitzei"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "10 Adar",
+   "day": 10,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    605,
+    606
+   ],
+   "parsha": [
+    "Ki Seitzei",
+    "Ki Savo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "11 Adar",
+   "day": 11,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    607,
+    608
+   ],
+   "parsha": [
+    "Ki Savo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "12 Adar",
+   "day": 12,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    609,
+    610
+   ],
+   "parsha": [
+    "Ki Savo"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "13 Adar",
+   "day": 13,
+   "month": "Adar",
+   "type": "learning",
+   "chinuch": [
+    611,
+    612
+   ],
+   "parsha": [
+    "Ki Savo",
+    "Vayeilech"
+   ],
+   "yom_tov": null
+  },
+  {
+   "date": "14 Adar",
+   "day": 14,
+   "month": "Adar",
+   "type": "siyum",
+   "chinuch": [
+    613
+   ],
+   "parsha": [
+    "Vayeilech"
+   ],
+   "yom_tov": "Purim"
+  },
+  {
+   "date": "15 Adar",
+   "day": 15,
+   "month": "Adar",
+   "type": "chazara",
+   "chinuch": [],
+   "review_range": [
+    601,
+    613
+   ],
+   "yom_tov": null
+  }
+ ]
+}
