@@ -1,0 +1,9326 @@
+[
+ {
+  "entry": {
+   "line": 7,
+   "seder": null,
+   "mesechta": null,
+   "raw": "**Numbering format:** each entry reads **Ch [Chinuch #] · Rm [Rambam #] [עֲשֵׂה or לֹא תַעֲשֶׂה] — description (pasuk)**. \"Ch\" is Sefer HaChinuch's Torah-order number (1–613, continuous, positive and negative interleaved as they appear in the text). \"Rm\" is Rambam's own number within his separate group (עֲשֵׂה 1–248 or לֹא תַעֲשֶׂה 1–365). Example: Birkas HaMazon reads **Ch 430 · Rm 19 עֲשֵׂה — Birkas HaMazon (Devarim 8:10)**.",
+   "ch_spec": "430",
+   "rm_spec": "19",
+   "ch_list": [
+    430
+   ],
+   "rm_list": [
+    19
+   ],
+   "polarity": "aseh",
+   "desc": "Birkas HaMazon (Devarim 8:10)**."
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 430,
+    "rm": 19,
+    "record": "aseh-19",
+    "v2_chinuch": 430,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 16,
+   "seder": "ZERAIM",
+   "mesechta": "Berachos",
+   "raw": "- ‎Ch 430 · Rm 19 ⁧עֲשֵׂה⁩ — Birkas HaMazon (Devarim 8:10)",
+   "ch_spec": "430",
+   "rm_spec": "19",
+   "ch_list": [
+    430
+   ],
+   "rm_list": [
+    19
+   ],
+   "polarity": "aseh",
+   "desc": "Birkas HaMazon (Devarim 8:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 430,
+    "rm": 19,
+    "record": "aseh-19",
+    "v2_chinuch": 430,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 17,
+   "seder": "ZERAIM",
+   "mesechta": "Berachos",
+   "raw": "- ‎Ch 420 · Rm 10 ⁧עֲשֵׂה⁩ — Krias Shema (Devarim 6:7)",
+   "ch_spec": "420",
+   "rm_spec": "10",
+   "ch_list": [
+    420
+   ],
+   "rm_list": [
+    10
+   ],
+   "polarity": "aseh",
+   "desc": "Krias Shema (Devarim 6:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 420,
+    "rm": 10,
+    "record": "aseh-10",
+    "v2_chinuch": 420,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 18,
+   "seder": "ZERAIM",
+   "mesechta": "Berachos",
+   "raw": "- ‎Ch 433 · Rm 5 ⁧עֲשֵׂה⁩ — Tefillah (Shemot 23:25; Devarim 6:13)",
+   "ch_spec": "433",
+   "rm_spec": "5",
+   "ch_list": [
+    433
+   ],
+   "rm_list": [
+    5
+   ],
+   "polarity": "aseh",
+   "desc": "Tefillah (Shemot 23:25; Devarim 6:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 433,
+    "rm": 5,
+    "record": "aseh-5",
+    "v2_chinuch": 433,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 21,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 216 · Rm 120 ⁧עֲשֵׂה⁩ — Peah (Vayikra 19:9)",
+   "ch_spec": "216",
+   "rm_spec": "120",
+   "ch_list": [
+    216
+   ],
+   "rm_list": [
+    120
+   ],
+   "polarity": "aseh",
+   "desc": "Peah (Vayikra 19:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 216,
+    "rm": 120,
+    "record": "aseh-120",
+    "v2_chinuch": 216,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 22,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 218 · Rm 121 ⁧עֲשֵׂה⁩ — Leket (Vayikra 19:9–10)",
+   "ch_spec": "218",
+   "rm_spec": "121",
+   "ch_list": [
+    218
+   ],
+   "rm_list": [
+    121
+   ],
+   "polarity": "aseh",
+   "desc": "Leket (Vayikra 19:9–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 218,
+    "rm": 121,
+    "record": "aseh-121",
+    "v2_chinuch": 218,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 23,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 592 · Rm 122 ⁧עֲשֵׂה⁩ — Shikchah (Devarim 24:19–20)",
+   "ch_spec": "592",
+   "rm_spec": "122",
+   "ch_list": [
+    592
+   ],
+   "rm_list": [
+    122
+   ],
+   "polarity": "aseh",
+   "desc": "Shikchah (Devarim 24:19–20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 592,
+    "rm": 122,
+    "record": "aseh-122",
+    "v2_chinuch": 592,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 24,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 220 · Rm 123 ⁧עֲשֵׂה⁩ — Olelot (Vayikra 19:10)",
+   "ch_spec": "220",
+   "rm_spec": "123",
+   "ch_list": [
+    220
+   ],
+   "rm_list": [
+    123
+   ],
+   "polarity": "aseh",
+   "desc": "Olelot (Vayikra 19:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 220,
+    "rm": 123,
+    "record": "aseh-123",
+    "v2_chinuch": 220,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 25,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 222 · Rm 124 ⁧עֲשֵׂה⁩ — Peret (Vayikra 19:10)",
+   "ch_spec": "222",
+   "rm_spec": "124",
+   "ch_list": [
+    222
+   ],
+   "rm_list": [
+    124
+   ],
+   "polarity": "aseh",
+   "desc": "Peret (Vayikra 19:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 222,
+    "rm": 124,
+    "record": "aseh-124",
+    "v2_chinuch": 222,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 26,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 474 · Rm 130 ⁧עֲשֵׂה⁩ — Maaser Ani (Devarim 14:28–29)",
+   "ch_spec": "474",
+   "rm_spec": "130",
+   "ch_list": [
+    474
+   ],
+   "rm_list": [
+    130
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Ani (Devarim 14:28–29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 474,
+    "rm": 130,
+    "record": "aseh-130",
+    "v2_chinuch": 474,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 27,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 217 · Rm 210 ⁧לֹא תַעֲשֶׂה⁩ — not to reap the entire field, leaving no Peah (Vayikra 19:9–10)",
+   "ch_spec": "217",
+   "rm_spec": "210",
+   "ch_list": [
+    217
+   ],
+   "rm_list": [
+    210
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to reap the entire field, leaving no Peah (Vayikra 19:9–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 217,
+    "rm": 210,
+    "record": "lo-saaseh-210",
+    "v2_chinuch": 217,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 28,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 219 · Rm 211 ⁧לֹא תַעֲשֶׂה⁩ — not to gather Leket (Vayikra 19:9–10)",
+   "ch_spec": "219",
+   "rm_spec": "211",
+   "ch_list": [
+    219
+   ],
+   "rm_list": [
+    211
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to gather Leket (Vayikra 19:9–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 219,
+    "rm": 211,
+    "record": "lo-saaseh-211",
+    "v2_chinuch": 219,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 29,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 221 · Rm 212 ⁧לֹא תַעֲשֶׂה⁩ — not to strip the whole vineyard at vintage (Olelot) (Vayikra 19:9–10)",
+   "ch_spec": "221",
+   "rm_spec": "212",
+   "ch_list": [
+    221
+   ],
+   "rm_list": [
+    212
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to strip the whole vineyard at vintage (Olelot) (Vayikra 19:9–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 221,
+    "rm": 212,
+    "record": "lo-saaseh-212",
+    "v2_chinuch": 221,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 30,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 223 · Rm 213 ⁧לֹא תַעֲשֶׂה⁩ — not to gather fallen single grapes/Peret (Vayikra 19:9–10)",
+   "ch_spec": "223",
+   "rm_spec": "213",
+   "ch_list": [
+    223
+   ],
+   "rm_list": [
+    213
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to gather fallen single grapes/Peret (Vayikra 19:9–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 223,
+    "rm": 213,
+    "record": "lo-saaseh-213",
+    "v2_chinuch": 223,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 31,
+   "seder": "ZERAIM",
+   "mesechta": "Peah",
+   "raw": "- ‎Ch 593 · Rm 214 ⁧לֹא תַעֲשֶׂה⁩ — not to return for a forgotten sheaf (Devarim 24:19)",
+   "ch_spec": "593",
+   "rm_spec": "214",
+   "ch_list": [
+    593
+   ],
+   "rm_list": [
+    214
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to return for a forgotten sheaf (Devarim 24:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 593,
+    "rm": 214,
+    "record": "lo-saaseh-214",
+    "v2_chinuch": 593,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 35,
+   "seder": "ZERAIM",
+   "mesechta": "Demai",
+   "raw": "- ‎Ch 507 · Rm 126 ⁧עֲשֵׂה⁩ — Terumah Gedolah (Devarim 18:4)",
+   "ch_spec": "507",
+   "rm_spec": "126",
+   "ch_list": [
+    507
+   ],
+   "rm_list": [
+    126
+   ],
+   "polarity": "aseh",
+   "desc": "Terumah Gedolah (Devarim 18:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 507,
+    "rm": 126,
+    "record": "aseh-126",
+    "v2_chinuch": 507,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 36,
+   "seder": "ZERAIM",
+   "mesechta": "Demai",
+   "raw": "- ‎Ch 395 · Rm 127 ⁧עֲשֵׂה⁩ — Maaser Rishon (Vayikra 27:30; Bamidbar 18:24)",
+   "ch_spec": "395",
+   "rm_spec": "127",
+   "ch_list": [
+    395
+   ],
+   "rm_list": [
+    127
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Rishon (Vayikra 27:30; Bamidbar 18:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 395,
+    "rm": 127,
+    "record": "aseh-127",
+    "v2_chinuch": 395,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 37,
+   "seder": "ZERAIM",
+   "mesechta": "Demai",
+   "raw": "- ‎Ch 473 · Rm 128 ⁧עֲשֵׂה⁩ — Maaser Sheni (Devarim 14:22)",
+   "ch_spec": "473",
+   "rm_spec": "128",
+   "ch_list": [
+    473
+   ],
+   "rm_list": [
+    128
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Sheni (Devarim 14:22)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 473,
+    "rm": 128,
+    "record": "aseh-128",
+    "v2_chinuch": 473,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 38,
+   "seder": "ZERAIM",
+   "mesechta": "Demai",
+   "raw": "- ‎Ch 385 · Rm 133 ⁧עֲשֵׂה⁩ — Challah (Bamidbar 15:20)",
+   "ch_spec": "385",
+   "rm_spec": "133",
+   "ch_list": [
+    385
+   ],
+   "rm_list": [
+    133
+   ],
+   "polarity": "aseh",
+   "desc": "Challah (Bamidbar 15:20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 385,
+    "rm": 133,
+    "record": "aseh-133",
+    "v2_chinuch": 385,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 41,
+   "seder": "ZERAIM",
+   "mesechta": "Kilayim",
+   "raw": "- ‎Ch 245 · Rm 215 ⁧לֹא תַעֲשֶׂה⁩ — Kilei Zera'im, not to sow mixed seeds (Vayikra 19:19)",
+   "ch_spec": "245",
+   "rm_spec": "215",
+   "ch_list": [
+    245
+   ],
+   "rm_list": [
+    215
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "Kilei Zera'im, not to sow mixed seeds (Vayikra 19:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 245,
+    "rm": 215,
+    "record": "lo-saaseh-215",
+    "v2_chinuch": 245,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 42,
+   "seder": "ZERAIM",
+   "mesechta": "Kilayim",
+   "raw": "- ‎Ch 548 · Rm 216 ⁧לֹא תַעֲשֶׂה⁩ — Kilei Kerem, not to sow seeds in a vineyard (Devarim 22:9)",
+   "ch_spec": "548",
+   "rm_spec": "216",
+   "ch_list": [
+    548
+   ],
+   "rm_list": [
+    216
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "Kilei Kerem, not to sow seeds in a vineyard (Devarim 22:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 548,
+    "rm": 216,
+    "record": "lo-saaseh-216",
+    "v2_chinuch": 548,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 43,
+   "seder": "ZERAIM",
+   "mesechta": "Kilayim",
+   "raw": "- ‎Ch 244 · Rm 217 ⁧לֹא תַעֲשֶׂה⁩ — Harba'ah, not to crossbreed animals (Vayikra 19:19)",
+   "ch_spec": "244",
+   "rm_spec": "217",
+   "ch_list": [
+    244
+   ],
+   "rm_list": [
+    217
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "Harba'ah, not to crossbreed animals (Vayikra 19:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 244,
+    "rm": 217,
+    "record": "lo-saaseh-217",
+    "v2_chinuch": 244,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 44,
+   "seder": "ZERAIM",
+   "mesechta": "Kilayim",
+   "raw": "- ‎Ch 550 · Rm 218 ⁧לֹא תַעֲשֶׂה⁩ — Charishah b'Shor u'v'Chamor, not to plow with two species (Devarim 22:10)",
+   "ch_spec": "550",
+   "rm_spec": "218",
+   "ch_list": [
+    550
+   ],
+   "rm_list": [
+    218
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "Charishah b'Shor u'v'Chamor, not to plow with two species (Devarim 22:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 550,
+    "rm": 218,
+    "record": "lo-saaseh-218",
+    "v2_chinuch": 550,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 45,
+   "seder": "ZERAIM",
+   "mesechta": "Kilayim",
+   "raw": "- ‎Ch 551 · Rm 42 ⁧לֹא תַעֲשֶׂה⁩ — Shaatnez, not to wear wool-linen mixture (Devarim 22:11)",
+   "ch_spec": "551",
+   "rm_spec": "42",
+   "ch_list": [
+    551
+   ],
+   "rm_list": [
+    42
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "Shaatnez, not to wear wool-linen mixture (Devarim 22:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 551,
+    "rm": 42,
+    "record": "lo-saaseh-42",
+    "v2_chinuch": 551,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 48,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 84 · Rm 134/135 ⁧עֲשֵׂה⁩ — Letting the land lie fallow / resting in the 7th year (Shemot 23:11)",
+   "ch_spec": "84",
+   "rm_spec": "134/135",
+   "ch_list": [
+    84
+   ],
+   "rm_list": [
+    134,
+    135
+   ],
+   "polarity": "aseh",
+   "desc": "Letting the land lie fallow / resting in the 7th year (Shemot 23:11)"
+  },
+  "mode": "cluster-1ch",
+  "checks": [
+   {
+    "ch": 84,
+    "rm": 134,
+    "record": "aseh-134",
+    "v2_chinuch": 84,
+    "score": 0.57,
+    "status": "OK"
+   },
+   {
+    "ch": 84,
+    "rm": 135,
+    "record": "aseh-135",
+    "v2_chinuch": 112,
+    "score": 0.43,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-134",
+    "alt_score": 0.57,
+    "alt_intro": "To let the land lie fallow [in the seventh year], as [Exodus 23:11] states: \"In the seventh year, you shall le",
+    "v2_intro": "To refrain from agricultural work [in the seventh year], as [Exodus 34:21] states: \"From plowing and harvestin"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 49,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 477 · Rm 141 ⁧עֲשֵׂה⁩ — Shmitat Kesafim, cancelling loans (Devarim 15:2)",
+   "ch_spec": "477",
+   "rm_spec": "141",
+   "ch_list": [
+    477
+   ],
+   "rm_list": [
+    141
+   ],
+   "polarity": "aseh",
+   "desc": "Shmitat Kesafim, cancelling loans (Devarim 15:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 477,
+    "rm": 141,
+    "record": "aseh-141",
+    "v2_chinuch": 475,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-230",
+    "alt_score": 0.2,
+    "alt_intro": "Not to demand the repayment of a loan after the seventh year has passed, as [Deuteronomy 15:2] states: \"Do not",
+    "v2_intro": "To remit all financial [obligations] in the seventh year, as [Deuteronomy 15:2] states: \"Every creditor must r"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 50,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 330 · Rm 140 ⁧עֲשֵׂה⁩ — Counting the years to Yovel (Vayikra 25:8)",
+   "ch_spec": "330",
+   "rm_spec": "140",
+   "ch_list": [
+    330
+   ],
+   "rm_list": [
+    140
+   ],
+   "polarity": "aseh",
+   "desc": "Counting the years to Yovel (Vayikra 25:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 330,
+    "rm": 140,
+    "record": "aseh-140",
+    "v2_chinuch": 330,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 51,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 476 · Rm 142 ⁧עֲשֵׂה⁩ — Exacting debts from idolators (Devarim 15:3)",
+   "ch_spec": "476",
+   "rm_spec": "142",
+   "ch_list": [
+    476
+   ],
+   "rm_list": [
+    142
+   ],
+   "polarity": "aseh",
+   "desc": "Exacting debts from idolators (Devarim 15:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 476,
+    "rm": 142,
+    "record": "aseh-142",
+    "v2_chinuch": 476,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 52,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 326 · Rm 220 ⁧לֹא תַעֲשֶׂה⁩ — not to till the soil in the 7th year (Vayikra 25:4–5)",
+   "ch_spec": "326",
+   "rm_spec": "220",
+   "ch_list": [
+    326
+   ],
+   "rm_list": [
+    220
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to till the soil in the 7th year (Vayikra 25:4–5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 326,
+    "rm": 220,
+    "record": "lo-saaseh-220",
+    "v2_chinuch": 326,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 53,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 327 · Rm 221 ⁧לֹא תַעֲשֶׂה⁩ — not to prune trees in the 7th year (Vayikra 25:4–5)",
+   "ch_spec": "327",
+   "rm_spec": "221",
+   "ch_list": [
+    327
+   ],
+   "rm_list": [
+    221
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to prune trees in the 7th year (Vayikra 25:4–5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 327,
+    "rm": 221,
+    "record": "lo-saaseh-221",
+    "v2_chinuch": 327,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 54,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 328 · Rm 222 ⁧לֹא תַעֲשֶׂה⁩ — not to reap self-grown produce normally in the 7th year (Vayikra 25:4–5)",
+   "ch_spec": "328",
+   "rm_spec": "222",
+   "ch_list": [
+    328
+   ],
+   "rm_list": [
+    222
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to reap self-grown produce normally in the 7th year (Vayikra 25:4–5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 328,
+    "rm": 222,
+    "record": "lo-saaseh-222",
+    "v2_chinuch": 328,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 55,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 329 · Rm 223 ⁧לֹא תַעֲשֶׂה⁩ — not to gather self-grown fruit normally in the 7th year (Vayikra 25:4–5)",
+   "ch_spec": "329",
+   "rm_spec": "223",
+   "ch_list": [
+    329
+   ],
+   "rm_list": [
+    223
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to gather self-grown fruit normally in the 7th year (Vayikra 25:4–5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 329,
+    "rm": 223,
+    "record": "lo-saaseh-223",
+    "v2_chinuch": 329,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 56,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 475 · Rm 230 ⁧לֹא תַעֲשֶׂה⁩ — not to demand loan repayment after Shmitah (Devarim 15:2)",
+   "ch_spec": "475",
+   "rm_spec": "230",
+   "ch_list": [
+    475
+   ],
+   "rm_list": [
+    230
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to demand loan repayment after Shmitah (Devarim 15:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 475,
+    "rm": 230,
+    "record": "lo-saaseh-230",
+    "v2_chinuch": 477,
+    "score": 0.67,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-141",
+    "alt_score": 0.0,
+    "alt_intro": "To remit all financial [obligations] in the seventh year, as [Deuteronomy 15:2] states: \"Every creditor must r",
+    "v2_intro": "Not to demand the repayment of a loan after the seventh year has passed, as [Deuteronomy 15:2] states: \"Do not"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 57,
+   "seder": "ZERAIM",
+   "mesechta": "Sheviit",
+   "raw": "- ‎Ch 480 · Rm 231 ⁧לֹא תַעֲשֶׂה⁩ — not to withhold a loan in anticipation of Shmitah (Devarim 15:9)",
+   "ch_spec": "480",
+   "rm_spec": "231",
+   "ch_list": [
+    480
+   ],
+   "rm_list": [
+    231
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to withhold a loan in anticipation of Shmitah (Devarim 15:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 480,
+    "rm": 231,
+    "record": "lo-saaseh-231",
+    "v2_chinuch": 480,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 60,
+   "seder": "ZERAIM",
+   "mesechta": "Terumos",
+   "raw": "- ‎Ch 507 · Rm 126 ⁧עֲשֵׂה⁩ — Terumah Gedolah (Devarim 18:4)",
+   "ch_spec": "507",
+   "rm_spec": "126",
+   "ch_list": [
+    507
+   ],
+   "rm_list": [
+    126
+   ],
+   "polarity": "aseh",
+   "desc": "Terumah Gedolah (Devarim 18:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 507,
+    "rm": 126,
+    "record": "aseh-126",
+    "v2_chinuch": 507,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 61,
+   "seder": "ZERAIM",
+   "mesechta": "Terumos",
+   "raw": "- ‎Ch 280 · Rm 133 ⁧לֹא תַעֲשֶׂה⁩ — a zar (non-kohen) not to eat terumah (Vayikra 22:4)",
+   "ch_spec": "280",
+   "rm_spec": "133",
+   "ch_list": [
+    280
+   ],
+   "rm_list": [
+    133
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a zar (non-kohen) not to eat terumah (Vayikra 22:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 280,
+    "rm": 133,
+    "record": "lo-saaseh-133",
+    "v2_chinuch": 280,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 62,
+   "seder": "ZERAIM",
+   "mesechta": "Terumos",
+   "raw": "- ‎Ch 281 · Rm 134 ⁧לֹא תַעֲשֶׂה⁩ — a kohen's tenant/hired servant not to eat terumah (Vayikra 22:4)",
+   "ch_spec": "281",
+   "rm_spec": "134",
+   "ch_list": [
+    281
+   ],
+   "rm_list": [
+    134
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a kohen's tenant/hired servant not to eat terumah (Vayikra 22:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 281,
+    "rm": 134,
+    "record": "lo-saaseh-134",
+    "v2_chinuch": 281,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 63,
+   "seder": "ZERAIM",
+   "mesechta": "Terumos",
+   "raw": "- ‎Ch 279 · Rm 136 ⁧לֹא תַעֲשֶׂה⁩ — a tamei kohen not to eat terumah (Vayikra 22:10)",
+   "ch_spec": "279",
+   "rm_spec": "136",
+   "ch_list": [
+    279
+   ],
+   "rm_list": [
+    136
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a tamei kohen not to eat terumah (Vayikra 22:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 279,
+    "rm": 136,
+    "record": "lo-saaseh-136",
+    "v2_chinuch": 279,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 66,
+   "seder": "ZERAIM",
+   "mesechta": "Maasros",
+   "raw": "- ‎Ch 395 · Rm 127 ⁧עֲשֵׂה⁩ — Maaser Rishon (Vayikra 27:30; Bamidbar 18:24)",
+   "ch_spec": "395",
+   "rm_spec": "127",
+   "ch_list": [
+    395
+   ],
+   "rm_list": [
+    127
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Rishon (Vayikra 27:30; Bamidbar 18:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 395,
+    "rm": 127,
+    "record": "aseh-127",
+    "v2_chinuch": 395,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 67,
+   "seder": "ZERAIM",
+   "mesechta": "Maasros",
+   "raw": "- ‎Ch 396 · Rm 129 ⁧עֲשֵׂה⁩ — Levites' tithe to the Kohanim/terumat maaser (Bamidbar 18:26)",
+   "ch_spec": "396",
+   "rm_spec": "129",
+   "ch_list": [
+    396
+   ],
+   "rm_list": [
+    129
+   ],
+   "polarity": "aseh",
+   "desc": "Levites' tithe to the Kohanim/terumat maaser (Bamidbar 18:26)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 396,
+    "rm": 129,
+    "record": "aseh-129",
+    "v2_chinuch": 396,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 68,
+   "seder": "ZERAIM",
+   "mesechta": "Maasros",
+   "raw": "- ‎Ch 284 · Rm 153 ⁧לֹא תַעֲשֶׂה⁩ — not to eat tevel, untithed produce (Vayikra 22:15)",
+   "ch_spec": "284",
+   "rm_spec": "153",
+   "ch_list": [
+    284
+   ],
+   "rm_list": [
+    153
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat tevel, untithed produce (Vayikra 22:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 284,
+    "rm": 153,
+    "record": "lo-saaseh-153",
+    "v2_chinuch": 284,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 69,
+   "seder": "ZERAIM",
+   "mesechta": "Maasros",
+   "raw": "- ‎Ch 72 · Rm 154 ⁧לֹא תַעֲשֶׂה⁩ — not to alter the prescribed order of separating terumah/tithes (Shemot 22:28)",
+   "ch_spec": "72",
+   "rm_spec": "154",
+   "ch_list": [
+    72
+   ],
+   "rm_list": [
+    154
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to alter the prescribed order of separating terumah/tithes (Shemot 22:28)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 72,
+    "rm": 154,
+    "record": "lo-saaseh-154",
+    "v2_chinuch": 72,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 72,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 473 · Rm 128 ⁧עֲשֵׂה⁩ — Maaser Sheni (Devarim 14:22)",
+   "ch_spec": "473",
+   "rm_spec": "128",
+   "ch_list": [
+    473
+   ],
+   "rm_list": [
+    128
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Sheni (Devarim 14:22)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 473,
+    "rm": 128,
+    "record": "aseh-128",
+    "v2_chinuch": 473,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 73,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 607 · Rm 131 ⁧עֲשֵׂה⁩ — Viduy Maaser, the tithe confession (Devarim 26:13)",
+   "ch_spec": "607",
+   "rm_spec": "131",
+   "ch_list": [
+    607
+   ],
+   "rm_list": [
+    131
+   ],
+   "polarity": "aseh",
+   "desc": "Viduy Maaser, the tithe confession (Devarim 26:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 607,
+    "rm": 131,
+    "record": "aseh-131",
+    "v2_chinuch": 607,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 74,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 474 · Rm 130 ⁧עֲשֵׂה⁩ — Maaser Ani, replacing Maaser Sheni in yrs 3 & 6 (Devarim 14:28–29)",
+   "ch_spec": "474",
+   "rm_spec": "130",
+   "ch_list": [
+    474
+   ],
+   "rm_list": [
+    130
+   ],
+   "polarity": "aseh",
+   "desc": "Maaser Ani, replacing Maaser Sheni in yrs 3 & 6 (Devarim 14:28–29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 474,
+    "rm": 130,
+    "record": "aseh-130",
+    "v2_chinuch": 474,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 75,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 442/443/444 · Rm 141/142/143 ⁧לֹא תַעֲשֶׂה⁩ — not to eat unredeemed 2nd-tithe corn/wine/oil outside Jerusalem (Devarim 12:17)",
+   "ch_spec": "442/443/444",
+   "rm_spec": "141/142/143",
+   "ch_list": [
+    442,
+    443,
+    444
+   ],
+   "rm_list": [
+    141,
+    142,
+    143
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat unredeemed 2nd-tithe corn/wine/oil outside Jerusalem (Devarim 12:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 442,
+    "rm": 141,
+    "record": "lo-saaseh-141",
+    "v2_chinuch": 442,
+    "score": 0.44,
+    "status": "OK"
+   },
+   {
+    "ch": 443,
+    "rm": 142,
+    "record": "lo-saaseh-142",
+    "v2_chinuch": 443,
+    "score": 0.56,
+    "status": "OK"
+   },
+   {
+    "ch": 444,
+    "rm": 143,
+    "record": "lo-saaseh-143",
+    "v2_chinuch": 444,
+    "score": 0.56,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 76,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 609 · Rm 150 ⁧לֹא תַעֲשֶׂה⁩ — not to eat an unredeemed, tamei 2nd tithe even in Jerusalem (Devarim 26:14)",
+   "ch_spec": "609",
+   "rm_spec": "150",
+   "ch_list": [
+    609
+   ],
+   "rm_list": [
+    150
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat an unredeemed, tamei 2nd tithe even in Jerusalem (Devarim 26:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 609,
+    "rm": 150,
+    "record": "lo-saaseh-150",
+    "v2_chinuch": 609,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 77,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 608 · Rm 151 ⁧לֹא תַעֲשֶׂה⁩ — not to eat the 2nd tithe while an onen (Devarim 26:14)",
+   "ch_spec": "608",
+   "rm_spec": "151",
+   "ch_list": [
+    608
+   ],
+   "rm_list": [
+    151
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat the 2nd tithe while an onen (Devarim 26:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 608,
+    "rm": 151,
+    "record": "lo-saaseh-151",
+    "v2_chinuch": 608,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 78,
+   "seder": "ZERAIM",
+   "mesechta": "Maaser Sheni",
+   "raw": "- ‎Ch 610 · Rm 152 ⁧לֹא תַעֲשֶׂה⁩ — not to spend 2nd-tithe redemption money on anything but food/drink (Devarim 26:14)",
+   "ch_spec": "610",
+   "rm_spec": "152",
+   "ch_list": [
+    610
+   ],
+   "rm_list": [
+    152
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to spend 2nd-tithe redemption money on anything but food/drink (Devarim 26:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 610,
+    "rm": 152,
+    "record": "lo-saaseh-152",
+    "v2_chinuch": 610,
+    "score": 0.56,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 81,
+   "seder": "ZERAIM",
+   "mesechta": "Challah",
+   "raw": "- ‎Ch 385 · Rm 133 ⁧עֲשֵׂה⁩ — Separating Challah for the Kohen (Bamidbar 15:20)",
+   "ch_spec": "385",
+   "rm_spec": "133",
+   "ch_list": [
+    385
+   ],
+   "rm_list": [
+    133
+   ],
+   "polarity": "aseh",
+   "desc": "Separating Challah for the Kohen (Bamidbar 15:20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 385,
+    "rm": 133,
+    "record": "aseh-133",
+    "v2_chinuch": 385,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 84,
+   "seder": "ZERAIM",
+   "mesechta": "Orlah",
+   "raw": "- ‎Ch 246 · Rm 192 ⁧לֹא תַעֲשֶׂה⁩ — not to eat Orlah fruit (Vayikra 19:23)",
+   "ch_spec": "246",
+   "rm_spec": "192",
+   "ch_list": [
+    246
+   ],
+   "rm_list": [
+    192
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat Orlah fruit (Vayikra 19:23)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 246,
+    "rm": 192,
+    "record": "lo-saaseh-192",
+    "v2_chinuch": 246,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 85,
+   "seder": "ZERAIM",
+   "mesechta": "Orlah",
+   "raw": "- ‎Ch 247 · Rm 119 ⁧עֲשֵׂה⁩ — 4th-year fruit (Neta Revai), treated like Maaser Sheni (Vayikra 19:24)",
+   "ch_spec": "247",
+   "rm_spec": "119",
+   "ch_list": [
+    247
+   ],
+   "rm_list": [
+    119
+   ],
+   "polarity": "aseh",
+   "desc": "4th-year fruit (Neta Revai), treated like Maaser Sheni (Vayikra 19:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 247,
+    "rm": 119,
+    "record": "aseh-119",
+    "v2_chinuch": 247,
+    "score": 0.11,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 88,
+   "seder": "ZERAIM",
+   "mesechta": "Bikkurim",
+   "raw": "- ‎Ch 91 · Rm 125 ⁧עֲשֵׂה⁩ — Bringing Bikkurim to the Mikdash (Shemot 23:19)",
+   "ch_spec": "91",
+   "rm_spec": "125",
+   "ch_list": [
+    91
+   ],
+   "rm_list": [
+    125
+   ],
+   "polarity": "aseh",
+   "desc": "Bringing Bikkurim to the Mikdash (Shemot 23:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 91,
+    "rm": 125,
+    "record": "aseh-125",
+    "v2_chinuch": 91,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 89,
+   "seder": "ZERAIM",
+   "mesechta": "Bikkurim",
+   "raw": "- ‎Ch 606 · Rm 132 ⁧עֲשֵׂה⁩ — Mikra Bikkurim, the recital (Devarim 26:5–10)",
+   "ch_spec": "606",
+   "rm_spec": "132",
+   "ch_list": [
+    606
+   ],
+   "rm_list": [
+    132
+   ],
+   "polarity": "aseh",
+   "desc": "Mikra Bikkurim, the recital (Devarim 26:5–10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 606,
+    "rm": 132,
+    "record": "aseh-132",
+    "v2_chinuch": 606,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 96,
+   "seder": "MOED",
+   "mesechta": "Shabbos",
+   "raw": "- ‎Ch 85 · Rm 154 ⁧עֲשֵׂה⁩ — Resting on Shabbat (Shemot 23:12)",
+   "ch_spec": "85",
+   "rm_spec": "154",
+   "ch_list": [
+    85
+   ],
+   "rm_list": [
+    154
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on Shabbat (Shemot 23:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 85,
+    "rm": 154,
+    "record": "aseh-154",
+    "v2_chinuch": 85,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 97,
+   "seder": "MOED",
+   "mesechta": "Shabbos",
+   "raw": "- ‎Ch 31 · Rm 155 ⁧עֲשֵׂה⁩ — Proclaiming the sanctity of Shabbat/Kiddush (Shemot 20:8)",
+   "ch_spec": "31",
+   "rm_spec": "155",
+   "ch_list": [
+    31
+   ],
+   "rm_list": [
+    155
+   ],
+   "polarity": "aseh",
+   "desc": "Proclaiming the sanctity of Shabbat/Kiddush (Shemot 20:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 31,
+    "rm": 155,
+    "record": "aseh-155",
+    "v2_chinuch": 31,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 98,
+   "seder": "MOED",
+   "mesechta": "Shabbos",
+   "raw": "- ‎Ch 32 · Rm 320 ⁧לֹא תַעֲשֶׂה⁩ — not to do melacha on Shabbat (Shemot 20:10)",
+   "ch_spec": "32",
+   "rm_spec": "320",
+   "ch_list": [
+    32
+   ],
+   "rm_list": [
+    320
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to do melacha on Shabbat (Shemot 20:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 32,
+    "rm": 320,
+    "record": "lo-saaseh-320",
+    "v2_chinuch": 32,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 99,
+   "seder": "MOED",
+   "mesechta": "Shabbos",
+   "raw": "- ‎Ch 24 · Rm 321 ⁧לֹא תַעֲשֶׂה⁩ — not to go beyond the Shabbat techum/city limits (Shemot 16:29)",
+   "ch_spec": "24",
+   "rm_spec": "321",
+   "ch_list": [
+    24
+   ],
+   "rm_list": [
+    321
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to go beyond the Shabbat techum/city limits (Shemot 16:29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 24,
+    "rm": 321,
+    "record": "lo-saaseh-321",
+    "v2_chinuch": 24,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 100,
+   "seder": "MOED",
+   "mesechta": "Shabbos",
+   "raw": "- ‎Ch 114 · Rm 322 ⁧לֹא תַעֲשֶׂה⁩ — not to inflict punishment on Shabbat (Shemot 35:3)",
+   "ch_spec": "114",
+   "rm_spec": "322",
+   "ch_list": [
+    114
+   ],
+   "rm_list": [
+    322
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to inflict punishment on Shabbat (Shemot 35:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 114,
+    "rm": 322,
+    "record": "lo-saaseh-322",
+    "v2_chinuch": 114,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 106,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 9 · Rm 156 ⁧עֲשֵׂה⁩ — Removing chametz (Shemot 12:15)",
+   "ch_spec": "9",
+   "rm_spec": "156",
+   "ch_list": [
+    9
+   ],
+   "rm_list": [
+    156
+   ],
+   "polarity": "aseh",
+   "desc": "Removing chametz (Shemot 12:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 9,
+    "rm": 156,
+    "record": "aseh-156",
+    "v2_chinuch": 9,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 107,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 21 · Rm 157 ⁧עֲשֵׂה⁩ — Sippur Yetzias Mitzrayim (Shemot 13:8)",
+   "ch_spec": "21",
+   "rm_spec": "157",
+   "ch_list": [
+    21
+   ],
+   "rm_list": [
+    157
+   ],
+   "polarity": "aseh",
+   "desc": "Sippur Yetzias Mitzrayim (Shemot 13:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 21,
+    "rm": 157,
+    "record": "aseh-157",
+    "v2_chinuch": 21,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 108,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 10 · Rm 158 ⁧עֲשֵׂה⁩ — Eating Matzah (Shemot 12:18)",
+   "ch_spec": "10",
+   "rm_spec": "158",
+   "ch_list": [
+    10
+   ],
+   "rm_list": [
+    158
+   ],
+   "polarity": "aseh",
+   "desc": "Eating Matzah (Shemot 12:18)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 10,
+    "rm": 158,
+    "record": "aseh-158",
+    "v2_chinuch": 10,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 109,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 297 · Rm 159 ⁧עֲשֵׂה⁩ — Resting on the 1st day (Vayikra 23:7)",
+   "ch_spec": "297",
+   "rm_spec": "159",
+   "ch_list": [
+    297
+   ],
+   "rm_list": [
+    159
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on the 1st day (Vayikra 23:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 297,
+    "rm": 159,
+    "record": "aseh-159",
+    "v2_chinuch": 297,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 110,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 300 · Rm 160 ⁧עֲשֵׂה⁩ — Resting on the 7th day (Vayikra 23:8)",
+   "ch_spec": "300",
+   "rm_spec": "160",
+   "ch_list": [
+    300
+   ],
+   "rm_list": [
+    160
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on the 7th day (Vayikra 23:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 300,
+    "rm": 160,
+    "record": "aseh-160",
+    "v2_chinuch": 300,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 111,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 5 · Rm 55 ⁧עֲשֵׂה⁩ — Slaughtering the Korban Pesach (Shemot 12:6)",
+   "ch_spec": "5",
+   "rm_spec": "55",
+   "ch_list": [
+    5
+   ],
+   "rm_list": [
+    55
+   ],
+   "polarity": "aseh",
+   "desc": "Slaughtering the Korban Pesach (Shemot 12:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 5,
+    "rm": 55,
+    "record": "aseh-55",
+    "v2_chinuch": 5,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 112,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 6 · Rm 56 ⁧עֲשֵׂה⁩ — Eating the Korban Pesach (Shemot 12:8)",
+   "ch_spec": "6",
+   "rm_spec": "56",
+   "ch_list": [
+    6
+   ],
+   "rm_list": [
+    56
+   ],
+   "polarity": "aseh",
+   "desc": "Eating the Korban Pesach (Shemot 12:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 6,
+    "rm": 56,
+    "record": "aseh-56",
+    "v2_chinuch": 6,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 113,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 380/381 · Rm 57/58 ⁧עֲשֵׂה⁩ — Pesach Sheni, slaughtering & eating (Bamidbar 9:11)",
+   "ch_spec": "380/381",
+   "rm_spec": "57/58",
+   "ch_list": [
+    380,
+    381
+   ],
+   "rm_list": [
+    57,
+    58
+   ],
+   "polarity": "aseh",
+   "desc": "Pesach Sheni, slaughtering & eating (Bamidbar 9:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 380,
+    "rm": 57,
+    "record": "aseh-57",
+    "v2_chinuch": 380,
+    "score": 0.4,
+    "status": "OK"
+   },
+   {
+    "ch": 381,
+    "rm": 58,
+    "record": "aseh-58",
+    "v2_chinuch": 381,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 114,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 299 · Rm 43 ⁧עֲשֵׂה⁩ — Pesach Musaf offering (Bamidbar 28:19)",
+   "ch_spec": "299",
+   "rm_spec": "43",
+   "ch_list": [
+    299
+   ],
+   "rm_list": [
+    43
+   ],
+   "polarity": "aseh",
+   "desc": "Pesach Musaf offering (Bamidbar 28:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 299,
+    "rm": 43,
+    "record": "aseh-43",
+    "v2_chinuch": 299,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 115,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 19/12 · Rm 197/198 ⁧לֹא תַעֲשֶׂה⁩ — not to eat chametz or an admixture of it (Shemot 13:3; 12:20)",
+   "ch_spec": "19/12",
+   "rm_spec": "197/198",
+   "ch_list": [
+    19,
+    12
+   ],
+   "rm_list": [
+    197,
+    198
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat chametz or an admixture of it (Shemot 13:3; 12:20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 19,
+    "rm": 197,
+    "record": "lo-saaseh-197",
+    "v2_chinuch": 19,
+    "score": 0.5,
+    "status": "OK"
+   },
+   {
+    "ch": 12,
+    "rm": 198,
+    "record": "lo-saaseh-198",
+    "v2_chinuch": 12,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 116,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 485 · Rm 199 ⁧לֹא תַעֲשֶׂה⁩ — not to eat chametz after midday on 14 Nissan (Devarim 16:3)",
+   "ch_spec": "485",
+   "rm_spec": "199",
+   "ch_list": [
+    485
+   ],
+   "rm_list": [
+    199
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat chametz after midday on 14 Nissan (Devarim 16:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 485,
+    "rm": 199,
+    "record": "lo-saaseh-199",
+    "v2_chinuch": 485,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 117,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 20/11 · Rm 200/201 ⁧לֹא תַעֲשֶׂה⁩ — chametz not to be seen or possessed (Shemot 13:7; 12:19)",
+   "ch_spec": "20/11",
+   "rm_spec": "200/201",
+   "ch_list": [
+    20,
+    11
+   ],
+   "rm_list": [
+    200,
+    201
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "chametz not to be seen or possessed (Shemot 13:7; 12:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 20,
+    "rm": 200,
+    "record": "lo-saaseh-200",
+    "v2_chinuch": 20,
+    "score": 0.5,
+    "status": "OK"
+   },
+   {
+    "ch": 11,
+    "rm": 201,
+    "record": "lo-saaseh-201",
+    "v2_chinuch": 11,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 118,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 298/301 · Rm 323/324 ⁧לֹא תַעֲשֶׂה⁩ — not to work on the 1st/7th day of Pesach (Vayikra 23:7–8)",
+   "ch_spec": "298/301",
+   "rm_spec": "323/324",
+   "ch_list": [
+    298,
+    301
+   ],
+   "rm_list": [
+    323,
+    324
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to work on the 1st/7th day of Pesach (Vayikra 23:7–8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 298,
+    "rm": 323,
+    "record": "lo-saaseh-323",
+    "v2_chinuch": 298,
+    "score": 0.75,
+    "status": "OK"
+   },
+   {
+    "ch": 301,
+    "rm": 324,
+    "record": "lo-saaseh-324",
+    "v2_chinuch": 301,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 119,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 8 · Rm 117 ⁧לֹא תַעֲשֶׂה⁩ — not to leave Korban Pesach meat till morning (Shemot 12:10)",
+   "ch_spec": "8",
+   "rm_spec": "117",
+   "ch_list": [
+    8
+   ],
+   "rm_list": [
+    117
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to leave Korban Pesach meat till morning (Shemot 12:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 8,
+    "rm": 117,
+    "record": "lo-saaseh-117",
+    "v2_chinuch": 8,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 120,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 16 · Rm 121 ⁧לֹא תַעֲשֶׂה⁩ — not to break a bone of the Korban Pesach (Shemot 12:46)",
+   "ch_spec": "16",
+   "rm_spec": "121",
+   "ch_list": [
+    16
+   ],
+   "rm_list": [
+    121
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to break a bone of the Korban Pesach (Shemot 12:46)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 16,
+    "rm": 121,
+    "record": "lo-saaseh-121",
+    "v2_chinuch": 16,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 121,
+   "seder": "MOED",
+   "mesechta": "Pesachim",
+   "raw": "- ‎Ch 7 · Rm 125 ⁧לֹא תַעֲשֶׂה⁩ — not to eat it boiled or raw (Shemot 12:9)",
+   "ch_spec": "7",
+   "rm_spec": "125",
+   "ch_list": [
+    7
+   ],
+   "rm_list": [
+    125
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat it boiled or raw (Shemot 12:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 7,
+    "rm": 125,
+    "record": "lo-saaseh-125",
+    "v2_chinuch": 7,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 124,
+   "seder": "MOED",
+   "mesechta": "Shekalim",
+   "raw": "- ‎Ch 105 · Rm 171 ⁧עֲשֵׂה⁩ — Giving the annual half-shekel (Shemot 30:13)",
+   "ch_spec": "105",
+   "rm_spec": "171",
+   "ch_list": [
+    105
+   ],
+   "rm_list": [
+    171
+   ],
+   "polarity": "aseh",
+   "desc": "Giving the annual half-shekel (Shemot 30:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 105,
+    "rm": 171,
+    "record": "aseh-171",
+    "v2_chinuch": 105,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 127,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 313 · Rm 164 ⁧עֲשֵׂה⁩ — Fasting on Yom Kippur (Vayikra 23:27)",
+   "ch_spec": "313",
+   "rm_spec": "164",
+   "ch_list": [
+    313
+   ],
+   "rm_list": [
+    164
+   ],
+   "polarity": "aseh",
+   "desc": "Fasting on Yom Kippur (Vayikra 23:27)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 313,
+    "rm": 164,
+    "record": "aseh-164",
+    "v2_chinuch": 313,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 128,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 317 · Rm 165 ⁧עֲשֵׂה⁩ — Resting on Yom Kippur (Vayikra 23:32)",
+   "ch_spec": "317",
+   "rm_spec": "165",
+   "ch_list": [
+    317
+   ],
+   "rm_list": [
+    165
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on Yom Kippur (Vayikra 23:32)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 317,
+    "rm": 165,
+    "record": "aseh-165",
+    "v2_chinuch": 317,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 129,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 185 · Rm 49 ⁧עֲשֵׂה⁩ — The Yom Kippur service/Avodah (Vayikra 16:3–34)",
+   "ch_spec": "185",
+   "rm_spec": "49",
+   "ch_list": [
+    185
+   ],
+   "rm_list": [
+    49
+   ],
+   "polarity": "aseh",
+   "desc": "The Yom Kippur service/Avodah (Vayikra 16:3–34)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 185,
+    "rm": 49,
+    "record": "aseh-49",
+    "v2_chinuch": 185,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 130,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 314 · Rm 48 ⁧עֲשֵׂה⁩ — Yom Kippur Musaf offering (Bamidbar 29:7–8)",
+   "ch_spec": "314",
+   "rm_spec": "48",
+   "ch_list": [
+    314
+   ],
+   "rm_list": [
+    48
+   ],
+   "polarity": "aseh",
+   "desc": "Yom Kippur Musaf offering (Bamidbar 29:7–8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 314,
+    "rm": 48,
+    "record": "aseh-48",
+    "v2_chinuch": 314,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 131,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 316 · Rm 196 ⁧לֹא תַעֲשֶׂה⁩ — not to eat or drink on Yom Kippur (Vayikra 23:29)",
+   "ch_spec": "316",
+   "rm_spec": "196",
+   "ch_list": [
+    316
+   ],
+   "rm_list": [
+    196
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat or drink on Yom Kippur (Vayikra 23:29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 316,
+    "rm": 196,
+    "record": "lo-saaseh-196",
+    "v2_chinuch": 316,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 132,
+   "seder": "MOED",
+   "mesechta": "Yoma",
+   "raw": "- ‎Ch 315 · Rm 327 ⁧לֹא תַעֲשֶׂה⁩ — not to work on Yom Kippur (Vayikra 23:31)",
+   "ch_spec": "315",
+   "rm_spec": "327",
+   "ch_list": [
+    315
+   ],
+   "rm_list": [
+    327
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to work on Yom Kippur (Vayikra 23:31)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 315,
+    "rm": 327,
+    "record": "lo-saaseh-327",
+    "v2_chinuch": 319,
+    "score": 0.75,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-329",
+    "alt_score": 0.25,
+    "alt_intro": "Not to work on the eighth day of the festival [of Sukkot], as [Leviticus 23:36] states concerning it: \"Do not ",
+    "v2_intro": "Not to work on Yom Kippur, as [Leviticus 23:28] states concerning it: \"Do not do any servile12The verse is quo"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 135,
+   "seder": "MOED",
+   "mesechta": "Sukkah",
+   "raw": "- ‎Ch 325 · Rm 168 ⁧עֲשֵׂה⁩ — Dwelling in a Sukkah (Vayikra 23:42)",
+   "ch_spec": "325",
+   "rm_spec": "168",
+   "ch_list": [
+    325
+   ],
+   "rm_list": [
+    168
+   ],
+   "polarity": "aseh",
+   "desc": "Dwelling in a Sukkah (Vayikra 23:42)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 325,
+    "rm": 168,
+    "record": "aseh-168",
+    "v2_chinuch": 325,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 136,
+   "seder": "MOED",
+   "mesechta": "Sukkah",
+   "raw": "- ‎Ch 324 · Rm 169 ⁧עֲשֵׂה⁩ — Taking the Lulav/Four Species (Vayikra 23:40)",
+   "ch_spec": "324",
+   "rm_spec": "169",
+   "ch_list": [
+    324
+   ],
+   "rm_list": [
+    169
+   ],
+   "polarity": "aseh",
+   "desc": "Taking the Lulav/Four Species (Vayikra 23:40)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 324,
+    "rm": 169,
+    "record": "aseh-169",
+    "v2_chinuch": 324,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 137,
+   "seder": "MOED",
+   "mesechta": "Sukkah",
+   "raw": "- ‎Ch 318 · Rm 166 ⁧עֲשֵׂה⁩ — Resting on the 1st day of Sukkot (Vayikra 23:35)",
+   "ch_spec": "318",
+   "rm_spec": "166",
+   "ch_list": [
+    318
+   ],
+   "rm_list": [
+    166
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on the 1st day of Sukkot (Vayikra 23:35)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 318,
+    "rm": 166,
+    "record": "aseh-166",
+    "v2_chinuch": 318,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 138,
+   "seder": "MOED",
+   "mesechta": "Sukkah",
+   "raw": "- ‎Ch 320 · Rm 50 ⁧עֲשֵׂה⁩ — Sukkot Musaf offering (Bamidbar 29:12–34)",
+   "ch_spec": "320",
+   "rm_spec": "50",
+   "ch_list": [
+    320
+   ],
+   "rm_list": [
+    50
+   ],
+   "polarity": "aseh",
+   "desc": "Sukkot Musaf offering (Bamidbar 29:12–34)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 320,
+    "rm": 50,
+    "record": "aseh-50",
+    "v2_chinuch": 320,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 139,
+   "seder": "MOED",
+   "mesechta": "Sukkah",
+   "raw": "- ‎Ch 319/323 · Rm 328/329 ⁧לֹא תַעֲשֶׂה⁩ — not to work on the 1st/8th day of Sukkot (Vayikra 23:35–36)",
+   "ch_spec": "319/323",
+   "rm_spec": "328/329",
+   "ch_list": [
+    319,
+    323
+   ],
+   "rm_list": [
+    328,
+    329
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to work on the 1st/8th day of Sukkot (Vayikra 23:35–36)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 319,
+    "rm": 328,
+    "record": "lo-saaseh-328",
+    "v2_chinuch": 323,
+    "score": 0.75,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-327",
+    "alt_score": 0.75,
+    "alt_intro": "Not to work on Yom Kippur, as [Leviticus 23:28] states concerning it: \"Do not do any servile12The verse is quo",
+    "v2_intro": "Not to work on the first day of the festival [of Sukkot], as [Leviticus 23:35] states concerning it: \"Do not d"
+   },
+   {
+    "ch": 323,
+    "rm": 329,
+    "record": "lo-saaseh-329",
+    "v2_chinuch": 315,
+    "score": 0.75,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-328",
+    "alt_score": 0.75,
+    "alt_intro": "Not to work on the first day of the festival [of Sukkot], as [Leviticus 23:35] states concerning it: \"Do not d",
+    "v2_intro": "Not to work on the eighth day of the festival [of Sukkot], as [Leviticus 23:36] states concerning it: \"Do not "
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 145,
+   "seder": "MOED",
+   "mesechta": "Rosh Hashanah",
+   "raw": "- ‎Ch 310 · Rm 163 ⁧עֲשֵׂה⁩ — Resting on Rosh Hashana (Vayikra 23:24)",
+   "ch_spec": "310",
+   "rm_spec": "163",
+   "ch_list": [
+    310
+   ],
+   "rm_list": [
+    163
+   ],
+   "polarity": "aseh",
+   "desc": "Resting on Rosh Hashana (Vayikra 23:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 310,
+    "rm": 163,
+    "record": "aseh-163",
+    "v2_chinuch": 310,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 146,
+   "seder": "MOED",
+   "mesechta": "Rosh Hashanah",
+   "raw": "- ‎Ch 405 · Rm 170 ⁧עֲשֵׂה⁩ — Hearing the Shofar (Bamidbar 29:1)",
+   "ch_spec": "405",
+   "rm_spec": "170",
+   "ch_list": [
+    405
+   ],
+   "rm_list": [
+    170
+   ],
+   "polarity": "aseh",
+   "desc": "Hearing the Shofar (Bamidbar 29:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 405,
+    "rm": 170,
+    "record": "aseh-170",
+    "v2_chinuch": 405,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 147,
+   "seder": "MOED",
+   "mesechta": "Rosh Hashanah",
+   "raw": "- ‎Ch 312 · Rm 47 ⁧עֲשֵׂה⁩ — Rosh Hashana Musaf offering (Bamidbar 29:1–6)",
+   "ch_spec": "312",
+   "rm_spec": "47",
+   "ch_list": [
+    312
+   ],
+   "rm_list": [
+    47
+   ],
+   "polarity": "aseh",
+   "desc": "Rosh Hashana Musaf offering (Bamidbar 29:1–6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 312,
+    "rm": 47,
+    "record": "aseh-47",
+    "v2_chinuch": 312,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 148,
+   "seder": "MOED",
+   "mesechta": "Rosh Hashanah",
+   "raw": "- ‎Ch 4 · Rm 153 ⁧עֲשֵׂה⁩ — Sanctifying the new month/Kiddush HaChodesh (Shemot 12:2)",
+   "ch_spec": "4",
+   "rm_spec": "153",
+   "ch_list": [
+    4
+   ],
+   "rm_list": [
+    153
+   ],
+   "polarity": "aseh",
+   "desc": "Sanctifying the new month/Kiddush HaChodesh (Shemot 12:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 4,
+    "rm": 153,
+    "record": "aseh-153",
+    "v2_chinuch": 4,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 149,
+   "seder": "MOED",
+   "mesechta": "Rosh Hashanah",
+   "raw": "- ‎Ch 311 · Rm 326 ⁧לֹא תַעֲשֶׂה⁩ — not to work on Rosh Hashana (Vayikra 23:25)",
+   "ch_spec": "311",
+   "rm_spec": "326",
+   "ch_list": [
+    311
+   ],
+   "rm_list": [
+    326
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to work on Rosh Hashana (Vayikra 23:25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 311,
+    "rm": 326,
+    "record": "lo-saaseh-326",
+    "v2_chinuch": 311,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 153,
+   "seder": "MOED",
+   "mesechta": "Taanis",
+   "raw": "- ‎Ch 384 · Rm 59 ⁧עֲשֵׂה⁩ — Blowing trumpets in a time of communal distress (Bamidbar 10:9)",
+   "ch_spec": "384",
+   "rm_spec": "59",
+   "ch_list": [
+    384
+   ],
+   "rm_list": [
+    59
+   ],
+   "polarity": "aseh",
+   "desc": "Blowing trumpets in a time of communal distress (Bamidbar 10:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 384,
+    "rm": 59,
+    "record": "aseh-59",
+    "v2_chinuch": 384,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 162,
+   "seder": "MOED",
+   "mesechta": "Chagigah",
+   "raw": "- ‎Ch 88 · Rm 52 ⁧עֲשֵׂה⁩ — The three pilgrimage festivals/Aliyah L'Regel (Shemot 23:14)",
+   "ch_spec": "88",
+   "rm_spec": "52",
+   "ch_list": [
+    88
+   ],
+   "rm_list": [
+    52
+   ],
+   "polarity": "aseh",
+   "desc": "The three pilgrimage festivals/Aliyah L'Regel (Shemot 23:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 88,
+    "rm": 52,
+    "record": "aseh-52",
+    "v2_chinuch": 88,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 163,
+   "seder": "MOED",
+   "mesechta": "Chagigah",
+   "raw": "- ‎Ch 489 · Rm 53 ⁧עֲשֵׂה⁩ — Appearing before Hashem on the festivals/Re'iyah (Devarim 16:16)",
+   "ch_spec": "489",
+   "rm_spec": "53",
+   "ch_list": [
+    489
+   ],
+   "rm_list": [
+    53
+   ],
+   "polarity": "aseh",
+   "desc": "Appearing before Hashem on the festivals/Re'iyah (Devarim 16:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 489,
+    "rm": 53,
+    "record": "aseh-53",
+    "v2_chinuch": 489,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 164,
+   "seder": "MOED",
+   "mesechta": "Chagigah",
+   "raw": "- ‎Ch 488 · Rm 54 ⁧עֲשֵׂה⁩ — Rejoicing on the festivals/Simcha (Devarim 16:14)",
+   "ch_spec": "488",
+   "rm_spec": "54",
+   "ch_list": [
+    488
+   ],
+   "rm_list": [
+    54
+   ],
+   "polarity": "aseh",
+   "desc": "Rejoicing on the festivals/Simcha (Devarim 16:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 488,
+    "rm": 54,
+    "record": "aseh-54",
+    "v2_chinuch": 488,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 171,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 598 · Rm 80 ⁧עֲשֵׂה⁩ — Yibum, levirate marriage (Devarim 25:5)",
+   "ch_spec": "598",
+   "rm_spec": "80",
+   "ch_list": [
+    598
+   ],
+   "rm_list": [
+    80
+   ],
+   "polarity": "aseh",
+   "desc": "Yibum, levirate marriage (Devarim 25:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 598,
+    "rm": 80,
+    "record": "aseh-80",
+    "v2_chinuch": 392,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-216",
+    "alt_score": 0.5,
+    "alt_intro": "To marry the widow of one's brother who died childless, as [Deuteronomy 25:5] states: \"Her yavam shall come un",
+    "v2_intro": "To redeem firstborn sons, as [Numbers 18:15] states: \"However, you must surely redeem first-born humans.\""
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 172,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 599 · Rm 81 ⁧עֲשֵׂה⁩ — Chalitzah (Devarim 25:7–9)",
+   "ch_spec": "599",
+   "rm_spec": "81",
+   "ch_list": [
+    599
+   ],
+   "rm_list": [
+    81
+   ],
+   "polarity": "aseh",
+   "desc": "Chalitzah (Devarim 25:7–9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 599,
+    "rm": 81,
+    "record": "aseh-81",
+    "v2_chinuch": 22,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-217",
+    "alt_score": 0.0,
+    "alt_intro": "To remove the yavam's shoe [if he does not marry his brother's widow], as [Deuteronomy 25:9] states: \"And she ",
+    "v2_intro": "To redeem a firstling donkey, as [Exodus 34:20] states: \"Redeem a firstling donkey with a sheep.\""
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 173,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 597 · Rm 357 ⁧לֹא תַעֲשֶׂה⁩ — the widow of a childless husband may not marry outside the yavam (Devarim 25:5)",
+   "ch_spec": "597",
+   "rm_spec": "357",
+   "ch_list": [
+    597
+   ],
+   "rm_list": [
+    357
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the widow of a childless husband may not marry outside the yavam (Devarim 25:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 597,
+    "rm": 357,
+    "record": "lo-saaseh-357",
+    "v2_chinuch": 597,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 174,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 188–206 · Rm 330–345 ⁧לֹא תַעֲשֶׂה⁩ — the forbidden relations/arayot and related sexual prohibitions (approx. range) (Vayikra 18:6–23)",
+   "ch_spec": "188–206",
+   "rm_spec": "330–345",
+   "ch_list": [
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ],
+   "rm_list": [
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the forbidden relations/arayot and related sexual prohibitions (approx. range) (Vayikra 18:6–23)"
+  },
+  "mode": "UNEVEN",
+  "checks": []
+ },
+ {
+  "entry": {
+   "line": 175,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 266 · Rm 158 ⁧לֹא תַעֲשֶׂה⁩ — a kohen may not marry a zonah (Vayikra 21:7)",
+   "ch_spec": "266",
+   "rm_spec": "158",
+   "ch_list": [
+    266
+   ],
+   "rm_list": [
+    158
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a kohen may not marry a zonah (Vayikra 21:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 266,
+    "rm": 158,
+    "record": "lo-saaseh-158",
+    "v2_chinuch": 266,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 176,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 267 · Rm 159 ⁧לֹא תַעֲשֶׂה⁩ — a kohen may not marry a chalalah (Vayikra 21:7)",
+   "ch_spec": "267",
+   "rm_spec": "159",
+   "ch_list": [
+    267
+   ],
+   "rm_list": [
+    159
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a kohen may not marry a chalalah (Vayikra 21:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 267,
+    "rm": 159,
+    "record": "lo-saaseh-159",
+    "v2_chinuch": 267,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 177,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 268 · Rm 160 ⁧לֹא תַעֲשֶׂה⁩ — a kohen may not marry a divorcee (Vayikra 21:7)",
+   "ch_spec": "268",
+   "rm_spec": "160",
+   "ch_list": [
+    268
+   ],
+   "rm_list": [
+    160
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a kohen may not marry a divorcee (Vayikra 21:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 268,
+    "rm": 160,
+    "record": "lo-saaseh-160",
+    "v2_chinuch": 268,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 178,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 560 · Rm 354 ⁧לֹא תַעֲשֶׂה⁩ — a mamzer may not marry into the congregation (Devarim 23:2)",
+   "ch_spec": "560",
+   "rm_spec": "354",
+   "ch_list": [
+    560
+   ],
+   "rm_list": [
+    354
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a mamzer may not marry into the congregation (Devarim 23:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 560,
+    "rm": 354,
+    "record": "lo-saaseh-354",
+    "v2_chinuch": 560,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 179,
+   "seder": "NASHIM",
+   "mesechta": "Yevamos",
+   "raw": "- ‎Ch 561 · Rm 53 ⁧לֹא תַעֲשֶׂה⁩ — not to intermarry with an Ammonite/Moabite (Devarim 23:3)",
+   "ch_spec": "561",
+   "rm_spec": "53",
+   "ch_list": [
+    561
+   ],
+   "rm_list": [
+    53
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to intermarry with an Ammonite/Moabite (Devarim 23:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 561,
+    "rm": 53,
+    "record": "lo-saaseh-53",
+    "v2_chinuch": 561,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 182,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 552 · Rm 70 ⁧עֲשֵׂה⁩ — Kiddushin, betrothal (Devarim 24:1)",
+   "ch_spec": "552",
+   "rm_spec": "70",
+   "ch_list": [
+    552
+   ],
+   "rm_list": [
+    70
+   ],
+   "polarity": "aseh",
+   "desc": "Kiddushin, betrothal (Devarim 24:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 552,
+    "rm": 70,
+    "record": "aseh-70",
+    "v2_chinuch": 128,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-213",
+    "alt_score": 0.33,
+    "alt_intro": "To have sexual relations [only within] marriage, as [Deuteronomy 24:1] states: \"If a man takes a woman [as a w",
+    "v2_intro": "For an individual to offer a sacrifice if he is in doubt whether or not he transgressed a prohibition for whic"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 183,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 46 · Rm 262 ⁧לֹא תַעֲשֶׂה⁩ — not to withhold food, clothing, or conjugal rights/onah (Shemot 21:10)",
+   "ch_spec": "46",
+   "rm_spec": "262",
+   "ch_list": [
+    46
+   ],
+   "rm_list": [
+    262
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to withhold food, clothing, or conjugal rights/onah (Shemot 21:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 46,
+    "rm": 262,
+    "record": "lo-saaseh-262",
+    "v2_chinuch": 46,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 184,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 581 · Rm 311 ⁧לֹא תַעֲשֶׂה⁩ — not to take a bridegroom from his home for public duty in his first year (Devarim 24:5)",
+   "ch_spec": "581",
+   "rm_spec": "311",
+   "ch_list": [
+    581
+   ],
+   "rm_list": [
+    311
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take a bridegroom from his home for public duty in his first year (Devarim 24:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 581,
+    "rm": 311,
+    "record": "lo-saaseh-311",
+    "v2_chinuch": 581,
+    "score": 0.38,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 185,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 554 · Rm 359 ⁧לֹא תַעֲשֶׂה⁩ — not to divorce a wife after falsely defaming her (motzi shem ra) (Devarim 22:19)",
+   "ch_spec": "554",
+   "rm_spec": "359",
+   "ch_list": [
+    554
+   ],
+   "rm_list": [
+    359
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to divorce a wife after falsely defaming her (motzi shem ra) (Devarim 22:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 554,
+    "rm": 359,
+    "record": "lo-saaseh-359",
+    "v2_chinuch": 554,
+    "score": 0.12,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 186,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 558 · Rm 358 ⁧לֹא תַעֲשֶׂה⁩ — a rapist forced to marry his victim may not divorce her (Devarim 22:29)",
+   "ch_spec": "558",
+   "rm_spec": "358",
+   "ch_list": [
+    558
+   ],
+   "rm_list": [
+    358
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a rapist forced to marry his victim may not divorce her (Devarim 22:29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 558,
+    "rm": 358,
+    "record": "lo-saaseh-358",
+    "v2_chinuch": 558,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 187,
+   "seder": "NASHIM",
+   "mesechta": "Kesubos",
+   "raw": "- ‎Ch 61/557 · Rm 300–302 ⁧עֲשֵׂה⁩ — the seducer/violator of an unbetrothed virgin (Shemot 22:15–16; Devarim 22:28–29)",
+   "ch_spec": "61/557",
+   "rm_spec": "300–302",
+   "ch_list": [
+    61,
+    557
+   ],
+   "rm_list": [
+    300,
+    301,
+    302
+   ],
+   "polarity": "aseh",
+   "desc": "the seducer/violator of an unbetrothed virgin (Shemot 22:15–16; Devarim 22:28–29)"
+  },
+  "mode": "UNEVEN",
+  "checks": []
+ },
+ {
+  "entry": {
+   "line": 190,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 575 · Rm 203 ⁧עֲשֵׂה⁩ — fulfilling one's utterance (Devarim 23:24)",
+   "ch_spec": "575",
+   "rm_spec": "203",
+   "ch_list": [
+    575
+   ],
+   "rm_list": [
+    203
+   ],
+   "polarity": "aseh",
+   "desc": "fulfilling one's utterance (Devarim 23:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 575,
+    "rm": 203,
+    "record": "aseh-203",
+    "v2_chinuch": 541,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-94",
+    "alt_score": 0.0,
+    "alt_intro": "For a person to fulfill any [promise] which he utters, be it a sacrifice, [a gift to] charity, or the like, as",
+    "v2_intro": "To [help a colleague] load a burden unto a beast, as [Deuteronomy 22:4] states: \" You shall lift it up with hi"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 191,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 406 · Rm 206 ⁧עֲשֵׂה⁩ — rules for annulment of vows (Bamidbar 30:2–17)",
+   "ch_spec": "406",
+   "rm_spec": "206",
+   "ch_list": [
+    406
+   ],
+   "rm_list": [
+    206
+   ],
+   "polarity": "aseh",
+   "desc": "rules for annulment of vows (Bamidbar 30:2–17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 406,
+    "rm": 206,
+    "record": "aseh-206",
+    "v2_chinuch": 243,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-95",
+    "alt_score": 0.25,
+    "alt_intro": "To carry out the laws regarding the nullification of vows, as mentioned in the Torah.",
+    "v2_intro": "To love every member of our people, as [Leviticus 19:18] states: \"And you shall love your neighbor as yourself"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 192,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 30 · Rm 62 ⁧לֹא תַעֲשֶׂה⁩ — not to swear a vain oath (Shemot 20:7)",
+   "ch_spec": "30",
+   "rm_spec": "62",
+   "ch_list": [
+    30
+   ],
+   "rm_list": [
+    62
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to swear a vain oath (Shemot 20:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 30,
+    "rm": 62,
+    "record": "lo-saaseh-62",
+    "v2_chinuch": 30,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 193,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 227 · Rm 61 ⁧לֹא תַעֲשֶׂה⁩ — not to violate an oath of utterance (Vayikra 19:12)",
+   "ch_spec": "227",
+   "rm_spec": "61",
+   "ch_list": [
+    227
+   ],
+   "rm_list": [
+    61
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to violate an oath of utterance (Vayikra 19:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 227,
+    "rm": 61,
+    "record": "lo-saaseh-61",
+    "v2_chinuch": 227,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 194,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 407 · Rm 157 ⁧לֹא תַעֲשֶׂה⁩ — not to break a vow, even without an oath (Bamidbar 30:3)",
+   "ch_spec": "407",
+   "rm_spec": "157",
+   "ch_list": [
+    407
+   ],
+   "rm_list": [
+    157
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to break a vow, even without an oath (Bamidbar 30:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 407,
+    "rm": 157,
+    "record": "lo-saaseh-157",
+    "v2_chinuch": 407,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 195,
+   "seder": "NASHIM",
+   "mesechta": "Nedarim",
+   "raw": "- ‎Ch 574 · Rm 155 ⁧לֹא תַעֲשֶׂה⁩ — not to delay payment of a vow (Devarim 23:22)",
+   "ch_spec": "574",
+   "rm_spec": "155",
+   "ch_list": [
+    574
+   ],
+   "rm_list": [
+    155
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to delay payment of a vow (Devarim 23:22)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 574,
+    "rm": 155,
+    "record": "lo-saaseh-155",
+    "v2_chinuch": 574,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 198,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 374 · Rm 593 ⁧עֲשֵׂה⁩ — letting the hair grow (Bamidbar 6:5)",
+   "ch_spec": "374",
+   "rm_spec": "593",
+   "ch_list": [
+    374
+   ],
+   "rm_list": [
+    593
+   ],
+   "polarity": "aseh",
+   "desc": "letting the hair grow (Bamidbar 6:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 374,
+    "rm": 593,
+    "status": "NO_RECORD",
+    "other_polarity_record": null
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 199,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 377 · Rm 597 ⁧עֲשֵׂה⁩ — shaving the hair and bringing offerings at completion (Bamidbar 6:9, 18)",
+   "ch_spec": "377",
+   "rm_spec": "597",
+   "ch_list": [
+    377
+   ],
+   "rm_list": [
+    597
+   ],
+   "polarity": "aseh",
+   "desc": "shaving the hair and bringing offerings at completion (Bamidbar 6:9, 18)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 377,
+    "rm": 597,
+    "status": "NO_RECORD",
+    "other_polarity_record": null
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 200,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 368 · Rm 202 ⁧לֹא תַעֲשֶׂה⁩ — not to drink wine (Bamidbar 6:3–4)",
+   "ch_spec": "368",
+   "rm_spec": "202",
+   "ch_list": [
+    368
+   ],
+   "rm_list": [
+    202
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to drink wine (Bamidbar 6:3–4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 368,
+    "rm": 202,
+    "record": "lo-saaseh-202",
+    "v2_chinuch": 368,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 201,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 369/370/371/372 · Rm 203/204/205/206 ⁧לֹא תַעֲשֶׂה⁩ — not to eat fresh grapes, raisins, kernels, or skins (Bamidbar 6:3–4)",
+   "ch_spec": "369/370/371/372",
+   "rm_spec": "203/204/205/206",
+   "ch_list": [
+    369,
+    370,
+    371,
+    372
+   ],
+   "rm_list": [
+    203,
+    204,
+    205,
+    206
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat fresh grapes, raisins, kernels, or skins (Bamidbar 6:3–4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 369,
+    "rm": 203,
+    "record": "lo-saaseh-203",
+    "v2_chinuch": 369,
+    "score": 0.43,
+    "status": "OK"
+   },
+   {
+    "ch": 370,
+    "rm": 204,
+    "record": "lo-saaseh-204",
+    "v2_chinuch": 370,
+    "score": 0.43,
+    "status": "OK"
+   },
+   {
+    "ch": 371,
+    "rm": 205,
+    "record": "lo-saaseh-205",
+    "v2_chinuch": 371,
+    "score": 0.29,
+    "status": "OK"
+   },
+   {
+    "ch": 372,
+    "rm": 206,
+    "record": "lo-saaseh-206",
+    "v2_chinuch": 372,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 202,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 373 · Rm 209 ⁧לֹא תַעֲשֶׂה⁩ — not to shave (Bamidbar 6:5)",
+   "ch_spec": "373",
+   "rm_spec": "209",
+   "ch_list": [
+    373
+   ],
+   "rm_list": [
+    209
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to shave (Bamidbar 6:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 373,
+    "rm": 209,
+    "record": "lo-saaseh-209",
+    "v2_chinuch": 373,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 203,
+   "seder": "NASHIM",
+   "mesechta": "Nazir",
+   "raw": "- ‎Ch 375/376 · Rm 207/208 ⁧לֹא תַעֲשֶׂה⁩ — not to defile himself for the dead / enter a structure with a corpse (Bamidbar 6:6–7)",
+   "ch_spec": "375/376",
+   "rm_spec": "207/208",
+   "ch_list": [
+    375,
+    376
+   ],
+   "rm_list": [
+    207,
+    208
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to defile himself for the dead / enter a structure with a corpse (Bamidbar 6:6–7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 375,
+    "rm": 207,
+    "record": "lo-saaseh-207",
+    "v2_chinuch": 376,
+    "score": 0.14,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-208",
+    "alt_score": 0.43,
+    "alt_intro": "[For a Nazarite] not to enter below any roof beneath which a corpse is found, as [Leviticus 21:11] states: \"He",
+    "v2_intro": "For a Nazarite not to become impure through contact with a dead body, as [Numbers 6:7] states: \"He may not bec"
+   },
+   {
+    "ch": 376,
+    "rm": 208,
+    "record": "lo-saaseh-208",
+    "v2_chinuch": 375,
+    "score": 0.43,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-207",
+    "alt_score": 0.14,
+    "alt_intro": "For a Nazarite not to become impure through contact with a dead body, as [Numbers 6:7] states: \"He may not bec",
+    "v2_intro": "[For a Nazarite] not to enter below any roof beneath which a corpse is found, as [Leviticus 21:11] states: \"He"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 206,
+   "seder": "NASHIM",
+   "mesechta": "Sotah",
+   "raw": "- ‎Ch 365 · Rm 74 ⁧עֲשֵׂה⁩ — the sotah procedure for a woman suspected of adultery (Bamidbar 5:30)",
+   "ch_spec": "365",
+   "rm_spec": "74",
+   "ch_list": [
+    365
+   ],
+   "rm_list": [
+    74
+   ],
+   "polarity": "aseh",
+   "desc": "the sotah procedure for a woman suspected of adultery (Bamidbar 5:30)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 365,
+    "rm": 74,
+    "record": "aseh-74",
+    "v2_chinuch": 179,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-223",
+    "alt_score": 0.5,
+    "alt_intro": "To carry out the [procedure] prescribed for a sotah, as [Numbers 5:30] states: \"And the priests will carry out",
+    "v2_intro": "For a zav to offer a sacrifice when he becomes purified [after his affliction], as [Leviticus 15:13] states: \""
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 207,
+   "seder": "NASHIM",
+   "mesechta": "Sotah",
+   "raw": "- ‎Ch 366 · Rm 104 ⁧לֹא תַעֲשֶׂה⁩ — no oil in her meal-offering (Bamidbar 5:15)",
+   "ch_spec": "366",
+   "rm_spec": "104",
+   "ch_list": [
+    366
+   ],
+   "rm_list": [
+    104
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "no oil in her meal-offering (Bamidbar 5:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 366,
+    "rm": 104,
+    "record": "lo-saaseh-104",
+    "v2_chinuch": 366,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 208,
+   "seder": "NASHIM",
+   "mesechta": "Sotah",
+   "raw": "- ‎Ch 367 · Rm 105 ⁧לֹא תַעֲשֶׂה⁩ — no frankincense on it (Bamidbar 5:15)",
+   "ch_spec": "367",
+   "rm_spec": "105",
+   "ch_list": [
+    367
+   ],
+   "rm_list": [
+    105
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "no frankincense on it (Bamidbar 5:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 367,
+    "rm": 105,
+    "record": "lo-saaseh-105",
+    "v2_chinuch": 367,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 209,
+   "seder": "NASHIM",
+   "mesechta": "Sotah",
+   "raw": "- *Tangential:* ‎Ch 530 · Rm 181 ⁧עֲשֵׂה⁩ — Eglah Arufah (Devarim 21:4)",
+   "ch_spec": "530",
+   "rm_spec": "181",
+   "ch_list": [
+    530
+   ],
+   "rm_list": [
+    181
+   ],
+   "polarity": "aseh",
+   "desc": "Eglah Arufah (Devarim 21:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 530,
+    "rm": 181,
+    "record": "aseh-181",
+    "v2_chinuch": 530,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 212,
+   "seder": "NASHIM",
+   "mesechta": "Gittin",
+   "raw": "- ‎Ch 579 · Rm 77 ⁧עֲשֵׂה⁩ — divorce by written document (Devarim 24:1)",
+   "ch_spec": "579",
+   "rm_spec": "77",
+   "ch_list": [
+    579
+   ],
+   "rm_list": [
+    77
+   ],
+   "polarity": "aseh",
+   "desc": "divorce by written document (Devarim 24:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 579,
+    "rm": 77,
+    "record": "aseh-77",
+    "v2_chinuch": 176,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-222",
+    "alt_score": 0.25,
+    "alt_intro": "To divorce with a get, as [Deuteronomy 24:1] states: \"And he shall write a bill of divorce for her and place i",
+    "v2_intro": "For a person afflicted with tzara’at to offer a sacrifice after he becomes purified, as [Leviticus 14:1] state"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 213,
+   "seder": "NASHIM",
+   "mesechta": "Gittin",
+   "raw": "- ‎Ch 580 · Rm 356 ⁧לֹא תַעֲשֶׂה⁩ — not to remarry an ex-wife after she married another man (Devarim 24:4)",
+   "ch_spec": "580",
+   "rm_spec": "356",
+   "ch_list": [
+    580
+   ],
+   "rm_list": [
+    356
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to remarry an ex-wife after she married another man (Devarim 24:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 580,
+    "rm": 356,
+    "record": "lo-saaseh-356",
+    "v2_chinuch": 580,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 216,
+   "seder": "NASHIM",
+   "mesechta": "Kiddushin",
+   "raw": "- ‎Ch 552 · Rm 70 ⁧עֲשֵׂה⁩ — acquiring a wife via Kiddushin — process-side counterpart to Kesubos (Devarim 24:1)",
+   "ch_spec": "552",
+   "rm_spec": "70",
+   "ch_list": [
+    552
+   ],
+   "rm_list": [
+    70
+   ],
+   "polarity": "aseh",
+   "desc": "acquiring a wife via Kiddushin — process-side counterpart to Kesubos (Devarim 24:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 552,
+    "rm": 70,
+    "record": "aseh-70",
+    "v2_chinuch": 128,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-213",
+    "alt_score": 0.11,
+    "alt_intro": "To have sexual relations [only within] marriage, as [Deuteronomy 24:1] states: \"If a man takes a woman [as a w",
+    "v2_intro": "For an individual to offer a sacrifice if he is in doubt whether or not he transgressed a prohibition for whic"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 224,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 51 · Rm 237 ⁧עֲשֵׂה⁩ — the goring ox (Shemot 21:35)",
+   "ch_spec": "51",
+   "rm_spec": "237",
+   "ch_list": [
+    51
+   ],
+   "rm_list": [
+    237
+   ],
+   "polarity": "aseh",
+   "desc": "the goring ox (Shemot 21:35)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 51,
+    "rm": 237,
+    "record": "aseh-237",
+    "v2_chinuch": 51,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 225,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 53 · Rm 238 ⁧עֲשֵׂה⁩ — the uncovered pit (Shemot 21:33)",
+   "ch_spec": "53",
+   "rm_spec": "238",
+   "ch_list": [
+    53
+   ],
+   "rm_list": [
+    238
+   ],
+   "polarity": "aseh",
+   "desc": "the uncovered pit (Shemot 21:33)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 53,
+    "rm": 238,
+    "record": "aseh-238",
+    "v2_chinuch": 53,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 226,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 55 · Rm 240 ⁧עֲשֵׂה⁩ — the grazing/damaging animal (Shemot 22:4)",
+   "ch_spec": "55",
+   "rm_spec": "240",
+   "ch_list": [
+    55
+   ],
+   "rm_list": [
+    240
+   ],
+   "polarity": "aseh",
+   "desc": "the grazing/damaging animal (Shemot 22:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 55,
+    "rm": 240,
+    "record": "aseh-240",
+    "v2_chinuch": 55,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 227,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 56 · Rm 241 ⁧עֲשֵׂה⁩ — the spreading fire (Shemot 22:5)",
+   "ch_spec": "56",
+   "rm_spec": "241",
+   "ch_list": [
+    56
+   ],
+   "rm_list": [
+    241
+   ],
+   "polarity": "aseh",
+   "desc": "the spreading fire (Shemot 22:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 56,
+    "rm": 241,
+    "record": "aseh-241",
+    "v2_chinuch": 56,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 228,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 130 · Rm 194 ⁧עֲשֵׂה⁩ — a robber restoring the stolen article (Vayikra 5:23)",
+   "ch_spec": "130",
+   "rm_spec": "194",
+   "ch_list": [
+    130
+   ],
+   "rm_list": [
+    194
+   ],
+   "polarity": "aseh",
+   "desc": "a robber restoring the stolen article (Vayikra 5:23)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 130,
+    "rm": 194,
+    "record": "aseh-194",
+    "v2_chinuch": 130,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 229,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 224 · Rm 244 ⁧לֹא תַעֲשֶׂה⁩ — not to steal money (Vayikra 19:11)",
+   "ch_spec": "224",
+   "rm_spec": "244",
+   "ch_list": [
+    224
+   ],
+   "rm_list": [
+    244
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to steal money (Vayikra 19:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 224,
+    "rm": 244,
+    "record": "lo-saaseh-244",
+    "v2_chinuch": 224,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 230,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 229 · Rm 245 ⁧לֹא תַעֲשֶׂה⁩ — not to commit robbery (Vayikra 19:13)",
+   "ch_spec": "229",
+   "rm_spec": "245",
+   "ch_list": [
+    229
+   ],
+   "rm_list": [
+    245
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to commit robbery (Vayikra 19:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 229,
+    "rm": 245,
+    "record": "lo-saaseh-245",
+    "v2_chinuch": 229,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 231,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Kamma",
+   "raw": "- ‎Ch 49 · Rm 236 ⁧עֲשֵׂה⁩ — the penalty/restitution for injuring another person (Shemot 21:18–19, 22–25)",
+   "ch_spec": "49",
+   "rm_spec": "236",
+   "ch_list": [
+    49
+   ],
+   "rm_list": [
+    236
+   ],
+   "polarity": "aseh",
+   "desc": "the penalty/restitution for injuring another person (Shemot 21:18–19, 22–25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 49,
+    "rm": 236,
+    "record": "aseh-236",
+    "v2_chinuch": 49,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 234,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 57 · Rm 242 ⁧עֲשֵׂה⁩ — the unpaid guardian (shomer chinam) (Shemot 22:6)",
+   "ch_spec": "57",
+   "rm_spec": "242",
+   "ch_list": [
+    57
+   ],
+   "rm_list": [
+    242
+   ],
+   "polarity": "aseh",
+   "desc": "the unpaid guardian (shomer chinam) (Shemot 22:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 57,
+    "rm": 242,
+    "record": "aseh-242",
+    "v2_chinuch": 57,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 235,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 59 · Rm 243 ⁧עֲשֵׂה⁩ — the paid guardian (shomer sachar) (Shemot 22:9)",
+   "ch_spec": "59",
+   "rm_spec": "243",
+   "ch_list": [
+    59
+   ],
+   "rm_list": [
+    243
+   ],
+   "polarity": "aseh",
+   "desc": "the paid guardian (shomer sachar) (Shemot 22:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 59,
+    "rm": 243,
+    "record": "aseh-243",
+    "v2_chinuch": 59,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 236,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 60 · Rm 244 ⁧עֲשֵׂה⁩ — the borrower (sho'el) (Shemot 22:13)",
+   "ch_spec": "60",
+   "rm_spec": "244",
+   "ch_list": [
+    60
+   ],
+   "rm_list": [
+    244
+   ],
+   "polarity": "aseh",
+   "desc": "the borrower (sho'el) (Shemot 22:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 60,
+    "rm": 244,
+    "record": "aseh-244",
+    "v2_chinuch": 60,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 237,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 66 · Rm 197 ⁧עֲשֵׂה⁩ — lending to the poor (Shemot 22:24)",
+   "ch_spec": "66",
+   "rm_spec": "197",
+   "ch_list": [
+    66
+   ],
+   "rm_list": [
+    197
+   ],
+   "polarity": "aseh",
+   "desc": "lending to the poor (Shemot 22:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 66,
+    "rm": 197,
+    "record": "aseh-197",
+    "v2_chinuch": 66,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 238,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 67 · Rm 234 ⁧לֹא תַעֲשֶׂה⁩ — not to press a poor debtor known unable to pay (Shemot 22:24)",
+   "ch_spec": "67",
+   "rm_spec": "234",
+   "ch_list": [
+    67
+   ],
+   "rm_list": [
+    234
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to press a poor debtor known unable to pay (Shemot 22:24)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 67,
+    "rm": 234,
+    "record": "lo-saaseh-234",
+    "v2_chinuch": 67,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 239,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 343 · Rm 235/237 ⁧עֲשֵׂה⁩ — the prohibition on lending/facilitating a loan at interest (Vayikra 25:37; Shemot 22:24)",
+   "ch_spec": "343",
+   "rm_spec": "235/237",
+   "ch_list": [
+    343
+   ],
+   "rm_list": [
+    235,
+    237
+   ],
+   "polarity": "aseh",
+   "desc": "the prohibition on lending/facilitating a loan at interest (Vayikra 25:37; Shemot 22:24)"
+  },
+  "mode": "cluster-1ch",
+  "checks": [
+   {
+    "ch": 343,
+    "rm": 235,
+    "record": "aseh-235",
+    "v2_chinuch": 347,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-235",
+    "alt_score": 0.14,
+    "alt_intro": "Not to lend at interest to a Jew, as [Leviticus 25:37] states: \"Do not lend him your money at interest.\"",
+    "v2_intro": "To have a Canaanite servant serve forever, as [Leviticus 25:46] states: \"You shall have them serve you forever"
+   },
+   {
+    "ch": 343,
+    "rm": 237,
+    "record": "aseh-237",
+    "v2_chinuch": 51,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-235",
+    "alt_score": 0.14,
+    "alt_intro": "Not to lend at interest to a Jew, as [Leviticus 25:37] states: \"Do not lend him your money at interest.\"",
+    "v2_intro": "To judge regarding the damages caused by an ox, as [Exodus 21:35] states: \"If an ox belonging to one person go"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 240,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 572 · Rm 236 ⁧לֹא תַעֲשֶׂה⁩ — the borrower may not give interest to a fellow Jew (Devarim 23:20)",
+   "ch_spec": "572",
+   "rm_spec": "236",
+   "ch_list": [
+    572
+   ],
+   "rm_list": [
+    236
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the borrower may not give interest to a fellow Jew (Devarim 23:20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 572,
+    "rm": 236,
+    "record": "lo-saaseh-236",
+    "v2_chinuch": 572,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 241,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 573 · Rm 198 ⁧עֲשֵׂה⁩ — lending to a non-Jew at interest (Devarim 23:21)",
+   "ch_spec": "573",
+   "rm_spec": "198",
+   "ch_list": [
+    573
+   ],
+   "rm_list": [
+    198
+   ],
+   "polarity": "aseh",
+   "desc": "lending to a non-Jew at interest (Devarim 23:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 573,
+    "rm": 198,
+    "record": "aseh-198",
+    "v2_chinuch": 573,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 242,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 587 · Rm 199 ⁧עֲשֵׂה⁩ — returning a pledge to its needy owner when he needs it (Devarim 24:13)",
+   "ch_spec": "587",
+   "rm_spec": "199",
+   "ch_list": [
+    587
+   ],
+   "rm_list": [
+    199
+   ],
+   "polarity": "aseh",
+   "desc": "returning a pledge to its needy owner when he needs it (Devarim 24:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 587,
+    "rm": 199,
+    "record": "aseh-199",
+    "v2_chinuch": 587,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 243,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 585 · Rm 239 ⁧לֹא תַעֲשֶׂה⁩ — not to take a pledge by force (Devarim 24:10)",
+   "ch_spec": "585",
+   "rm_spec": "239",
+   "ch_list": [
+    585
+   ],
+   "rm_list": [
+    239
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take a pledge by force (Devarim 24:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 585,
+    "rm": 239,
+    "record": "lo-saaseh-239",
+    "v2_chinuch": 585,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 244,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 586 · Rm 240 ⁧לֹא תַעֲשֶׂה⁩ — not to withhold a needed pledge from its owner (Devarim 24:12)",
+   "ch_spec": "586",
+   "rm_spec": "240",
+   "ch_list": [
+    586
+   ],
+   "rm_list": [
+    240
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to withhold a needed pledge from its owner (Devarim 24:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 586,
+    "rm": 240,
+    "record": "lo-saaseh-240",
+    "v2_chinuch": 586,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 245,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 591 · Rm 241 ⁧לֹא תַעֲשֶׂה⁩ — not to take a widow's garment as a pledge (Devarim 24:17)",
+   "ch_spec": "591",
+   "rm_spec": "241",
+   "ch_list": [
+    591
+   ],
+   "rm_list": [
+    241
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take a widow's garment as a pledge (Devarim 24:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 591,
+    "rm": 241,
+    "record": "lo-saaseh-241",
+    "v2_chinuch": 591,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 246,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 583 · Rm 242 ⁧לֹא תַעֲשֶׂה⁩ — not to take life-sustaining utensils as a pledge (Devarim 24:6)",
+   "ch_spec": "583",
+   "rm_spec": "242",
+   "ch_list": [
+    583
+   ],
+   "rm_list": [
+    242
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take life-sustaining utensils as a pledge (Devarim 24:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 583,
+    "rm": 242,
+    "record": "lo-saaseh-242",
+    "v2_chinuch": 583,
+    "score": 0.83,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 247,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 588 · Rm 200 ⁧עֲשֵׂה⁩ — paying a worker's wage on time (Devarim 24:15)",
+   "ch_spec": "588",
+   "rm_spec": "200",
+   "ch_list": [
+    588
+   ],
+   "rm_list": [
+    200
+   ],
+   "polarity": "aseh",
+   "desc": "paying a worker's wage on time (Devarim 24:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 588,
+    "rm": 200,
+    "record": "aseh-200",
+    "v2_chinuch": 588,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 248,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 230 · Rm 238 ⁧לֹא תַעֲשֶׂה⁩ — not to delay a worker's wage (Vayikra 19:13)",
+   "ch_spec": "230",
+   "rm_spec": "238",
+   "ch_list": [
+    230
+   ],
+   "rm_list": [
+    238
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to delay a worker's wage (Vayikra 19:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 230,
+    "rm": 238,
+    "record": "lo-saaseh-238",
+    "v2_chinuch": 230,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 249,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 576 · Rm 201 ⁧עֲשֵׂה⁩ — a worker may eat from the produce he's working on (Devarim 23:25)",
+   "ch_spec": "576",
+   "rm_spec": "201",
+   "ch_list": [
+    576
+   ],
+   "rm_list": [
+    201
+   ],
+   "polarity": "aseh",
+   "desc": "a worker may eat from the produce he's working on (Devarim 23:25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 576,
+    "rm": 201,
+    "record": "aseh-201",
+    "v2_chinuch": 576,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 250,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 578 · Rm 267 ⁧לֹא תַעֲשֶׂה⁩ — the worker not to eat beyond his working hours (Devarim 23:26)",
+   "ch_spec": "578",
+   "rm_spec": "267",
+   "ch_list": [
+    578
+   ],
+   "rm_list": [
+    267
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the worker not to eat beyond his working hours (Devarim 23:26)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 578,
+    "rm": 267,
+    "record": "lo-saaseh-267",
+    "v2_chinuch": 578,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 251,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 577 · Rm 268 ⁧לֹא תַעֲשֶׂה⁩ — the worker not to take more than he can eat (Devarim 23:25)",
+   "ch_spec": "577",
+   "rm_spec": "268",
+   "ch_list": [
+    577
+   ],
+   "rm_list": [
+    268
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the worker not to take more than he can eat (Devarim 23:25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 577,
+    "rm": 268,
+    "record": "lo-saaseh-268",
+    "v2_chinuch": 577,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 252,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 538 · Rm 204 ⁧עֲשֵׂה⁩ — returning lost property (Devarim 22:1)",
+   "ch_spec": "538",
+   "rm_spec": "204",
+   "ch_list": [
+    538
+   ],
+   "rm_list": [
+    204
+   ],
+   "polarity": "aseh",
+   "desc": "returning lost property (Devarim 22:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 538,
+    "rm": 204,
+    "record": "aseh-204",
+    "v2_chinuch": 538,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 253,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 539 · Rm 269 ⁧לֹא תַעֲשֶׂה⁩ — not to ignore lost property (Devarim 22:3)",
+   "ch_spec": "539",
+   "rm_spec": "269",
+   "ch_list": [
+    539
+   ],
+   "rm_list": [
+    269
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to ignore lost property (Devarim 22:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 539,
+    "rm": 269,
+    "record": "lo-saaseh-269",
+    "v2_chinuch": 539,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 254,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 596 · Rm 219 ⁧לֹא תַעֲשֶׂה⁩ — not to muzzle an animal while it works (Devarim 25:4)",
+   "ch_spec": "596",
+   "rm_spec": "219",
+   "ch_list": [
+    596
+   ],
+   "rm_list": [
+    219
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to muzzle an animal while it works (Devarim 25:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 596,
+    "rm": 219,
+    "record": "lo-saaseh-219",
+    "v2_chinuch": 596,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 255,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Metzia",
+   "raw": "- ‎Ch 80 · Rm 202 ⁧עֲשֵׂה⁩ — helping unload a fallen animal (Shemot 23:5), paired with Ch 540/541 · Rm 203 for the parallel loading mitzvah (Devarim 22:4)",
+   "ch_spec": "80",
+   "rm_spec": "202",
+   "ch_list": [
+    80
+   ],
+   "rm_list": [
+    202
+   ],
+   "polarity": "aseh",
+   "desc": "helping unload a fallen animal (Shemot 23:5), paired with Ch 540/541 · Rm 203 for the parallel loading mitzvah (Devarim 22:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 80,
+    "rm": 202,
+    "record": "aseh-202",
+    "v2_chinuch": 80,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 258,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 336 · Rm 245 ⁧עֲשֵׂה⁩ — adjudicating between buyer and seller (Vayikra 25:14)",
+   "ch_spec": "336",
+   "rm_spec": "245",
+   "ch_list": [
+    336
+   ],
+   "rm_list": [
+    245
+   ],
+   "polarity": "aseh",
+   "desc": "adjudicating between buyer and seller (Vayikra 25:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 336,
+    "rm": 245,
+    "record": "aseh-245",
+    "v2_chinuch": 336,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 259,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 337 · Rm 250 ⁧לֹא תַעֲשֶׂה⁩ — not to wrong one another in buying/selling (ona'ah) (Vayikra 25:14)",
+   "ch_spec": "337",
+   "rm_spec": "250",
+   "ch_list": [
+    337
+   ],
+   "rm_list": [
+    250
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to wrong one another in buying/selling (ona'ah) (Vayikra 25:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 337,
+    "rm": 250,
+    "record": "lo-saaseh-250",
+    "v2_chinuch": 337,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 260,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 522 · Rm 246 ⁧לֹא תַעֲשֶׂה⁩ — not to move a landmark (Devarim 19:14)",
+   "ch_spec": "522",
+   "rm_spec": "246",
+   "ch_list": [
+    522
+   ],
+   "rm_list": [
+    246
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to move a landmark (Devarim 19:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 522,
+    "rm": 246,
+    "record": "lo-saaseh-246",
+    "v2_chinuch": 522,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 261,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 259 · Rm 208 ⁧עֲשֵׂה⁩ — maintaining just scales, weights, and measures (Vayikra 19:36)",
+   "ch_spec": "259",
+   "rm_spec": "208",
+   "ch_list": [
+    259
+   ],
+   "rm_list": [
+    208
+   ],
+   "polarity": "aseh",
+   "desc": "maintaining just scales, weights, and measures (Vayikra 19:36)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 259,
+    "rm": 208,
+    "record": "aseh-208",
+    "v2_chinuch": 259,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 262,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 258 · Rm 271 ⁧לֹא תַעֲשֶׂה⁩ — not to cheat in measures (Vayikra 19:35)",
+   "ch_spec": "258",
+   "rm_spec": "271",
+   "ch_list": [
+    258
+   ],
+   "rm_list": [
+    271
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to cheat in measures (Vayikra 19:35)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 258,
+    "rm": 271,
+    "record": "lo-saaseh-271",
+    "v2_chinuch": 258,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 263,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 602 · Rm 272 ⁧לֹא תַעֲשֶׂה⁩ — not to keep deficient weights/measures (Devarim 25:13–14)",
+   "ch_spec": "602",
+   "rm_spec": "272",
+   "ch_list": [
+    602
+   ],
+   "rm_list": [
+    272
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to keep deficient weights/measures (Devarim 25:13–14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 602,
+    "rm": 272,
+    "record": "lo-saaseh-272",
+    "v2_chinuch": 602,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 264,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 400 · Rm 248 ⁧עֲשֵׂה⁩ — the law of inheritance (Bamidbar 27:8)",
+   "ch_spec": "400",
+   "rm_spec": "248",
+   "ch_list": [
+    400
+   ],
+   "rm_list": [
+    248
+   ],
+   "polarity": "aseh",
+   "desc": "the law of inheritance (Bamidbar 27:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 400,
+    "rm": 248,
+    "record": "aseh-248",
+    "v2_chinuch": 400,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 265,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 479 · Rm 195 ⁧עֲשֵׂה⁩ — giving charity (Devarim 15:8)",
+   "ch_spec": "479",
+   "rm_spec": "195",
+   "ch_list": [
+    479
+   ],
+   "rm_list": [
+    195
+   ],
+   "polarity": "aseh",
+   "desc": "giving charity (Devarim 15:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 479,
+    "rm": 195,
+    "record": "aseh-195",
+    "v2_chinuch": 479,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 266,
+   "seder": "NEZIKIN",
+   "mesechta": "Bava Basra",
+   "raw": "- ‎Ch 478 · Rm 232 ⁧לֹא תַעֲשֶׂה⁩ — not to harden one's heart against the poor (Devarim 15:7)",
+   "ch_spec": "478",
+   "rm_spec": "232",
+   "ch_list": [
+    478
+   ],
+   "rm_list": [
+    232
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to harden one's heart against the poor (Devarim 15:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 478,
+    "rm": 232,
+    "record": "lo-saaseh-232",
+    "v2_chinuch": 478,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 269,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 491 · Rm 176 ⁧עֲשֵׂה⁩ — appointing judges and officers (Devarim 16:18)",
+   "ch_spec": "491",
+   "rm_spec": "176",
+   "ch_list": [
+    491
+   ],
+   "rm_list": [
+    176
+   ],
+   "polarity": "aseh",
+   "desc": "appointing judges and officers (Devarim 16:18)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 491,
+    "rm": 176,
+    "record": "aseh-176",
+    "v2_chinuch": 491,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 270,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 414 · Rm 284 ⁧לֹא תַעֲשֶׂה⁩ — not to appoint a judge who doesn't know the law (Devarim 1:17)",
+   "ch_spec": "414",
+   "rm_spec": "284",
+   "ch_list": [
+    414
+   ],
+   "rm_list": [
+    284
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to appoint a judge who doesn't know the law (Devarim 1:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 414,
+    "rm": 284,
+    "record": "lo-saaseh-284",
+    "v2_chinuch": 414,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 271,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 78 · Rm 175 ⁧עֲשֵׂה⁩ — following the majority (Shemot 23:2)",
+   "ch_spec": "78",
+   "rm_spec": "175",
+   "ch_list": [
+    78
+   ],
+   "rm_list": [
+    175
+   ],
+   "polarity": "aseh",
+   "desc": "following the majority (Shemot 23:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 78,
+    "rm": 175,
+    "record": "aseh-175",
+    "v2_chinuch": 78,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 272,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 76 · Rm 282 ⁧לֹא תַעֲשֶׂה⁩ — not to convict by a majority of only one in a capital case (Shemot 23:2)",
+   "ch_spec": "76",
+   "rm_spec": "282",
+   "ch_list": [
+    76
+   ],
+   "rm_list": [
+    282
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to convict by a majority of only one in a capital case (Shemot 23:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 76,
+    "rm": 282,
+    "record": "lo-saaseh-282",
+    "v2_chinuch": 76,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 273,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 235 · Rm 177 ⁧עֲשֵׂה⁩ — treating litigants equally in judgment (Vayikra 19:15)",
+   "ch_spec": "235",
+   "rm_spec": "177",
+   "ch_list": [
+    235
+   ],
+   "rm_list": [
+    177
+   ],
+   "polarity": "aseh",
+   "desc": "treating litigants equally in judgment (Vayikra 19:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 235,
+    "rm": 177,
+    "record": "aseh-177",
+    "v2_chinuch": 235,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 274,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 233 · Rm 273 ⁧לֹא תַעֲשֶׂה⁩ — a judge not to commit unrighteousness (Vayikra 19:15)",
+   "ch_spec": "233",
+   "rm_spec": "273",
+   "ch_list": [
+    233
+   ],
+   "rm_list": [
+    273
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a judge not to commit unrighteousness (Vayikra 19:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 233,
+    "rm": 273,
+    "record": "lo-saaseh-273",
+    "v2_chinuch": 233,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 275,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 234 · Rm 275 ⁧לֹא תַעֲשֶׂה⁩ — a judge not to favor a litigant (Vayikra 19:15)",
+   "ch_spec": "234",
+   "rm_spec": "275",
+   "ch_list": [
+    234
+   ],
+   "rm_list": [
+    275
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a judge not to favor a litigant (Vayikra 19:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 234,
+    "rm": 275,
+    "record": "lo-saaseh-275",
+    "v2_chinuch": 234,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 276,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 83 · Rm 274 ⁧לֹא תַעֲשֶׂה⁩ — not to take a bribe (Shemot 23:8)",
+   "ch_spec": "83",
+   "rm_spec": "274",
+   "ch_list": [
+    83
+   ],
+   "rm_list": [
+    274
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take a bribe (Shemot 23:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 83,
+    "rm": 274,
+    "record": "lo-saaseh-274",
+    "v2_chinuch": 83,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 277,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 74 · Rm 281 ⁧לֹא תַעֲשֶׂה⁩ — not to hear one litigant in the other's absence (Shemot 23:1)",
+   "ch_spec": "74",
+   "rm_spec": "281",
+   "ch_list": [
+    74
+   ],
+   "rm_list": [
+    281
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to hear one litigant in the other's absence (Shemot 23:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 74,
+    "rm": 281,
+    "record": "lo-saaseh-281",
+    "v2_chinuch": 74,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 278,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 75 · Rm 286 ⁧לֹא תַעֲשֶׂה⁩ — not to accept a wicked person's testimony (Shemot 23:1)",
+   "ch_spec": "75",
+   "rm_spec": "286",
+   "ch_list": [
+    75
+   ],
+   "rm_list": [
+    286
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to accept a wicked person's testimony (Shemot 23:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 75,
+    "rm": 286,
+    "record": "lo-saaseh-286",
+    "v2_chinuch": 75,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 279,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 589 · Rm 287 ⁧לֹא תַעֲשֶׂה⁩ — a relative may not testify (Devarim 19:18)",
+   "ch_spec": "589",
+   "rm_spec": "287",
+   "ch_list": [
+    589
+   ],
+   "rm_list": [
+    287
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a relative may not testify (Devarim 19:18)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 589,
+    "rm": 287,
+    "record": "lo-saaseh-287",
+    "v2_chinuch": 589,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 280,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 523 · Rm 288 ⁧לֹא תַעֲשֶׂה⁩ — not to convict on a single witness's testimony (Devarim 19:15)",
+   "ch_spec": "523",
+   "rm_spec": "288",
+   "ch_list": [
+    523
+   ],
+   "rm_list": [
+    288
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to convict on a single witness's testimony (Devarim 19:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 523,
+    "rm": 288,
+    "record": "lo-saaseh-288",
+    "v2_chinuch": 523,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 281,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 122 · Rm 178 ⁧עֲשֵׂה⁩ — the obligation to testify (Vayikra 5:1)",
+   "ch_spec": "122",
+   "rm_spec": "178",
+   "ch_list": [
+    122
+   ],
+   "rm_list": [
+    178
+   ],
+   "polarity": "aseh",
+   "desc": "the obligation to testify (Vayikra 5:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 122,
+    "rm": 178,
+    "record": "aseh-178",
+    "v2_chinuch": 122,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 282,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 463 · Rm 179 ⁧עֲשֵׂה⁩ — investigating witnesses thoroughly (Devarim 13:15)",
+   "ch_spec": "463",
+   "rm_spec": "179",
+   "ch_list": [
+    463
+   ],
+   "rm_list": [
+    179
+   ],
+   "polarity": "aseh",
+   "desc": "investigating witnesses thoroughly (Devarim 13:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 463,
+    "rm": 179,
+    "record": "aseh-179",
+    "v2_chinuch": 463,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 283,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 524 · Rm 180 ⁧עֲשֵׂה⁩ — doing to conspiring witnesses (edim zomemin) as they plotted (Devarim 19:19)",
+   "ch_spec": "524",
+   "rm_spec": "180",
+   "ch_list": [
+    524
+   ],
+   "rm_list": [
+    180
+   ],
+   "polarity": "aseh",
+   "desc": "doing to conspiring witnesses (edim zomemin) as they plotted (Devarim 19:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 524,
+    "rm": 180,
+    "record": "aseh-180",
+    "v2_chinuch": 524,
+    "score": 0.38,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 284,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 37 · Rm 285 ⁧לֹא תַעֲשֶׂה⁩ — not to bear false witness (Shemot 20:13)",
+   "ch_spec": "37",
+   "rm_spec": "285",
+   "ch_list": [
+    37
+   ],
+   "rm_list": [
+    285
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to bear false witness (Shemot 20:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 37,
+    "rm": 285,
+    "record": "lo-saaseh-285",
+    "v2_chinuch": 37,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 285,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 237 · Rm 297 ⁧לֹא תַעֲשֶׂה⁩ — not to stand idly by another's danger (Vayikra 19:16)",
+   "ch_spec": "237",
+   "rm_spec": "297",
+   "ch_list": [
+    237
+   ],
+   "rm_list": [
+    297
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to stand idly by another's danger (Vayikra 19:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 237,
+    "rm": 297,
+    "record": "lo-saaseh-297",
+    "v2_chinuch": 237,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 286,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 520 · Rm 182 ⁧עֲשֵׂה⁩ — establishing six cities of refuge (Devarim 19:3)",
+   "ch_spec": "520",
+   "rm_spec": "182",
+   "ch_list": [
+    520
+   ],
+   "rm_list": [
+    182
+   ],
+   "polarity": "aseh",
+   "desc": "establishing six cities of refuge (Devarim 19:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 520,
+    "rm": 182,
+    "record": "aseh-182",
+    "v2_chinuch": 520,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 287,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 600 · Rm 247 ⁧עֲשֵׂה⁩ — saving the pursued, even at the cost of the pursuer's life (Devarim 25:12)",
+   "ch_spec": "600",
+   "rm_spec": "247",
+   "ch_list": [
+    600
+   ],
+   "rm_list": [
+    247
+   ],
+   "polarity": "aseh",
+   "desc": "saving the pursued, even at the cost of the pursuer's life (Devarim 25:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 600,
+    "rm": 247,
+    "record": "aseh-247",
+    "v2_chinuch": 600,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 288,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 601 · Rm 293 ⁧לֹא תַעֲשֶׂה⁩ — not to show pity for the pursuer (Devarim 25:12)",
+   "ch_spec": "601",
+   "rm_spec": "293",
+   "ch_list": [
+    601
+   ],
+   "rm_list": [
+    293
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to show pity for the pursuer (Devarim 25:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 601,
+    "rm": 293,
+    "record": "lo-saaseh-293",
+    "v2_chinuch": 601,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 289,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 409 · Rm 292 ⁧לֹא תַעֲשֶׂה⁩ — not to execute a murderer without trial (Bamidbar 35:12)",
+   "ch_spec": "409",
+   "rm_spec": "292",
+   "ch_list": [
+    409
+   ],
+   "rm_list": [
+    292
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to execute a murderer without trial (Bamidbar 35:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 409,
+    "rm": 292,
+    "record": "lo-saaseh-292",
+    "v2_chinuch": 409,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 290,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 497 · Rm 173 ⁧עֲשֵׂה⁩ — appointing a king (Devarim 17:15)",
+   "ch_spec": "497",
+   "rm_spec": "173",
+   "ch_list": [
+    497
+   ],
+   "rm_list": [
+    173
+   ],
+   "polarity": "aseh",
+   "desc": "appointing a king (Devarim 17:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 497,
+    "rm": 173,
+    "record": "aseh-173",
+    "v2_chinuch": 497,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 291,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 62 · Rm 310 ⁧לֹא תַעֲשֶׂה⁩ — not to let a sorcerer live (Shemot 22:17)",
+   "ch_spec": "62",
+   "rm_spec": "310",
+   "ch_list": [
+    62
+   ],
+   "rm_list": [
+    310
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to let a sorcerer live (Shemot 22:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 62,
+    "rm": 310,
+    "record": "lo-saaseh-310",
+    "v2_chinuch": 62,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 292,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 495 · Rm 174 ⁧עֲשֵׂה⁩ — heeding the Great Court (Devarim 17:11)",
+   "ch_spec": "495",
+   "rm_spec": "174",
+   "ch_list": [
+    495
+   ],
+   "rm_list": [
+    174
+   ],
+   "polarity": "aseh",
+   "desc": "heeding the Great Court (Devarim 17:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 495,
+    "rm": 174,
+    "record": "aseh-174",
+    "v2_chinuch": 495,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 293,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 496 · Rm 312 ⁧לֹא תַעֲשֶׂה⁩ — not to deviate from their rulings (Devarim 17:11)",
+   "ch_spec": "496",
+   "rm_spec": "312",
+   "ch_list": [
+    496
+   ],
+   "rm_list": [
+    312
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to deviate from their rulings (Devarim 17:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 496,
+    "rm": 312,
+    "record": "lo-saaseh-312",
+    "v2_chinuch": 496,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 294,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 454 · Rm 313 ⁧לֹא תַעֲשֶׂה⁩ — not to add to the mitzvot (Devarim 13:1)",
+   "ch_spec": "454",
+   "rm_spec": "313",
+   "ch_list": [
+    454
+   ],
+   "rm_list": [
+    313
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to add to the mitzvot (Devarim 13:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 454,
+    "rm": 313,
+    "record": "lo-saaseh-313",
+    "v2_chinuch": 454,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 295,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 455 · Rm 314 ⁧לֹא תַעֲשֶׂה⁩ — not to subtract from the mitzvot (Devarim 13:1)",
+   "ch_spec": "455",
+   "rm_spec": "314",
+   "ch_list": [
+    455
+   ],
+   "rm_list": [
+    314
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to subtract from the mitzvot (Devarim 13:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 455,
+    "rm": 314,
+    "record": "lo-saaseh-314",
+    "v2_chinuch": 455,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 296,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 69 · Rm 315 ⁧לֹא תַעֲשֶׂה⁩ — not to curse judges (Shemot 22:27)",
+   "ch_spec": "69",
+   "rm_spec": "315",
+   "ch_list": [
+    69
+   ],
+   "rm_list": [
+    315
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to curse judges (Shemot 22:27)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 69,
+    "rm": 315,
+    "record": "lo-saaseh-315",
+    "v2_chinuch": 69,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 297,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 71 · Rm 316 ⁧לֹא תַעֲשֶׂה⁩ — not to curse a ruler (Shemot 22:27)",
+   "ch_spec": "71",
+   "rm_spec": "316",
+   "ch_list": [
+    71
+   ],
+   "rm_list": [
+    316
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to curse a ruler (Shemot 22:27)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 71,
+    "rm": 316,
+    "record": "lo-saaseh-316",
+    "v2_chinuch": 71,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 298,
+   "seder": "NEZIKIN",
+   "mesechta": "Sanhedrin",
+   "raw": "- ‎Ch 231 · Rm 317 ⁧לֹא תַעֲשֶׂה⁩ — not to curse a fellow Israelite (Vayikra 19:14)",
+   "ch_spec": "231",
+   "rm_spec": "317",
+   "ch_list": [
+    231
+   ],
+   "rm_list": [
+    317
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to curse a fellow Israelite (Vayikra 19:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 231,
+    "rm": 317,
+    "record": "lo-saaseh-317",
+    "v2_chinuch": 231,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 301,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- ‎Ch 594 · Rm 224 ⁧עֲשֵׂה⁩ — the court administering lashes (Devarim 25:2)",
+   "ch_spec": "594",
+   "rm_spec": "224",
+   "ch_list": [
+    594
+   ],
+   "rm_list": [
+    224
+   ],
+   "polarity": "aseh",
+   "desc": "the court administering lashes (Devarim 25:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 594,
+    "rm": 224,
+    "record": "aseh-224",
+    "v2_chinuch": 594,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 302,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- ‎Ch 595 · Rm 300 ⁧לֹא תַעֲשֶׂה⁩ — not to exceed the prescribed number of lashes (Devarim 25:3)",
+   "ch_spec": "595",
+   "rm_spec": "300",
+   "ch_list": [
+    595
+   ],
+   "rm_list": [
+    300
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to exceed the prescribed number of lashes (Devarim 25:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 595,
+    "rm": 300,
+    "record": "lo-saaseh-300",
+    "v2_chinuch": 595,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 303,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- ‎Ch 410 · Rm 225 ⁧עֲשֵׂה⁩ — exiling an accidental killer to a city of refuge (Bamidbar 35:25)",
+   "ch_spec": "410",
+   "rm_spec": "225",
+   "ch_list": [
+    410
+   ],
+   "rm_list": [
+    225
+   ],
+   "polarity": "aseh",
+   "desc": "exiling an accidental killer to a city of refuge (Bamidbar 35:25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 410,
+    "rm": 225,
+    "record": "aseh-225",
+    "v2_chinuch": 410,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 304,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- ‎Ch 412 · Rm 295 ⁧לֹא תַעֲשֶׂה⁩ — not to accept ransom from an unwitting murderer (Bamidbar 35:31)",
+   "ch_spec": "412",
+   "rm_spec": "295",
+   "ch_list": [
+    412
+   ],
+   "rm_list": [
+    295
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to accept ransom from an unwitting murderer (Bamidbar 35:31)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 412,
+    "rm": 295,
+    "record": "lo-saaseh-295",
+    "v2_chinuch": 412,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 305,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- ‎Ch 413 · Rm 296 ⁧לֹא תַעֲשֶׂה⁩ — not to accept ransom from one liable for exile (Bamidbar 35:32)",
+   "ch_spec": "413",
+   "rm_spec": "296",
+   "ch_list": [
+    413
+   ],
+   "rm_list": [
+    296
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to accept ransom from one liable for exile (Bamidbar 35:32)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 413,
+    "rm": 296,
+    "record": "lo-saaseh-296",
+    "v2_chinuch": 413,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 306,
+   "seder": "NEZIKIN",
+   "mesechta": "Makkos",
+   "raw": "- *Shared with Sanhedrin:* ‎Ch 524 · Rm 180 ⁧עֲשֵׂה⁩ — edim zomemin (Devarim 19:19)",
+   "ch_spec": "524",
+   "rm_spec": "180",
+   "ch_list": [
+    524
+   ],
+   "rm_list": [
+    180
+   ],
+   "polarity": "aseh",
+   "desc": "edim zomemin (Devarim 19:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 524,
+    "rm": 180,
+    "record": "aseh-180",
+    "v2_chinuch": 524,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 309,
+   "seder": "NEZIKIN",
+   "mesechta": "Shevuos",
+   "raw": "- ‎Ch 225 · Rm 247 ⁧לֹא תַעֲשֶׂה⁩ — not to falsely deny holding another's property (Vayikra 19:11)",
+   "ch_spec": "225",
+   "rm_spec": "247",
+   "ch_list": [
+    225
+   ],
+   "rm_list": [
+    247
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to falsely deny holding another's property (Vayikra 19:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 225,
+    "rm": 247,
+    "record": "lo-saaseh-247",
+    "v2_chinuch": 228,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-248",
+    "alt_score": 0.17,
+    "alt_intro": "Not to deny [a just claim], as [Leviticus 19:11] states: \"Do not deny your neighbor's [claim].\"",
+    "v2_intro": "Not to wrong [a colleague by withholding his due], as [Leviticus 19:13] states: \"Do not wrong your neighbor.\""
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 310,
+   "seder": "NEZIKIN",
+   "mesechta": "Shevuos",
+   "raw": "- ‎Ch 226 · Rm 248 ⁧לֹא תַעֲשֶׂה⁩ — not to swear in denial of a monetary claim (Vayikra 19:11)",
+   "ch_spec": "226",
+   "rm_spec": "248",
+   "ch_list": [
+    226
+   ],
+   "rm_list": [
+    248
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to swear in denial of a monetary claim (Vayikra 19:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 226,
+    "rm": 248,
+    "record": "lo-saaseh-248",
+    "v2_chinuch": 225,
+    "score": 0.2,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-249",
+    "alt_score": 0.6,
+    "alt_intro": "Not to swear falsely in denying a monetary [obligation to] a colleague, as [Leviticus, ibid.] states: \"Do not ",
+    "v2_intro": "Not to deny [a just claim], as [Leviticus 19:11] states: \"Do not deny your neighbor's [claim].\""
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 311,
+   "seder": "NEZIKIN",
+   "mesechta": "Shevuos",
+   "raw": "- ‎Ch 227 · Rm 249 ⁧לֹא תַעֲשֶׂה⁩ — not to swear falsely (Vayikra 19:12)",
+   "ch_spec": "227",
+   "rm_spec": "249",
+   "ch_list": [
+    227
+   ],
+   "rm_list": [
+    249
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to swear falsely (Vayikra 19:12)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 227,
+    "rm": 249,
+    "record": "lo-saaseh-249",
+    "v2_chinuch": 226,
+    "score": 0.67,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-61",
+    "alt_score": 0.67,
+    "alt_intro": "Not to violate an oath, as [Leviticus 19:12] states: \"Do not swear falsely in My name.\"",
+    "v2_intro": "Not to swear falsely in denying a monetary [obligation to] a colleague, as [Leviticus, ibid.] states: \"Do not "
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 312,
+   "seder": "NEZIKIN",
+   "mesechta": "Shevuos",
+   "raw": "- *Shared with Nedarim:* ‎Ch 227 · Rm 61 ⁧לֹא תַעֲשֶׂה⁩ — the oath of utterance (Vayikra 19:12) and ‎Ch 30 · Rm 62 ⁧לֹא תַעֲשֶׂה⁩ — the vain oath (Shemot 20:7)",
+   "ch_spec": "227",
+   "rm_spec": "61",
+   "ch_list": [
+    227
+   ],
+   "rm_list": [
+    61
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the oath of utterance (Vayikra 19:12) and Ch 30 · Rm 62 לֹא תַעֲשֶׂה — the vain oath (Shemot 20:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 227,
+    "rm": 61,
+    "record": "lo-saaseh-61",
+    "v2_chinuch": 227,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 318,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 25 · Rm 1 ⁧עֲשֵׂה⁩ — believing in God (Shemot 20:2)",
+   "ch_spec": "25",
+   "rm_spec": "1",
+   "ch_list": [
+    25
+   ],
+   "rm_list": [
+    1
+   ],
+   "polarity": "aseh",
+   "desc": "believing in God (Shemot 20:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 25,
+    "rm": 1,
+    "record": "aseh-1",
+    "v2_chinuch": 25,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 319,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 26 · Rm 1 ⁧לֹא תַעֲשֶׂה⁩ — not to believe in another god (Shemot 20:2)",
+   "ch_spec": "26",
+   "rm_spec": "1",
+   "ch_list": [
+    26
+   ],
+   "rm_list": [
+    1
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to believe in another god (Shemot 20:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 26,
+    "rm": 1,
+    "record": "lo-saaseh-1",
+    "v2_chinuch": 26,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 320,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 27 · Rm 2 ⁧לֹא תַעֲשֶׂה⁩ — not to make a graven image (Shemot 20:4)",
+   "ch_spec": "27",
+   "rm_spec": "2",
+   "ch_list": [
+    27
+   ],
+   "rm_list": [
+    2
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to make a graven image (Shemot 20:4)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 27,
+    "rm": 2,
+    "record": "lo-saaseh-2",
+    "v2_chinuch": 27,
+    "score": 0.25,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 321,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 28 · Rm 5 ⁧לֹא תַעֲשֶׂה⁩ — not to bow to idolatry (Shemot 20:5)",
+   "ch_spec": "28",
+   "rm_spec": "5",
+   "ch_list": [
+    28
+   ],
+   "rm_list": [
+    5
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to bow to idolatry (Shemot 20:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 28,
+    "rm": 5,
+    "record": "lo-saaseh-5",
+    "v2_chinuch": 28,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 322,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 29 · Rm 6 ⁧לֹא תַעֲשֶׂה⁩ — not to worship idolatry in its own manner (Shemot 20:5)",
+   "ch_spec": "29",
+   "rm_spec": "6",
+   "ch_list": [
+    29
+   ],
+   "rm_list": [
+    6
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to worship idolatry in its own manner (Shemot 20:5)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 29,
+    "rm": 6,
+    "record": "lo-saaseh-6",
+    "v2_chinuch": 29,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 323,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 436 · Rm 185 ⁧עֲשֵׂה⁩ — destroying idolatry and its auxiliaries (Devarim 12:2)",
+   "ch_spec": "436",
+   "rm_spec": "185",
+   "ch_list": [
+    436
+   ],
+   "rm_list": [
+    185
+   ],
+   "polarity": "aseh",
+   "desc": "destroying idolatry and its auxiliaries (Devarim 12:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 436,
+    "rm": 185,
+    "record": "aseh-185",
+    "v2_chinuch": 436,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 324,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 93 · Rm 48 ⁧לֹא תַעֲשֶׂה⁩ — not to make a covenant with the seven Canaanite nations (Shemot 23:32)",
+   "ch_spec": "93",
+   "rm_spec": "48",
+   "ch_list": [
+    93
+   ],
+   "rm_list": [
+    48
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to make a covenant with the seven Canaanite nations (Shemot 23:32)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 93,
+    "rm": 48,
+    "record": "lo-saaseh-48",
+    "v2_chinuch": 93,
+    "score": 0.83,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 325,
+   "seder": "NEZIKIN",
+   "mesechta": "Avodah Zarah",
+   "raw": "- ‎Ch 94 · Rm 51 ⁧לֹא תַעֲשֶׂה⁩ — not to allow idolaters to dwell in our Land (Shemot 23:33)",
+   "ch_spec": "94",
+   "rm_spec": "51",
+   "ch_list": [
+    94
+   ],
+   "rm_list": [
+    51
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to allow idolaters to dwell in our Land (Shemot 23:33)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 94,
+    "rm": 51,
+    "record": "lo-saaseh-51",
+    "v2_chinuch": 94,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 331,
+   "seder": "NEZIKIN",
+   "mesechta": "Horayos",
+   "raw": "- ‎Ch 120 · Rm 68 ⁧עֲשֵׂה⁩ — the sacrifice a court brings if it erred in a ruling (Vayikra 4:13)",
+   "ch_spec": "120",
+   "rm_spec": "68",
+   "ch_list": [
+    120
+   ],
+   "rm_list": [
+    68
+   ],
+   "polarity": "aseh",
+   "desc": "the sacrifice a court brings if it erred in a ruling (Vayikra 4:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 120,
+    "rm": 68,
+    "record": "aseh-68",
+    "v2_chinuch": 120,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 340,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 115 · Rm 63 ⁧עֲשֵׂה⁩ — the burnt offering procedure (Vayikra 1:3)",
+   "ch_spec": "115",
+   "rm_spec": "63",
+   "ch_list": [
+    115
+   ],
+   "rm_list": [
+    63
+   ],
+   "polarity": "aseh",
+   "desc": "the burnt offering procedure (Vayikra 1:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 115,
+    "rm": 63,
+    "record": "aseh-63",
+    "v2_chinuch": 115,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 341,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 138 · Rm 64 ⁧עֲשֵׂה⁩ — the sin offering procedure (Vayikra 6:18)",
+   "ch_spec": "138",
+   "rm_spec": "64",
+   "ch_list": [
+    138
+   ],
+   "rm_list": [
+    64
+   ],
+   "polarity": "aseh",
+   "desc": "the sin offering procedure (Vayikra 6:18)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 138,
+    "rm": 64,
+    "record": "aseh-64",
+    "v2_chinuch": 138,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 342,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 140 · Rm 65 ⁧עֲשֵׂה⁩ — the guilt offering procedure (Vayikra 7:1)",
+   "ch_spec": "140",
+   "rm_spec": "65",
+   "ch_list": [
+    140
+   ],
+   "rm_list": [
+    65
+   ],
+   "polarity": "aseh",
+   "desc": "the guilt offering procedure (Vayikra 7:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 140,
+    "rm": 65,
+    "record": "aseh-65",
+    "v2_chinuch": 140,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 343,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 141 · Rm 66 ⁧עֲשֵׂה⁩ — the peace offering procedure (Vayikra 7:11)",
+   "ch_spec": "141",
+   "rm_spec": "66",
+   "ch_list": [
+    141
+   ],
+   "rm_list": [
+    66
+   ],
+   "polarity": "aseh",
+   "desc": "the peace offering procedure (Vayikra 7:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 141,
+    "rm": 66,
+    "record": "aseh-66",
+    "v2_chinuch": 141,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 344,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 286 · Rm 61 ⁧עֲשֵׂה⁩ — offering only unblemished animals (Vayikra 22:21)",
+   "ch_spec": "286",
+   "rm_spec": "61",
+   "ch_list": [
+    286
+   ],
+   "rm_list": [
+    61
+   ],
+   "polarity": "aseh",
+   "desc": "offering only unblemished animals (Vayikra 22:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 286,
+    "rm": 61,
+    "record": "aseh-61",
+    "v2_chinuch": 286,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 345,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 293 · Rm 60 ⁧עֲשֵׂה⁩ — minimum age of 8 days for an offering (Vayikra 22:27)",
+   "ch_spec": "293",
+   "rm_spec": "60",
+   "ch_list": [
+    293
+   ],
+   "rm_list": [
+    60
+   ],
+   "polarity": "aseh",
+   "desc": "minimum age of 8 days for an offering (Vayikra 22:27)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 293,
+    "rm": 60,
+    "record": "aseh-60",
+    "v2_chinuch": 293,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 346,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 440 · Rm 84 ⁧עֲשֵׂה⁩ — bringing all offerings to the Sanctuary (Devarim 12:11)",
+   "ch_spec": "440",
+   "rm_spec": "84",
+   "ch_list": [
+    440
+   ],
+   "rm_list": [
+    84
+   ],
+   "polarity": "aseh",
+   "desc": "bringing all offerings to the Sanctuary (Devarim 12:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 440,
+    "rm": 84,
+    "record": "aseh-84",
+    "v2_chinuch": 440,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 347,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 453 · Rm 85 ⁧עֲשֵׂה⁩ — bringing consecrated things from outside Israel to the Sanctuary (Devarim 12:26)",
+   "ch_spec": "453",
+   "rm_spec": "85",
+   "ch_list": [
+    453
+   ],
+   "rm_list": [
+    85
+   ],
+   "polarity": "aseh",
+   "desc": "bringing consecrated things from outside Israel to the Sanctuary (Devarim 12:26)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 453,
+    "rm": 85,
+    "record": "aseh-85",
+    "v2_chinuch": 453,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 348,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 439 · Rm 89 ⁧לֹא תַעֲשֶׂה⁩ — not to offer a sacrifice outside the Temple court (Devarim 12:13)",
+   "ch_spec": "439",
+   "rm_spec": "89",
+   "ch_list": [
+    439
+   ],
+   "rm_list": [
+    89
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to offer a sacrifice outside the Temple court (Devarim 12:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 439,
+    "rm": 89,
+    "record": "lo-saaseh-89",
+    "v2_chinuch": 439,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 349,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 285 · Rm 91–97 ⁧לֹא תַעֲשֶׂה⁩ — the blemished-animal cluster: not to consecrate, blemish, sprinkle, slaughter, or incinerate a blemished offering (Vayikra 22:20–25)",
+   "ch_spec": "285",
+   "rm_spec": "91–97",
+   "ch_list": [
+    285
+   ],
+   "rm_list": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the blemished-animal cluster: not to consecrate, blemish, sprinkle, slaughter, or incinerate a blemished offering (Vayikra 22:20–25)"
+  },
+  "mode": "cluster-1ch",
+  "checks": [
+   {
+    "ch": 285,
+    "rm": 91,
+    "record": "lo-saaseh-91",
+    "v2_chinuch": 285,
+    "score": 0.3,
+    "status": "OK"
+   },
+   {
+    "ch": 285,
+    "rm": 92,
+    "record": "lo-saaseh-92",
+    "v2_chinuch": 289,
+    "score": 0.3,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to slaughter animals with disqualifying physical blemishes as sacrifices, as [Leviticus 22:22] states: \"Do"
+   },
+   {
+    "ch": 285,
+    "rm": 93,
+    "record": "lo-saaseh-93",
+    "v2_chinuch": 288,
+    "score": 0.3,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to sprinkle the blood of animals with disqualifying physical blemishes on the altar, as [Leviticus 22:24] "
+   },
+   {
+    "ch": 285,
+    "rm": 94,
+    "record": "lo-saaseh-94",
+    "v2_chinuch": 290,
+    "score": 0.2,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to burn the sacrificial portions of animals with disqualifying physical blemishes [as sacrifices on the al"
+   },
+   {
+    "ch": 285,
+    "rm": 95,
+    "record": "lo-saaseh-95",
+    "v2_chinuch": 494,
+    "score": 0.2,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to offer animals with disqualifying physical blemishes of a temporary nature as sacrifices, as [Deuteronom"
+   },
+   {
+    "ch": 285,
+    "rm": 96,
+    "record": "lo-saaseh-96",
+    "v2_chinuch": 292,
+    "score": 0.2,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to offer an animal with a disqualifying physical blemish as a sacrifice when it was brought by gentiles, a"
+   },
+   {
+    "ch": 285,
+    "rm": 97,
+    "record": "lo-saaseh-97",
+    "v2_chinuch": 287,
+    "score": 0.2,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-91",
+    "alt_score": 0.3,
+    "alt_intro": "Not to consecrate animals with disqualifying physical blemishes [as sacrifices to be offered on] the altar, as",
+    "v2_intro": "Not to inflict a disqualifying physical blemish upon a consecrated animal, as [Leviticus 22:21] states: \"It sh"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 350,
+   "seder": "KODASHIM",
+   "mesechta": "Zevachim",
+   "raw": "- ‎Ch 143 · Rm 129–132 ⁧לֹא תַעֲשֶׂה⁩ — not to eat piggul, notar, or sacrifices/sinner that became impure (Vayikra 7:18–20)",
+   "ch_spec": "143",
+   "rm_spec": "129–132",
+   "ch_list": [
+    143
+   ],
+   "rm_list": [
+    129,
+    130,
+    131,
+    132
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat piggul, notar, or sacrifices/sinner that became impure (Vayikra 7:18–20)"
+  },
+  "mode": "cluster-1ch",
+  "checks": [
+   {
+    "ch": 143,
+    "rm": 129,
+    "record": "lo-saaseh-129",
+    "v2_chinuch": 167,
+    "score": 0.44,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-91",
+    "alt_score": 0.22,
+    "alt_intro": "To burn the leftovers [from the sacrifices], as [Leviticus 7:17] states: \"The leftovers from the flesh of the ",
+    "v2_intro": "For a person who became ritually impure not to partake of consecrated foods, as [Leviticus 7:20] states: \"And "
+   },
+   {
+    "ch": 143,
+    "rm": 130,
+    "record": "lo-saaseh-130",
+    "v2_chinuch": 145,
+    "score": 0.44,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-91",
+    "alt_score": 0.22,
+    "alt_intro": "To burn the leftovers [from the sacrifices], as [Leviticus 7:17] states: \"The leftovers from the flesh of the ",
+    "v2_intro": "Not to partake of consecrated foods that have contracted ritual impurity, as [Leviticus 7:19] states: \"Meat th"
+   },
+   {
+    "ch": 143,
+    "rm": 131,
+    "record": "lo-saaseh-131",
+    "v2_chinuch": 215,
+    "score": 0.33,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-91",
+    "alt_score": 0.22,
+    "alt_intro": "To burn the leftovers [from the sacrifices], as [Leviticus 7:17] states: \"The leftovers from the flesh of the ",
+    "v2_intro": "Not to eat sacrificial meat that has remained past the limits allotted for its consumption, as [Leviticus 19:8"
+   },
+   {
+    "ch": 143,
+    "rm": 132,
+    "record": "lo-saaseh-132",
+    "v2_chinuch": 144,
+    "score": 0.22,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-91",
+    "alt_score": 0.22,
+    "alt_intro": "To burn the leftovers [from the sacrifices], as [Leviticus 7:17] states: \"The leftovers from the flesh of the ",
+    "v2_intro": "Not to eat piggul, as [Leviticus 7:18] states: \"It will not be accepted for him. Instead, it will be considere"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 353,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 116 · Rm 67 ⁧עֲשֵׂה⁩ — the meal offering (Vayikra 2:1)",
+   "ch_spec": "116",
+   "rm_spec": "67",
+   "ch_list": [
+    116
+   ],
+   "rm_list": [
+    67
+   ],
+   "polarity": "aseh",
+   "desc": "the meal offering (Vayikra 2:1)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 116,
+    "rm": 67,
+    "record": "aseh-67",
+    "v2_chinuch": 116,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 354,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 117 · Rm 98 ⁧לֹא תַעֲשֶׂה⁩ — not to offer leaven or honey on the Altar (Vayikra 2:11)",
+   "ch_spec": "117",
+   "rm_spec": "98",
+   "ch_list": [
+    117
+   ],
+   "rm_list": [
+    98
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to offer leaven or honey on the Altar (Vayikra 2:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 117,
+    "rm": 98,
+    "record": "lo-saaseh-98",
+    "v2_chinuch": 117,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 355,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 118 · Rm 99 ⁧לֹא תַעֲשֶׂה⁩ — not to offer a sacrifice without salt (Vayikra 2:13)",
+   "ch_spec": "118",
+   "rm_spec": "99",
+   "ch_list": [
+    118
+   ],
+   "rm_list": [
+    99
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to offer a sacrifice without salt (Vayikra 2:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 118,
+    "rm": 99,
+    "record": "lo-saaseh-99",
+    "v2_chinuch": 118,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 356,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 119 · Rm 62 ⁧עֲשֵׂה⁩ — bringing salt with every offering (Vayikra 2:13)",
+   "ch_spec": "119",
+   "rm_spec": "62",
+   "ch_list": [
+    119
+   ],
+   "rm_list": [
+    62
+   ],
+   "polarity": "aseh",
+   "desc": "bringing salt with every offering (Vayikra 2:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 119,
+    "rm": 62,
+    "record": "aseh-62",
+    "v2_chinuch": 119,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 357,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 125 · Rm 102 ⁧לֹא תַעֲשֶׂה⁩ — not to put oil on a sinner's meal offering (Vayikra 5:11)",
+   "ch_spec": "125",
+   "rm_spec": "102",
+   "ch_list": [
+    125
+   ],
+   "rm_list": [
+    102
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to put oil on a sinner's meal offering (Vayikra 5:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 125,
+    "rm": 102,
+    "record": "lo-saaseh-102",
+    "v2_chinuch": 125,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 358,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 126 · Rm 103 ⁧לֹא תַעֲשֶׂה⁩ — not to put frankincense on a sinner's meal offering (Vayikra 5:11)",
+   "ch_spec": "126",
+   "rm_spec": "103",
+   "ch_list": [
+    126
+   ],
+   "rm_list": [
+    103
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to put frankincense on a sinner's meal offering (Vayikra 5:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 126,
+    "rm": 103,
+    "record": "lo-saaseh-103",
+    "v2_chinuch": 126,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 359,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 97 · Rm 27 ⁧עֲשֵׂה⁩ — arranging the showbread (Shemot 25:30)",
+   "ch_spec": "97",
+   "rm_spec": "27",
+   "ch_list": [
+    97
+   ],
+   "rm_list": [
+    27
+   ],
+   "polarity": "aseh",
+   "desc": "arranging the showbread (Shemot 25:30)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 97,
+    "rm": 27,
+    "record": "aseh-27",
+    "v2_chinuch": 97,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 360,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 302 · Rm 44 ⁧עֲשֵׂה⁩ — the Omer meal offering (Vayikra 23:10)",
+   "ch_spec": "302",
+   "rm_spec": "44",
+   "ch_list": [
+    302
+   ],
+   "rm_list": [
+    44
+   ],
+   "polarity": "aseh",
+   "desc": "the Omer meal offering (Vayikra 23:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 302,
+    "rm": 44,
+    "record": "aseh-44",
+    "v2_chinuch": 302,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 361,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 307 · Rm 46 ⁧עֲשֵׂה⁩ — the two loaves brought on Shavuot (Vayikra 23:17)",
+   "ch_spec": "307",
+   "rm_spec": "46",
+   "ch_list": [
+    307
+   ],
+   "rm_list": [
+    46
+   ],
+   "polarity": "aseh",
+   "desc": "the two loaves brought on Shavuot (Vayikra 23:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 307,
+    "rm": 46,
+    "record": "aseh-46",
+    "v2_chinuch": 307,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 362,
+   "seder": "KODASHIM",
+   "mesechta": "Menachos",
+   "raw": "- ‎Ch 135 · Rm 124 ⁧לֹא תַעֲשֶׂה⁩ — not to bake the remainder of a meal offering leavened (Vayikra 6:10)",
+   "ch_spec": "135",
+   "rm_spec": "124",
+   "ch_list": [
+    135
+   ],
+   "rm_list": [
+    124
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to bake the remainder of a meal offering leavened (Vayikra 6:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 135,
+    "rm": 124,
+    "record": "lo-saaseh-124",
+    "v2_chinuch": 135,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 365,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 451 · Rm 146 ⁧עֲשֵׂה⁩ — shechitah — slaughtering before eating meat (Devarim 12:21)",
+   "ch_spec": "451",
+   "rm_spec": "146",
+   "ch_list": [
+    451
+   ],
+   "rm_list": [
+    146
+   ],
+   "polarity": "aseh",
+   "desc": "shechitah — slaughtering before eating meat (Devarim 12:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 451,
+    "rm": 146,
+    "record": "aseh-146",
+    "v2_chinuch": 451,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 366,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 187 · Rm 147 ⁧עֲשֵׂה⁩ — covering the blood of a slaughtered wild animal/bird (Vayikra 17:13)",
+   "ch_spec": "187",
+   "rm_spec": "147",
+   "ch_list": [
+    187
+   ],
+   "rm_list": [
+    147
+   ],
+   "polarity": "aseh",
+   "desc": "covering the blood of a slaughtered wild animal/bird (Vayikra 17:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 187,
+    "rm": 147,
+    "record": "aseh-147",
+    "v2_chinuch": 187,
+    "score": 0.43,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 367,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 545 · Rm 148 ⁧עֲשֵׂה⁩ — sending away the mother bird before taking the young (Devarim 22:7)",
+   "ch_spec": "545",
+   "rm_spec": "148",
+   "ch_list": [
+    545
+   ],
+   "rm_list": [
+    148
+   ],
+   "polarity": "aseh",
+   "desc": "sending away the mother bird before taking the young (Devarim 22:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 545,
+    "rm": 148,
+    "record": "aseh-148",
+    "v2_chinuch": 545,
+    "score": 0.62,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 368,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 544 · Rm 306 ⁧לֹא תַעֲשֶׂה⁩ — not to take the mother bird together with the young (Devarim 22:6)",
+   "ch_spec": "544",
+   "rm_spec": "306",
+   "ch_list": [
+    544
+   ],
+   "rm_list": [
+    306
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to take the mother bird together with the young (Devarim 22:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 544,
+    "rm": 306,
+    "record": "lo-saaseh-306",
+    "v2_chinuch": 544,
+    "score": 0.83,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 369,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 452 · Rm 182 ⁧לֹא תַעֲשֶׂה⁩ — not to eat a limb from a living animal (Devarim 12:23)",
+   "ch_spec": "452",
+   "rm_spec": "182",
+   "ch_list": [
+    452
+   ],
+   "rm_list": [
+    182
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat a limb from a living animal (Devarim 12:23)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 452,
+    "rm": 182,
+    "record": "lo-saaseh-182",
+    "v2_chinuch": 452,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 370,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 3 · Rm 183 ⁧לֹא תַעֲשֶׂה⁩ — not to eat the gid hanasheh (sciatic nerve) (Bereishis 32:33)",
+   "ch_spec": "3",
+   "rm_spec": "183",
+   "ch_list": [
+    3
+   ],
+   "rm_list": [
+    183
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat the gid hanasheh (sciatic nerve) (Bereishis 32:33)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 3,
+    "rm": 183,
+    "record": "lo-saaseh-183",
+    "v2_chinuch": 3,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 371,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 148 · Rm 184 ⁧לֹא תַעֲשֶׂה⁩ — not to eat blood (Vayikra 7:26)",
+   "ch_spec": "148",
+   "rm_spec": "184",
+   "ch_list": [
+    148
+   ],
+   "rm_list": [
+    184
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat blood (Vayikra 7:26)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 148,
+    "rm": 184,
+    "record": "lo-saaseh-184",
+    "v2_chinuch": 148,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 372,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 147 · Rm 185 ⁧לֹא תַעֲשֶׂה⁩ — not to eat the forbidden fat (chelev) (Vayikra 7:23)",
+   "ch_spec": "147",
+   "rm_spec": "185",
+   "ch_list": [
+    147
+   ],
+   "rm_list": [
+    185
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat the forbidden fat (chelev) (Vayikra 7:23)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 147,
+    "rm": 185,
+    "record": "lo-saaseh-185",
+    "v2_chinuch": 147,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 373,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 92 · Rm 186 ⁧לֹא תַעֲשֶׂה⁩ — not to cook meat in milk (Shemot 23:19)",
+   "ch_spec": "92",
+   "rm_spec": "186",
+   "ch_list": [
+    92
+   ],
+   "rm_list": [
+    186
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to cook meat in milk (Shemot 23:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 92,
+    "rm": 186,
+    "record": "lo-saaseh-186",
+    "v2_chinuch": 92,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 374,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 113 · Rm 187 ⁧לֹא תַעֲשֶׂה⁩ — not to eat meat cooked in milk (Shemot 23:19; 34:26; Devarim 14:21)",
+   "ch_spec": "113",
+   "rm_spec": "187",
+   "ch_list": [
+    113
+   ],
+   "rm_list": [
+    187
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to eat meat cooked in milk (Shemot 23:19; 34:26; Devarim 14:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 113,
+    "rm": 187,
+    "record": "lo-saaseh-187",
+    "v2_chinuch": 113,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 375,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 153 · Rm 149 ⁧עֲשֵׂה⁩ — checking the signs of a kosher beast (Vayikra 11:2)",
+   "ch_spec": "153",
+   "rm_spec": "149",
+   "ch_list": [
+    153
+   ],
+   "rm_list": [
+    149
+   ],
+   "polarity": "aseh",
+   "desc": "checking the signs of a kosher beast (Vayikra 11:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 153,
+    "rm": 149,
+    "record": "aseh-149",
+    "v2_chinuch": 153,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 376,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 155 · Rm 152 ⁧עֲשֵׂה⁩ — checking the signs of a kosher fish (Vayikra 11:9)",
+   "ch_spec": "155",
+   "rm_spec": "152",
+   "ch_list": [
+    155
+   ],
+   "rm_list": [
+    152
+   ],
+   "polarity": "aseh",
+   "desc": "checking the signs of a kosher fish (Vayikra 11:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 155,
+    "rm": 152,
+    "record": "aseh-152",
+    "v2_chinuch": 155,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 377,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 470 · Rm 150 ⁧עֲשֵׂה⁩ — checking the signs of a kosher bird (Devarim 14:11)",
+   "ch_spec": "470",
+   "rm_spec": "150",
+   "ch_list": [
+    470
+   ],
+   "rm_list": [
+    150
+   ],
+   "polarity": "aseh",
+   "desc": "checking the signs of a kosher bird (Devarim 14:11)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 470,
+    "rm": 150,
+    "record": "aseh-150",
+    "v2_chinuch": 470,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 378,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 158 · Rm 151 ⁧עֲשֵׂה⁩ — checking the signs of a kosher locust (Vayikra 11:21)",
+   "ch_spec": "158",
+   "rm_spec": "151",
+   "ch_list": [
+    158
+   ],
+   "rm_list": [
+    151
+   ],
+   "polarity": "aseh",
+   "desc": "checking the signs of a kosher locust (Vayikra 11:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 158,
+    "rm": 151,
+    "record": "aseh-151",
+    "v2_chinuch": 158,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 379,
+   "seder": "KODASHIM",
+   "mesechta": "Chullin",
+   "raw": "- ‎Ch 154 · Rm 172–179 ⁧לֹא תַעֲשֶׂה⁩ — the cluster of prohibitions on unclean animals, fish, fowl, and swarming things (Vayikra 11:4–43)",
+   "ch_spec": "154",
+   "rm_spec": "172–179",
+   "ch_list": [
+    154
+   ],
+   "rm_list": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "the cluster of prohibitions on unclean animals, fish, fowl, and swarming things (Vayikra 11:4–43)"
+  },
+  "mode": "cluster-1ch",
+  "checks": [
+   {
+    "ch": 154,
+    "rm": 172,
+    "record": "lo-saaseh-172",
+    "v2_chinuch": 154,
+    "score": 0.11,
+    "status": "OK_LOW_DESC"
+   },
+   {
+    "ch": 154,
+    "rm": 173,
+    "record": "lo-saaseh-173",
+    "v2_chinuch": 156,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat non-kosher fish, as [Leviticus 11:11] states: \"They shall be [regarded as] a detestable thing for y"
+   },
+   {
+    "ch": 154,
+    "rm": 174,
+    "record": "lo-saaseh-174",
+    "v2_chinuch": 157,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat non-kosher birds, as [Leviticus 11:13] states: \"These birds you must regard as detestable. Do not e"
+   },
+   {
+    "ch": 154,
+    "rm": 175,
+    "record": "lo-saaseh-175",
+    "v2_chinuch": 471,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat flying insects, as [Deuteronomy 14:19] states: \"Every flying insect [that is] not-kosher for you sh"
+   },
+   {
+    "ch": 154,
+    "rm": 176,
+    "record": "lo-saaseh-176",
+    "v2_chinuch": 162,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat insects that breed on land, as [Leviticus 11:41] states: \"Every insect that creeps upon the earth m"
+   },
+   {
+    "ch": 154,
+    "rm": 177,
+    "record": "lo-saaseh-177",
+    "v2_chinuch": 165,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat anything that creeps on the earth, as [Leviticus 11:44] states: \"Do not make your souls impure with"
+   },
+   {
+    "ch": 154,
+    "rm": 178,
+    "record": "lo-saaseh-178",
+    "v2_chinuch": 163,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat worms that breed in produce after they become exposed to the air, as [Leviticus 11:42] states: \"..."
+   },
+   {
+    "ch": 154,
+    "rm": 179,
+    "record": "lo-saaseh-179",
+    "v2_chinuch": 164,
+    "score": 0.11,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-172",
+    "alt_score": 0.11,
+    "alt_intro": "Not to eat non-kosher animals, as [Deuteronomy 14:7] states: \"Nevertheless, among those who chew the cud, thes",
+    "v2_intro": "Not to eat swarming creatures that breed in the water, as [Leviticus 11:43] states: \"Do not make yourselves de"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 382,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 18 · Rm 79 ⁧עֲשֵׂה⁩ — sanctifying the firstborn (human) (Shemot 13:2)",
+   "ch_spec": "18",
+   "rm_spec": "79",
+   "ch_list": [
+    18
+   ],
+   "rm_list": [
+    79
+   ],
+   "polarity": "aseh",
+   "desc": "sanctifying the firstborn (human) (Shemot 13:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 18,
+    "rm": 79,
+    "record": "aseh-79",
+    "v2_chinuch": 18,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 383,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 392 · Rm 80 ⁧עֲשֵׂה⁩ — redeeming the firstborn (human) (Bamidbar 18:15)",
+   "ch_spec": "392",
+   "rm_spec": "80",
+   "ch_list": [
+    392
+   ],
+   "rm_list": [
+    80
+   ],
+   "polarity": "aseh",
+   "desc": "redeeming the firstborn (human) (Bamidbar 18:15)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 392,
+    "rm": 80,
+    "record": "aseh-80",
+    "v2_chinuch": 392,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 384,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 22 · Rm 81 ⁧עֲשֵׂה⁩ — redeeming the firstborn of a donkey (Shemot 13:13)",
+   "ch_spec": "22",
+   "rm_spec": "81",
+   "ch_list": [
+    22
+   ],
+   "rm_list": [
+    81
+   ],
+   "polarity": "aseh",
+   "desc": "redeeming the firstborn of a donkey (Shemot 13:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 22,
+    "rm": 81,
+    "record": "aseh-81",
+    "v2_chinuch": 22,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 385,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 23 · Rm 82 ⁧עֲשֵׂה⁩ — beheading the firstborn donkey if not redeemed (Shemot 13:13)",
+   "ch_spec": "23",
+   "rm_spec": "82",
+   "ch_list": [
+    23
+   ],
+   "rm_list": [
+    82
+   ],
+   "polarity": "aseh",
+   "desc": "beheading the firstborn donkey if not redeemed (Shemot 13:13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 23,
+    "rm": 82,
+    "record": "aseh-82",
+    "v2_chinuch": 23,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 386,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 393 · Rm 108 ⁧לֹא תַעֲשֶׂה⁩ — not to redeem the firstborn of a kosher animal — it is automatically holy (Bamidbar 18:17)",
+   "ch_spec": "393",
+   "rm_spec": "108",
+   "ch_list": [
+    393
+   ],
+   "rm_list": [
+    108
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to redeem the firstborn of a kosher animal — it is automatically holy (Bamidbar 18:17)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 393,
+    "rm": 108,
+    "record": "lo-saaseh-108",
+    "v2_chinuch": 393,
+    "score": 0.57,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 387,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 360 · Rm 78 ⁧עֲשֵׂה⁩ — the annual tithe of cattle (maaser behemah) (Vayikra 27:32)",
+   "ch_spec": "360",
+   "rm_spec": "78",
+   "ch_list": [
+    360
+   ],
+   "rm_list": [
+    78
+   ],
+   "polarity": "aseh",
+   "desc": "the annual tithe of cattle (maaser behemah) (Vayikra 27:32)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 360,
+    "rm": 78,
+    "record": "aseh-78",
+    "v2_chinuch": 360,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 388,
+   "seder": "KODASHIM",
+   "mesechta": "Bechoros",
+   "raw": "- ‎Ch 361 · Rm 109 ⁧לֹא תַעֲשֶׂה⁩ — not to sell the tithe of cattle (Vayikra 27:33)",
+   "ch_spec": "361",
+   "rm_spec": "109",
+   "ch_list": [
+    361
+   ],
+   "rm_list": [
+    109
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to sell the tithe of cattle (Vayikra 27:33)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 361,
+    "rm": 109,
+    "record": "lo-saaseh-109",
+    "v2_chinuch": 361,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 391,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 350 · Rm 114 ⁧עֲשֵׂה⁩ — valuation of a person (erech) (Vayikra 27:2)",
+   "ch_spec": "350",
+   "rm_spec": "114",
+   "ch_list": [
+    350
+   ],
+   "rm_list": [
+    114
+   ],
+   "polarity": "aseh",
+   "desc": "valuation of a person (erech) (Vayikra 27:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 350,
+    "rm": 114,
+    "record": "aseh-114",
+    "v2_chinuch": 350,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 392,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 353 · Rm 115 ⁧עֲשֵׂה⁩ — valuation of an animal (Vayikra 27:9)",
+   "ch_spec": "353",
+   "rm_spec": "115",
+   "ch_list": [
+    353
+   ],
+   "rm_list": [
+    115
+   ],
+   "polarity": "aseh",
+   "desc": "valuation of an animal (Vayikra 27:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 353,
+    "rm": 115,
+    "record": "aseh-115",
+    "v2_chinuch": 353,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 393,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 354 · Rm 116 ⁧עֲשֵׂה⁩ — valuation of a house (Vayikra 27:14)",
+   "ch_spec": "354",
+   "rm_spec": "116",
+   "ch_list": [
+    354
+   ],
+   "rm_list": [
+    116
+   ],
+   "polarity": "aseh",
+   "desc": "valuation of a house (Vayikra 27:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 354,
+    "rm": 116,
+    "record": "aseh-116",
+    "v2_chinuch": 354,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 394,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 355 · Rm 117 ⁧עֲשֵׂה⁩ — valuation of a field (Vayikra 27:16)",
+   "ch_spec": "355",
+   "rm_spec": "117",
+   "ch_list": [
+    355
+   ],
+   "rm_list": [
+    117
+   ],
+   "polarity": "aseh",
+   "desc": "valuation of a field (Vayikra 27:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 355,
+    "rm": 117,
+    "record": "aseh-117",
+    "v2_chinuch": 355,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 395,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 358 · Rm 110 ⁧לֹא תַעֲשֶׂה⁩ — an owner may not sell dedicated land (Vayikra 27:20)",
+   "ch_spec": "358",
+   "rm_spec": "110",
+   "ch_list": [
+    358
+   ],
+   "rm_list": [
+    110
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "an owner may not sell dedicated land (Vayikra 27:20)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 358,
+    "rm": 110,
+    "record": "lo-saaseh-110",
+    "v2_chinuch": 358,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 396,
+   "seder": "KODASHIM",
+   "mesechta": "Arachin",
+   "raw": "- ‎Ch 359 · Rm 111 ⁧לֹא תַעֲשֶׂה⁩ — a dedicated field may not be redeemed after the Yovel without conditions (Vayikra 27:21)",
+   "ch_spec": "359",
+   "rm_spec": "111",
+   "ch_list": [
+    359
+   ],
+   "rm_list": [
+    111
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "a dedicated field may not be redeemed after the Yovel without conditions (Vayikra 27:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 359,
+    "rm": 111,
+    "record": "lo-saaseh-111",
+    "v2_chinuch": 359,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 399,
+   "seder": "KODASHIM",
+   "mesechta": "Temurah",
+   "raw": "- ‎Ch 351 · Rm 106 ⁧לֹא תַעֲשֶׂה⁩ — not to exchange an animal already consecrated as an offering (Vayikra 27:10)",
+   "ch_spec": "351",
+   "rm_spec": "106",
+   "ch_list": [
+    351
+   ],
+   "rm_list": [
+    106
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to exchange an animal already consecrated as an offering (Vayikra 27:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 351,
+    "rm": 106,
+    "record": "lo-saaseh-106",
+    "v2_chinuch": 351,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 400,
+   "seder": "KODASHIM",
+   "mesechta": "Temurah",
+   "raw": "- ‎Ch 352 · Rm 87 ⁧עֲשֵׂה⁩ — if exchanged anyway, both animals become consecrated (Vayikra 27:10)",
+   "ch_spec": "352",
+   "rm_spec": "87",
+   "ch_list": [
+    352
+   ],
+   "rm_list": [
+    87
+   ],
+   "polarity": "aseh",
+   "desc": "if exchanged anyway, both animals become consecrated (Vayikra 27:10)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 352,
+    "rm": 87,
+    "record": "aseh-87",
+    "v2_chinuch": 352,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 401,
+   "seder": "KODASHIM",
+   "mesechta": "Temurah",
+   "raw": "- ‎Ch 356 · Rm 107 ⁧לֹא תַעֲשֶׂה⁩ — not to change a consecrated offering from one category to another (Vayikra 27:26)",
+   "ch_spec": "356",
+   "rm_spec": "107",
+   "ch_list": [
+    356
+   ],
+   "rm_list": [
+    107
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to change a consecrated offering from one category to another (Vayikra 27:26)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 356,
+    "rm": 107,
+    "record": "lo-saaseh-107",
+    "v2_chinuch": 356,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 404,
+   "seder": "KODASHIM",
+   "mesechta": "Kerisos",
+   "raw": "- ‎Ch 121 · Rm 69 ⁧עֲשֵׂה⁩ — the fixed sin offering (Vayikra 4:27)",
+   "ch_spec": "121",
+   "rm_spec": "69",
+   "ch_list": [
+    121
+   ],
+   "rm_list": [
+    69
+   ],
+   "polarity": "aseh",
+   "desc": "the fixed sin offering (Vayikra 4:27)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 121,
+    "rm": 69,
+    "record": "aseh-69",
+    "v2_chinuch": 121,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 405,
+   "seder": "KODASHIM",
+   "mesechta": "Kerisos",
+   "raw": "- ‎Ch 128 · Rm 70 ⁧עֲשֵׂה⁩ — the suspensive guilt offering (asham talui) (Vayikra 5:17–19)",
+   "ch_spec": "128",
+   "rm_spec": "70",
+   "ch_list": [
+    128
+   ],
+   "rm_list": [
+    70
+   ],
+   "polarity": "aseh",
+   "desc": "the suspensive guilt offering (asham talui) (Vayikra 5:17–19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 128,
+    "rm": 70,
+    "record": "aseh-70",
+    "v2_chinuch": 128,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 406,
+   "seder": "KODASHIM",
+   "mesechta": "Kerisos",
+   "raw": "- ‎Ch 129 · Rm 71 ⁧עֲשֵׂה⁩ — the unconditional guilt offering (Vayikra 5:14–16)",
+   "ch_spec": "129",
+   "rm_spec": "71",
+   "ch_list": [
+    129
+   ],
+   "rm_list": [
+    71
+   ],
+   "polarity": "aseh",
+   "desc": "the unconditional guilt offering (Vayikra 5:14–16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 129,
+    "rm": 71,
+    "record": "aseh-71",
+    "v2_chinuch": 129,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 407,
+   "seder": "KODASHIM",
+   "mesechta": "Kerisos",
+   "raw": "- ‎Ch 123 · Rm 72 ⁧עֲשֵׂה⁩ — the offering according to one's means (oleh v'yored) (Vayikra 5:1–13)",
+   "ch_spec": "123",
+   "rm_spec": "72",
+   "ch_list": [
+    123
+   ],
+   "rm_list": [
+    72
+   ],
+   "polarity": "aseh",
+   "desc": "the offering according to one's means (oleh v'yored) (Vayikra 5:1–13)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 123,
+    "rm": 72,
+    "record": "aseh-72",
+    "v2_chinuch": 123,
+    "score": 0.29,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 411,
+   "seder": "KODASHIM",
+   "mesechta": "Meilah",
+   "raw": "- ‎Ch 127 · Rm 118 ⁧עֲשֵׂה⁩ — restitution (+1/5) for misusing consecrated property (Vayikra 5:16)",
+   "ch_spec": "127",
+   "rm_spec": "118",
+   "ch_list": [
+    127
+   ],
+   "rm_list": [
+    118
+   ],
+   "polarity": "aseh",
+   "desc": "restitution (+1/5) for misusing consecrated property (Vayikra 5:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 127,
+    "rm": 118,
+    "record": "aseh-118",
+    "v2_chinuch": 127,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 412,
+   "seder": "KODASHIM",
+   "mesechta": "Meilah",
+   "raw": "- ‎Ch 483 · Rm 113 ⁧לֹא תַעֲשֶׂה⁩ — not to work with a consecrated animal (Devarim 15:19)",
+   "ch_spec": "483",
+   "rm_spec": "113",
+   "ch_list": [
+    483
+   ],
+   "rm_list": [
+    113
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to work with a consecrated animal (Devarim 15:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 483,
+    "rm": 113,
+    "record": "lo-saaseh-113",
+    "v2_chinuch": 483,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 413,
+   "seder": "KODASHIM",
+   "mesechta": "Meilah",
+   "raw": "- ‎Ch 484 · Rm 114 ⁧לֹא תַעֲשֶׂה⁩ — not to shear a consecrated animal's fleece (Devarim 15:19)",
+   "ch_spec": "484",
+   "rm_spec": "114",
+   "ch_list": [
+    484
+   ],
+   "rm_list": [
+    114
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to shear a consecrated animal's fleece (Devarim 15:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 484,
+    "rm": 114,
+    "record": "lo-saaseh-114",
+    "v2_chinuch": 484,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 416,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 401 · Rm 39 ⁧עֲשֵׂה⁩ — the daily continual offering (korban tamid) (Bamidbar 28:3)",
+   "ch_spec": "401",
+   "rm_spec": "39",
+   "ch_list": [
+    401
+   ],
+   "rm_list": [
+    39
+   ],
+   "polarity": "aseh",
+   "desc": "the daily continual offering (korban tamid) (Bamidbar 28:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 401,
+    "rm": 39,
+    "record": "aseh-39",
+    "v2_chinuch": 401,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 417,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 131 · Rm 30 ⁧עֲשֵׂה⁩ — removing the ashes from the Altar each day (Vayikra 6:3)",
+   "ch_spec": "131",
+   "rm_spec": "30",
+   "ch_list": [
+    131
+   ],
+   "rm_list": [
+    30
+   ],
+   "polarity": "aseh",
+   "desc": "removing the ashes from the Altar each day (Vayikra 6:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 131,
+    "rm": 30,
+    "record": "aseh-30",
+    "v2_chinuch": 131,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 418,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 132 · Rm 29 ⁧עֲשֵׂה⁩ — the perpetual fire on the Altar (Vayikra 6:6)",
+   "ch_spec": "132",
+   "rm_spec": "29",
+   "ch_list": [
+    132
+   ],
+   "rm_list": [
+    29
+   ],
+   "polarity": "aseh",
+   "desc": "the perpetual fire on the Altar (Vayikra 6:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 132,
+    "rm": 29,
+    "record": "aseh-29",
+    "v2_chinuch": 132,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 419,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 133 · Rm 82 ⁧לֹא תַעֲשֶׂה⁩ — not to extinguish the Altar's fire (Vayikra 6:6)",
+   "ch_spec": "133",
+   "rm_spec": "82",
+   "ch_list": [
+    133
+   ],
+   "rm_list": [
+    82
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to extinguish the Altar's fire (Vayikra 6:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 133,
+    "rm": 82,
+    "record": "lo-saaseh-82",
+    "v2_chinuch": 104,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "lo-saaseh-81",
+    "alt_score": 0.5,
+    "alt_intro": "Not to extinguish the fire of the altar, as [Leviticus 6:6] states: \"Burn a continuous fire on the altar. Do n",
+    "v2_intro": "Not to offer any [undesired] incense offering or any sacrifices on the golden altar, as [Exodus 30:9] states: "
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 420,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 98 · Rm 25 ⁧עֲשֵׂה⁩ — kindling the Menorah's lamps daily (Shemot 27:21)",
+   "ch_spec": "98",
+   "rm_spec": "25",
+   "ch_list": [
+    98
+   ],
+   "rm_list": [
+    25
+   ],
+   "polarity": "aseh",
+   "desc": "kindling the Menorah's lamps daily (Shemot 27:21)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 98,
+    "rm": 25,
+    "record": "aseh-25",
+    "v2_chinuch": 98,
+    "score": 0.0,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 421,
+   "seder": "KODASHIM",
+   "mesechta": "Tamid",
+   "raw": "- ‎Ch 103 · Rm 28 ⁧עֲשֵׂה⁩ — burning the daily incense (Shemot 30:7)",
+   "ch_spec": "103",
+   "rm_spec": "28",
+   "ch_list": [
+    103
+   ],
+   "rm_list": [
+    28
+   ],
+   "polarity": "aseh",
+   "desc": "burning the daily incense (Shemot 30:7)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 103,
+    "rm": 28,
+    "record": "aseh-28",
+    "v2_chinuch": 103,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 424,
+   "seder": "KODASHIM",
+   "mesechta": "Middos",
+   "raw": "- Almost entirely architectural/descriptive — the Temple's structure and dimensions, not a distinct mitzvah cluster. Traces back to the general ‎Ch 95 · Rm 20 ⁧עֲשֵׂה⁩ — commandment to build the Sanctuary (Shemot 25:8)",
+   "ch_spec": "95",
+   "rm_spec": "20",
+   "ch_list": [
+    95
+   ],
+   "rm_list": [
+    20
+   ],
+   "polarity": "aseh",
+   "desc": "commandment to build the Sanctuary (Shemot 25:8)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 95,
+    "rm": 20,
+    "record": "aseh-20",
+    "v2_chinuch": 95,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 437,
+   "seder": "TAHAROS",
+   "mesechta": "Keilim",
+   "raw": "- ‎Ch 160 · Rm 98 ⁧עֲשֵׂה⁩ — the impurity of foods and liquids (underlying framework) (Vayikra 11:34)",
+   "ch_spec": "160",
+   "rm_spec": "98",
+   "ch_list": [
+    160
+   ],
+   "rm_list": [
+    98
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of foods and liquids (underlying framework) (Vayikra 11:34)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 160,
+    "rm": 98,
+    "record": "aseh-98",
+    "v2_chinuch": 160,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 440,
+   "seder": "TAHAROS",
+   "mesechta": "Oholos",
+   "raw": "- ‎Ch 398 · Rm 107 ⁧עֲשֵׂה⁩ — the impurity of a corpse (Bamidbar 19:14)",
+   "ch_spec": "398",
+   "rm_spec": "107",
+   "ch_list": [
+    398
+   ],
+   "rm_list": [
+    107
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a corpse (Bamidbar 19:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 398,
+    "rm": 107,
+    "record": "aseh-107",
+    "v2_chinuch": 398,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 441,
+   "seder": "TAHAROS",
+   "mesechta": "Oholos",
+   "raw": "- ‎Ch 399 · Rm 108 ⁧עֲשֵׂה⁩ — the law of the water of sprinkling (mei niddah) (Bamidbar 19:17–19)",
+   "ch_spec": "399",
+   "rm_spec": "108",
+   "ch_list": [
+    399
+   ],
+   "rm_list": [
+    108
+   ],
+   "polarity": "aseh",
+   "desc": "the law of the water of sprinkling (mei niddah) (Bamidbar 19:17–19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 399,
+    "rm": 108,
+    "record": "aseh-108",
+    "v2_chinuch": 399,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 444,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 169 · Rm 101 ⁧עֲשֵׂה⁩ — the impurity of a metzora (Vayikra 13:3)",
+   "ch_spec": "169",
+   "rm_spec": "101",
+   "ch_list": [
+    169
+   ],
+   "rm_list": [
+    101
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a metzora (Vayikra 13:3)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 169,
+    "rm": 101,
+    "record": "aseh-101",
+    "v2_chinuch": 169,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 445,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 170 · Rm 307 ⁧לֹא תַעֲשֶׂה⁩ — not to shave off signs of tzaraat (the scall) (Vayikra 13:33)",
+   "ch_spec": "170",
+   "rm_spec": "307",
+   "ch_list": [
+    170
+   ],
+   "rm_list": [
+    307
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to shave off signs of tzaraat (the scall) (Vayikra 13:33)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 170,
+    "rm": 307,
+    "record": "lo-saaseh-307",
+    "v2_chinuch": 170,
+    "score": 0.17,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 446,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 171 · Rm 112 ⁧עֲשֵׂה⁩ — the metzora must be recognizable (torn garments, unkempt hair) (Vayikra 13:45)",
+   "ch_spec": "171",
+   "rm_spec": "112",
+   "ch_list": [
+    171
+   ],
+   "rm_list": [
+    112
+   ],
+   "polarity": "aseh",
+   "desc": "the metzora must be recognizable (torn garments, unkempt hair) (Vayikra 13:45)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 171,
+    "rm": 112,
+    "record": "aseh-112",
+    "v2_chinuch": 171,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 447,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 172 · Rm 102 ⁧עֲשֵׂה⁩ — the impurity of tzaraat in a garment (Vayikra 13:47)",
+   "ch_spec": "172",
+   "rm_spec": "102",
+   "ch_list": [
+    172
+   ],
+   "rm_list": [
+    102
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of tzaraat in a garment (Vayikra 13:47)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 172,
+    "rm": 102,
+    "record": "aseh-102",
+    "v2_chinuch": 172,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 448,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 173 · Rm 110 ⁧עֲשֵׂה⁩ — the purification process from tzaraat (Vayikra 14:2)",
+   "ch_spec": "173",
+   "rm_spec": "110",
+   "ch_list": [
+    173
+   ],
+   "rm_list": [
+    110
+   ],
+   "polarity": "aseh",
+   "desc": "the purification process from tzaraat (Vayikra 14:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 173,
+    "rm": 110,
+    "record": "aseh-110",
+    "v2_chinuch": 173,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 449,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 174 · Rm 111 ⁧עֲשֵׂה⁩ — the metzora shaves his hair on the seventh day (Vayikra 14:9)",
+   "ch_spec": "174",
+   "rm_spec": "111",
+   "ch_list": [
+    174
+   ],
+   "rm_list": [
+    111
+   ],
+   "polarity": "aseh",
+   "desc": "the metzora shaves his hair on the seventh day (Vayikra 14:9)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 174,
+    "rm": 111,
+    "record": "aseh-111",
+    "v2_chinuch": 174,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 450,
+   "seder": "TAHAROS",
+   "mesechta": "Negaim",
+   "raw": "- ‎Ch 177 · Rm 103 ⁧עֲשֵׂה⁩ — the impurity of tzaraat in a house (Vayikra 14:35)",
+   "ch_spec": "177",
+   "rm_spec": "103",
+   "ch_list": [
+    177
+   ],
+   "rm_list": [
+    103
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of tzaraat in a house (Vayikra 14:35)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 177,
+    "rm": 103,
+    "record": "aseh-103",
+    "v2_chinuch": 177,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 453,
+   "seder": "TAHAROS",
+   "mesechta": "Parah",
+   "raw": "- ‎Ch 397 · Rm 113 ⁧עֲשֵׂה⁩ — the ashes of the Red Heifer (Bamidbar 19:2)",
+   "ch_spec": "397",
+   "rm_spec": "113",
+   "ch_list": [
+    397
+   ],
+   "rm_list": [
+    113
+   ],
+   "polarity": "aseh",
+   "desc": "the ashes of the Red Heifer (Bamidbar 19:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 397,
+    "rm": 113,
+    "record": "aseh-113",
+    "v2_chinuch": 397,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 456,
+   "seder": "TAHAROS",
+   "mesechta": "Taharos",
+   "raw": "- ‎Ch 160 · Rm 98 ⁧עֲשֵׂה⁩ — the impurity of foods and liquids (Vayikra 11:34)",
+   "ch_spec": "160",
+   "rm_spec": "98",
+   "ch_list": [
+    160
+   ],
+   "rm_list": [
+    98
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of foods and liquids (Vayikra 11:34)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 160,
+    "rm": 98,
+    "record": "aseh-98",
+    "v2_chinuch": 160,
+    "score": 0.5,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 460,
+   "seder": "TAHAROS",
+   "mesechta": "Mikvaos",
+   "raw": "- ‎Ch 175 · Rm 109 ⁧עֲשֵׂה⁩ — immersing in a mikveh to become pure (Vayikra 14:9; 15:16)",
+   "ch_spec": "175",
+   "rm_spec": "109",
+   "ch_list": [
+    175
+   ],
+   "rm_list": [
+    109
+   ],
+   "polarity": "aseh",
+   "desc": "immersing in a mikveh to become pure (Vayikra 14:9; 15:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 175,
+    "rm": 109,
+    "record": "aseh-109",
+    "v2_chinuch": 175,
+    "score": 0.2,
+    "status": "OK_LOW_DESC"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 463,
+   "seder": "TAHAROS",
+   "mesechta": "Niddah",
+   "raw": "- ‎Ch 181 · Rm 99 ⁧עֲשֵׂה⁩ — the impurity of a menstruant (niddah) (Vayikra 15:19)",
+   "ch_spec": "181",
+   "rm_spec": "99",
+   "ch_list": [
+    181
+   ],
+   "rm_list": [
+    99
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a menstruant (niddah) (Vayikra 15:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 181,
+    "rm": 99,
+    "record": "aseh-99",
+    "v2_chinuch": 181,
+    "score": 0.75,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 464,
+   "seder": "TAHAROS",
+   "mesechta": "Niddah",
+   "raw": "- ‎Ch 166 · Rm 100 ⁧עֲשֵׂה⁩ — the impurity of a woman after childbirth (Vayikra 12:2)",
+   "ch_spec": "166",
+   "rm_spec": "100",
+   "ch_list": [
+    166
+   ],
+   "rm_list": [
+    100
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a woman after childbirth (Vayikra 12:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 166,
+    "rm": 100,
+    "record": "aseh-100",
+    "v2_chinuch": 166,
+    "score": 0.4,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 465,
+   "seder": "TAHAROS",
+   "mesechta": "Niddah",
+   "raw": "- ‎Ch 168 · Rm 76 ⁧עֲשֵׂה⁩ — the offering brought by a woman after childbirth (Vayikra 12:6)",
+   "ch_spec": "168",
+   "rm_spec": "76",
+   "ch_list": [
+    168
+   ],
+   "rm_list": [
+    76
+   ],
+   "polarity": "aseh",
+   "desc": "the offering brought by a woman after childbirth (Vayikra 12:6)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 168,
+    "rm": 76,
+    "record": "aseh-76",
+    "v2_chinuch": 168,
+    "score": 0.33,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 466,
+   "seder": "TAHAROS",
+   "mesechta": "Niddah",
+   "raw": "- ‎Ch 207 · Rm 346 ⁧לֹא תַעֲשֶׂה⁩ — not to have relations with a menstruant woman (Vayikra 18:19)",
+   "ch_spec": "207",
+   "rm_spec": "346",
+   "ch_list": [
+    207
+   ],
+   "rm_list": [
+    346
+   ],
+   "polarity": "lo-saaseh",
+   "desc": "not to have relations with a menstruant woman (Vayikra 18:19)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 207,
+    "rm": 346,
+    "record": "lo-saaseh-346",
+    "v2_chinuch": 207,
+    "score": 0.8,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 469,
+   "seder": "TAHAROS",
+   "mesechta": "Zavim",
+   "raw": "- ‎Ch 178 · Rm 104 ⁧עֲשֵׂה⁩ — the impurity of a zav (male discharge) (Vayikra 15:2)",
+   "ch_spec": "178",
+   "rm_spec": "104",
+   "ch_list": [
+    178
+   ],
+   "rm_list": [
+    104
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a zav (male discharge) (Vayikra 15:2)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 178,
+    "rm": 104,
+    "record": "aseh-104",
+    "v2_chinuch": 178,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 470,
+   "seder": "TAHAROS",
+   "mesechta": "Zavim",
+   "raw": "- ‎Ch 179 · Rm 75 ⁧עֲשֵׂה⁩ — the offering brought by a zav upon healing (Vayikra 15:14)",
+   "ch_spec": "179",
+   "rm_spec": "75",
+   "ch_list": [
+    179
+   ],
+   "rm_list": [
+    75
+   ],
+   "polarity": "aseh",
+   "desc": "the offering brought by a zav upon healing (Vayikra 15:14)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 179,
+    "rm": 75,
+    "record": "aseh-75",
+    "v2_chinuch": 183,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-74",
+    "alt_score": 0.17,
+    "alt_intro": "For a zav to offer a sacrifice when he becomes purified [after his affliction], as [Leviticus 15:13] states: \"",
+    "v2_intro": "For a zavah to offer a sacrifice when she be-comes purified [after her affliction], as [Leviticus 15:28] state"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 471,
+   "seder": "TAHAROS",
+   "mesechta": "Zavim",
+   "raw": "- ‎Ch 180 · Rm 105 ⁧עֲשֵׂה⁩ — the impurity of semen (Vayikra 15:16)",
+   "ch_spec": "180",
+   "rm_spec": "105",
+   "ch_list": [
+    180
+   ],
+   "rm_list": [
+    105
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of semen (Vayikra 15:16)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 180,
+    "rm": 105,
+    "record": "aseh-105",
+    "v2_chinuch": 180,
+    "score": 0.67,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 472,
+   "seder": "TAHAROS",
+   "mesechta": "Zavim",
+   "raw": "- ‎Ch 182 · Rm 106 ⁧עֲשֵׂה⁩ — the impurity of a zavah (female discharge) (Vayikra 15:25)",
+   "ch_spec": "182",
+   "rm_spec": "106",
+   "ch_list": [
+    182
+   ],
+   "rm_list": [
+    106
+   ],
+   "polarity": "aseh",
+   "desc": "the impurity of a zavah (female discharge) (Vayikra 15:25)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 182,
+    "rm": 106,
+    "record": "aseh-106",
+    "v2_chinuch": 182,
+    "score": 0.6,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "entry": {
+   "line": 473,
+   "seder": "TAHAROS",
+   "mesechta": "Zavim",
+   "raw": "- ‎Ch 183 · Rm 77 ⁧עֲשֵׂה⁩ — the offering brought by a zavah upon healing (Vayikra 15:29)",
+   "ch_spec": "183",
+   "rm_spec": "77",
+   "ch_list": [
+    183
+   ],
+   "rm_list": [
+    77
+   ],
+   "polarity": "aseh",
+   "desc": "the offering brought by a zavah upon healing (Vayikra 15:29)"
+  },
+  "mode": "zip",
+  "checks": [
+   {
+    "ch": 183,
+    "rm": 77,
+    "record": "aseh-77",
+    "v2_chinuch": 176,
+    "score": 0.0,
+    "status": "PAIRING_MISMATCH",
+    "record_holding_draft_ch": "aseh-75",
+    "alt_score": 0.17,
+    "alt_intro": "For a zavah to offer a sacrifice when she be-comes purified [after her affliction], as [Leviticus 15:28] state",
+    "v2_intro": "For a person afflicted with tzara’at to offer a sacrifice after he becomes purified, as [Leviticus 14:1] state"
+   }
+  ]
+ }
+]

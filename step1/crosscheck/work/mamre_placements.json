@@ -1,0 +1,4293 @@
+{
+ "aseh-1": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.154,
+  "mamre_entry": "מצוה ראשונה ממצוות עשה, לידע שיש שם אלוה, שנאמר \"אנוכי ה' אלוהיך\" (שמות כ,ב; דברים ה,ו)."
+ },
+ "aseh-2": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.2,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-3": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.286,
+  "mamre_entry": "לאוהבו, שנאמר \"ואהבת, את ה' אלוהיך\" (דברים ו,ה; דברים יא,א)."
+ },
+ "aseh-4": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.267,
+  "mamre_entry": "להישבע בשמו, שנאמר \"ובשמו, תישבע\" (דברים ו,יג; דברים י,כ)."
+ },
+ "aseh-5": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.25,
+  "mamre_entry": "להתפלל לו, שנאמר \"ועבדתם, את ה' אלוהיכם\" (שמות כג,כה); עבודה זו תפילה."
+ },
+ "aseh-6": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.182,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-7": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.286,
+  "mamre_entry": "להישבע בשמו, שנאמר \"ובשמו, תישבע\" (דברים ו,יג; דברים י,כ)."
+ },
+ "aseh-8": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.25,
+  "mamre_entry": "להידמות בדרכיו הטובים והישרים, שנאמר \"והלכת, בדרכיו\" (דברים כח,ט)."
+ },
+ "aseh-9": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.3,
+  "mamre_entry": "לקדש שמו, שנאמר \"ונקדשתי, בתוך בני ישראל\" (ויקרא כב,לב)."
+ },
+ "aseh-10": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.095,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-11": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.167,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-12": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.143,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-13": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.143,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-14": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.353,
+  "mamre_entry": "לעשות ציצית, שנאמר \"ועשו להם ציצית\" (במדבר טו,לח)."
+ },
+ "aseh-15": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.235,
+  "mamre_entry": "לאוהבו, שנאמר \"ואהבת, את ה' אלוהיך\" (דברים ו,ה; דברים יא,א)."
+ },
+ "aseh-16": {
+  "mamre_hilchos_idx": 4,
+  "mamre_hilchos": "תשובה",
+  "mamre_sefer": 1,
+  "score": 0.25,
+  "mamre_entry": "להקהיל את העם לשמוע תורה במוצאי שביעית, שנאמר \"הקהל את העם\" (דברים לא,יב)."
+ },
+ "aseh-17": {
+  "mamre_hilchos_idx": 5,
+  "mamre_hilchos": "קרית שמע",
+  "mamre_sefer": 2,
+  "score": 0.2,
+  "mamre_entry": "לכתוב כל איש ספר תורה לעצמו, שנאמר \"כתבו לכם את השירה הזאת\" (דברים לא,יט)."
+ },
+ "aseh-18": {
+  "mamre_hilchos_idx": 6,
+  "mamre_hilchos": "תפילה וברכת כוהנים",
+  "mamre_sefer": 2,
+  "score": 0.122,
+  "mamre_entry": "לכתוב המלך ספר תורה לעצמו, יתר על האחד של כל אדם, עד שיהיה לו שתי תורות, שנאמר \"וכתב לו את משנה התורה הזאת\" (דברים יז,יח"
+ },
+ "aseh-19": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.125,
+  "mamre_entry": "לייחדו, שנאמר \"ה' אלוהינו, ה' אחד\" (דברים ו,ד)."
+ },
+ "aseh-20": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.222,
+  "mamre_entry": "לבנות בית הבחירה, שנאמר \"ועשו לי, מקדש\" (שמות כה,ח)."
+ },
+ "aseh-21": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.333,
+  "mamre_entry": "ליראה מבית זה, שנאמר \"ומקדשי תיראו\" (ויקרא יט,ל; ויקרא כו,ב)."
+ },
+ "aseh-22": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.174,
+  "mamre_entry": "להיות הלוי עובד במקדש, שנאמר \"ועבד הלוי הוא\" (במדבר יח,כג)."
+ },
+ "aseh-23": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.3,
+  "mamre_entry": "להיות הלוי עובד במקדש, שנאמר \"ועבד הלוי הוא\" (במדבר יח,כג)."
+ },
+ "aseh-24": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.167,
+  "mamre_entry": "לקדש הכוהן ידיו ורגליו בשעת העבודה, שנאמר \"ורחצו אהרון ובניו . . .\" (שמות ל,יט)."
+ },
+ "aseh-25": {
+  "mamre_hilchos_idx": 8,
+  "mamre_hilchos": "ציצית",
+  "mamre_sefer": 2,
+  "score": 0.273,
+  "mamre_entry": "לערוך נרות במקדש, שנאמר \"יערוך אותו אהרון ובניו\" (שמות כז,כא)."
+ },
+ "aseh-26": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.2,
+  "mamre_entry": "להיות הלוי עובד במקדש, שנאמר \"ועבד הלוי הוא\" (במדבר יח,כג)."
+ },
+ "aseh-27": {
+  "mamre_hilchos_idx": 7,
+  "mamre_hilchos": "תפילין ומזוזה וספר תורה",
+  "mamre_sefer": 2,
+  "score": 0.182,
+  "mamre_entry": "לבנות בית הבחירה, שנאמר \"ועשו לי, מקדש\" (שמות כה,ח)."
+ },
+ "aseh-28": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 0.118,
+  "mamre_entry": "לפדות אמה עברייה, שנאמר \"והפדה\" (שמות כא,ח)."
+ },
+ "aseh-29": {
+  "mamre_hilchos_idx": 11,
+  "mamre_hilchos": "שבת",
+  "mamre_sefer": 3,
+  "score": 0.476,
+  "mamre_entry": "לערוך אש במזבח העולה תמיד, שנאמר \"אש, תמיד תוקד על המזבח\" (ויקרא ו,ו)."
+ },
+ "aseh-30": {
+  "mamre_hilchos_idx": 30,
+  "mamre_hilchos": "נדרים",
+  "mamre_sefer": 6,
+  "score": 0.125,
+  "mamre_entry": "מעשה האשם, שנאמר \"זאת תורת, האשם\" (ויקרא ז,א)."
+ },
+ "aseh-31": {
+  "mamre_hilchos_idx": 13,
+  "mamre_hilchos": "שביתת עשור",
+  "mamre_sefer": 3,
+  "score": 0.485,
+  "mamre_entry": "לשלח טמאים ממחנה שכינה שהוא המקדש, שנאמר \"וישלחו מן המחנה, כל צרוע וכל זב\" (במדבר ה,ב)."
+ },
+ "aseh-32": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.846,
+  "mamre_entry": "לחלוק כבוד לזרעו של אהרון ולהקדימו לכל דבר שבקדושה, שנאמר \"וקידשתו\" (ויקרא כא,ח)."
+ },
+ "aseh-33": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.696,
+  "mamre_entry": "להיות הכוהנים לובשים לעבודה בגדי כהונה, שנאמר \"ועשית בגדי קודש\" (שמות כח,ב)."
+ },
+ "aseh-34": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.8,
+  "mamre_entry": "לשאת הארון על הכתף כשנושאין אותו, שנאמר \"בכתף יישאו\" (במדבר ז,ט)."
+ },
+ "aseh-35": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.571,
+  "mamre_entry": "למשוח כוהנים גדולים ומלכים בשמן המשחה, שנאמר \"שמן משחת קודש יהיה זה\" (שמות ל,לא)."
+ },
+ "aseh-36": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.514,
+  "mamre_entry": "להיות הכוהנים עובדין במקדש משמרות משמרות, ובמועדים עובדין כאחד, שנאמר \"וכי יבוא הלוי . . . לבד ממכריו, על האבות\" (דברים "
+ },
+ "aseh-37": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.765,
+  "mamre_entry": "להיות הכוהנים מיטמאין לקרוביהם ומתאבלין עליהן כשאר ישראל שהן מצווין להתאבל על מתיהן, שנאמר \"לה, ייטמא\" (ויקרא כא,ג)."
+ },
+ "aseh-38": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.615,
+  "mamre_entry": "להיות כוהן גדול נושא בתולה, שנאמר \"והוא, אישה בבתוליה ייקח\" (ויקרא כא,יג)."
+ },
+ "aseh-39": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.636,
+  "mamre_entry": "להקריב תמידין בכל יום, שנאמר \"שניים ליום, עולה תמיד\" (במדבר כח,ג)."
+ },
+ "aseh-40": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.615,
+  "mamre_entry": "להקריב כוהן גדול מנחה בכל יום, שנאמר \"זה קרבן אהרון ובניו\" (ויקרא ו,יג)."
+ },
+ "aseh-41": {
+  "mamre_hilchos_idx": 16,
+  "mamre_hilchos": "שופר וסוכה ולולב",
+  "mamre_sefer": 3,
+  "score": 0.667,
+  "mamre_entry": "להוסיף קרבן אחר בכל שבת, שנאמר \"וביום, השבת--שני כבשים\" (במדבר כח,ט)."
+ },
+ "aseh-42": {
+  "mamre_hilchos_idx": 16,
+  "mamre_hilchos": "שופר וסוכה ולולב",
+  "mamre_sefer": 3,
+  "score": 0.8,
+  "mamre_entry": "להוסיף קרבן בכל ראש חודש וחודש, שנאמר \"ובראשי, חודשיכם\" (במדבר כח,יא)."
+ },
+ "aseh-43": {
+  "mamre_hilchos_idx": 16,
+  "mamre_hilchos": "שופר וסוכה ולולב",
+  "mamre_sefer": 3,
+  "score": 0.615,
+  "mamre_entry": "להוסיף קרבן בחג הפסח, שנאמר \"שבעת ימים, תקריבו אישה לה'\" (ויקרא כג,לו)."
+ },
+ "aseh-44": {
+  "mamre_hilchos_idx": 17,
+  "mamre_hilchos": "שקלים",
+  "mamre_sefer": 3,
+  "score": 0.649,
+  "mamre_entry": "להקריב מנחת העומר ממוחרת ראשון של פסח עם כבש אחד, שנאמר \"והבאתם את עומר\" (ויקרא כג,י)."
+ },
+ "aseh-45": {
+  "mamre_hilchos_idx": 18,
+  "mamre_hilchos": "קידוש החודש",
+  "mamre_sefer": 3,
+  "score": 0.667,
+  "mamre_entry": "להוסיף קרבן ביום עצרת, שנאמר \"וביום הביכורים . . . והקרבתם עולה\" (במדבר כח,כו-כז)."
+ },
+ "aseh-46": {
+  "mamre_hilchos_idx": 19,
+  "mamre_hilchos": "תענייות",
+  "mamre_sefer": 3,
+  "score": 0.619,
+  "mamre_entry": "להביא שתי הלחם עם הקרבנות הקרבין בגלל הלחם ביום עצרת, שנאמר \"ממושבותיכם תביאו לחם תנופה . . . והקרבתם על הלחם\" (ויקרא כג"
+ },
+ "aseh-47": {
+  "mamre_hilchos_idx": 21,
+  "mamre_hilchos": "אישות",
+  "mamre_sefer": 4,
+  "score": 0.56,
+  "mamre_entry": "להוסיף קרבן בראש השנה, שנאמר \"ובחודש השביעי באחד לחודש . . . ועשיתם עולה\" (במדבר כט,א-ב)."
+ },
+ "aseh-48": {
+  "mamre_hilchos_idx": 21,
+  "mamre_hilchos": "אישות",
+  "mamre_sefer": 4,
+  "score": 0.7,
+  "mamre_entry": "להוסיף קרבן ביום הצום, שנאמר \"ובעשור לחודש השביעי . . .\" (במדבר כט,ז)."
+ },
+ "aseh-49": {
+  "mamre_hilchos_idx": 22,
+  "mamre_hilchos": "גירושין",
+  "mamre_sefer": 4,
+  "score": 0.651,
+  "mamre_entry": "לעשות עבודת היום ביום הצום, שנאמר \"בזאת יבוא אהרון . . . ומאת, עדת בני ישראל\" (ויקרא טז,ג-ה), וכל העבודה הכתובה בפרשת \"א"
+ },
+ "aseh-50": {
+  "mamre_hilchos_idx": 23,
+  "mamre_hilchos": "ייבום וחליצה",
+  "mamre_sefer": 4,
+  "score": 0.667,
+  "mamre_entry": "להוסיף קרבן בחג הסוכות, שנאמר \"והקרבתם עולה אישה . . .\" (במדבר כט,יג)."
+ },
+ "aseh-51": {
+  "mamre_hilchos_idx": 23,
+  "mamre_hilchos": "ייבום וחליצה",
+  "mamre_sefer": 4,
+  "score": 0.812,
+  "mamre_entry": "להוסיף קרבן ביום שמיני עצרת, שיום זה רגל בפני עצמו הוא, שנאמר \"ביום, השמיני--עצרת\" (במדבר כט,לה)."
+ },
+ "aseh-52": {
+  "mamre_hilchos_idx": 24,
+  "mamre_hilchos": "נערה בתולה",
+  "mamre_sefer": 4,
+  "score": 0.6,
+  "mamre_entry": "לחוג ברגלים, שנאמר \"שלוש רגלים, תחוג לי\" (שמות כג,יד)."
+ },
+ "aseh-53": {
+  "mamre_hilchos_idx": 24,
+  "mamre_hilchos": "נערה בתולה",
+  "mamre_sefer": 4,
+  "score": 0.516,
+  "mamre_entry": "להיראות ברגלים, שנאמר \"שלוש פעמים, בשנה--ייראה, כל זכורך\" (שמות כג,יז; שמות לד,כג; דברים טז,טז)."
+ },
+ "aseh-54": {
+  "mamre_hilchos_idx": 24,
+  "mamre_hilchos": "נערה בתולה",
+  "mamre_sefer": 4,
+  "score": 0.75,
+  "mamre_entry": "לשמוח ברגלים, שנאמר \"ושמחת, בחגך\" (דברים טז,יד)."
+ },
+ "aseh-55": {
+  "mamre_hilchos_idx": 25,
+  "mamre_hilchos": "סוטה",
+  "mamre_sefer": 4,
+  "score": 0.545,
+  "mamre_entry": "לשחוט כבש הפסח, שנאמר \"ושחטו אותו, כול קהל עדת ישראל\" (שמות יב,ו)."
+ },
+ "aseh-56": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.571,
+  "mamre_entry": "לאכול בשר הפסח בליל חמישה עשר, שנאמר \"ואכלו את הבשר, בלילה הזה\" (שמות יב,ח)."
+ },
+ "aseh-57": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.6,
+  "mamre_entry": "לעשות פסח שני, שנאמר \"בחודש השני בארבעה עשר\" (במדבר ט,יא)."
+ },
+ "aseh-58": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.48,
+  "mamre_entry": "לאכול פסח בו, שנאמר \"על מצות ומרורים, יאכלוהו\" (במדבר ט,יא)."
+ },
+ "aseh-59": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.842,
+  "mamre_entry": "לתקוע בחצוצרות על הקרבנות ובשעת הצרות, שנאמר \"ותקעתם בחצוצרות\" (במדבר י,י)."
+ },
+ "aseh-60": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.815,
+  "mamre_entry": "להיות כל קרבנות בהמה מיום שמיני והלאה, שנאמר \"ומיום השמיני, והלאה\" (ויקרא כב,כז)."
+ },
+ "aseh-61": {
+  "mamre_hilchos_idx": 28,
+  "mamre_hilchos": "שחיטה",
+  "mamre_sefer": 5,
+  "score": 0.783,
+  "mamre_entry": "להיות כל קרבן בהמה תמים, שנאמר \"תמים יהיה לרצון\" (ויקרא כב,כא)."
+ },
+ "aseh-62": {
+  "mamre_hilchos_idx": 28,
+  "mamre_hilchos": "שחיטה",
+  "mamre_sefer": 5,
+  "score": 0.571,
+  "mamre_entry": "למלוח כל קרבן, שנאמר \"על כל קרבנך, תקריב מלח\" (ויקרא ב,יג)."
+ },
+ "aseh-63": {
+  "mamre_hilchos_idx": 28,
+  "mamre_hilchos": "שחיטה",
+  "mamre_sefer": 5,
+  "score": 0.571,
+  "mamre_entry": "מעשה העולה, שנאמר \"אם עולה קרבנו\" (ויקרא א,ג)."
+ },
+ "aseh-64": {
+  "mamre_hilchos_idx": 29,
+  "mamre_hilchos": "שבועות",
+  "mamre_sefer": 6,
+  "score": 0.533,
+  "mamre_entry": "מעשה החטאת, שנאמר \"זאת תורת החטאת\" (ויקרא ו,יח)."
+ },
+ "aseh-65": {
+  "mamre_hilchos_idx": 30,
+  "mamre_hilchos": "נדרים",
+  "mamre_sefer": 6,
+  "score": 0.615,
+  "mamre_entry": "מעשה האשם, שנאמר \"זאת תורת, האשם\" (ויקרא ז,א)."
+ },
+ "aseh-66": {
+  "mamre_hilchos_idx": 30,
+  "mamre_hilchos": "נדרים",
+  "mamre_sefer": 6,
+  "score": 0.667,
+  "mamre_entry": "מעשה זבח השלמים, שנאמר \"וזאת תורת, זבח השלמים\" (ויקרא ז,יא)."
+ },
+ "aseh-67": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 0.444,
+  "mamre_entry": "מעשה המנחה, שנאמר \"ונפש, כי תקריב קרבן מנחה\" (ויקרא ב,א)."
+ },
+ "aseh-68": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 0.667,
+  "mamre_entry": "להקריב בית דין קרבן אם טעו בהוראה, שנאמר \"ואם כל עדת ישראל, ישגו\" (ויקרא ד,יג)."
+ },
+ "aseh-69": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 0.765,
+  "mamre_entry": "להקריב היחיד קרבן חטאת אם שגג במצות לא תעשה שחייבין עליה כרת, שנאמר \"נפש כי תחטא\" (ויקרא ד,ב)."
+ },
+ "aseh-70": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 0.655,
+  "mamre_entry": "להקריב היחיד קרבן אם נסתפק לו אם חטא בחטא שחייבין עליו חטאת או לא חטא, שנאמר \"ולא ידע ואשם . . . והביא את אשמו\" (ראה ויק"
+ },
+ "aseh-71": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 0.971,
+  "mamre_entry": "להקריב השוגג במעילה, או החוטא בגזילה, או בשפחה חרופה, או שכפר בפיקדון ונשבע, קרבן אשם; וזה הוא הנקרא אשם ודאי."
+ },
+ "aseh-72": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "להקריב קרבן עולה ויורד, שנאמר \"ואם לא תגיע ידו\" (ויקרא ה,ז), \"ואם לא תשיג ידו\" (ויקרא ה,יא)."
+ },
+ "aseh-73": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "להתוודות לפני ה' מכל חטא שיעשה האדם, בשעת הקרבן ושלא בשעת הקרבן, שנאמר \"והתוודו, את חטאתם אשר עשו\" (במדבר ה,ז)."
+ },
+ "aseh-74": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 0.957,
+  "mamre_entry": "להקריב הזב קרבן אחר שיטהר, שנאמר \"וכי יטהר הזב . . .\" (ויקרא טו,יג)."
+ },
+ "aseh-75": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להקריב הזבה קרבן אחר שתטהר, שנאמר \"ואם טהרה, מזובה\" (ויקרא טו,כח)."
+ },
+ "aseh-76": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 0.909,
+  "mamre_entry": "להקריב היולדת קרבן אחר שתטהר, שנאמר \"ובמלאות ימי טוהרה\" (ויקרא יב,ו)."
+ },
+ "aseh-77": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 0.952,
+  "mamre_entry": "להקריב המצורע קרבן אחר שיטהר, שנאמר \"וביום השמיני\" (ויקרא יד,י)."
+ },
+ "aseh-78": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לעשר הבהמה, שנאמר \"וכל מעשר בקר וצאן\" (ויקרא כז,לב)."
+ },
+ "aseh-79": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 0.923,
+  "mamre_entry": "לקדש בכור הבהמה הטהורה ולהקריבו, שנאמר \"כל הבכור אשר ייוולד\" (דברים טו,יט)."
+ },
+ "aseh-80": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לפדות בכור אדם, שנאמר \"אך פדה תפדה, את בכור האדם\" (במדבר יח,טו)."
+ },
+ "aseh-81": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לפדות פטר חמור, שנאמר \"ופטר חמור תפדה בשה\" (שמות לד,כ)."
+ },
+ "aseh-82": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לערוף פטר חמור, שנאמר \"ואם לא תפדה וערפתו\" (שמות יג,יג; שמות לד,כ)."
+ },
+ "aseh-83": {
+  "mamre_hilchos_idx": 36,
+  "mamre_hilchos": "מעשר",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להביא כל הקרבנות שיש על האדם בחובה או בנדבה ברגל ראשון שפגע בו, שנאמר \"ובאת שמה. והבאתם שמה\" (דברים יב,ה-ו)."
+ },
+ "aseh-84": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להקריב כל הקרבנות בבית הבחירה, שנאמר \"ושם תעשה, כול אשר אנוכי מצווך\" (דברים יב,יד)."
+ },
+ "aseh-85": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיטפל בהבאת הקרבנות מחוצה לארץ לבית הבחירה, שנאמר \"רק קודשיך אשר יהיו לך, ונדריך, תישא ובאת\" (דברים יב,כו); מפי השמועה "
+ },
+ "aseh-86": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 0.926,
+  "mamre_entry": "לפדות קודשים בעלי מומין ויהיו מותרין באכילה, שנאמר \"רק בכל אוות נפשך תזבח ואכלת בשר\" (דברים יב,טו); מפי השמועה למדו שאינ"
+ },
+ "aseh-87": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות התמורה קודש, שנאמר \"והיה הוא ותמורתו יהיה קודש\" (ויקרא כז,י; ויקרא כז,לג)."
+ },
+ "aseh-88": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לאכול שיירי מנחות, שנאמר \"והנותרת ממנה, יאכלו אהרון ובניו\" (ויקרא ו,ט)."
+ },
+ "aseh-89": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לאכול בשר חטאת ואשם, שנאמר \"ואכלו אותם אשר כופר בהם\" (שמות כט,לג)."
+ },
+ "aseh-90": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לשרוף בשר קודש שנטמא, שנאמר \"והבשר אשר ייגע בכל טמא\" (ויקרא ז,יט)."
+ },
+ "aseh-91": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 0.917,
+  "mamre_entry": "לשרוף נותר, שנאמר \"והנותר, מבשר הזבח--ביום, השלישי, באש, יישרף\" (ויקרא ז,יז)."
+ },
+ "aseh-92": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "לגדל הנזיר שיערו, שנאמר \"גדל פרע, שיער ראשו\" (במדבר ו,ה)."
+ },
+ "aseh-93": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 0.944,
+  "mamre_entry": "לגלח הנזיר שיערו על קרבנותיו במלאות ימי נזרו, או בתוך ימי נזרו אם נטמא, שנאמר \"וכי ימות מת עליו\" (במדבר ו,ט)."
+ },
+ "aseh-94": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 0.919,
+  "mamre_entry": "לקיים אדם כל שהוציא בשפתיו, מקרבן או צדקה וכיוצא בהן, שנאמר \"מוצא שפתיך, תשמור ועשית\" (דברים כג,כד)."
+ },
+ "aseh-95": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 0.714,
+  "mamre_entry": "לדון בהפר נדרים בכל הדינין האמורין בפרשה."
+ },
+ "aseh-96": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות כל נוגע בנבילה טמא, שנאמר \"וכי ימות מן הבהמה\" (ויקרא יא,לט)."
+ },
+ "aseh-97": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות שמונה שרצים מטמאין, שנאמר \"וזה לכם הטמא\" (ויקרא יא,כט)."
+ },
+ "aseh-98": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 0.909,
+  "mamre_entry": "להיות האוכלין מיטמאין, שנאמר \"מכל האוכל אשר ייאכל\" (ויקרא יא,לד)."
+ },
+ "aseh-99": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות הנידה טמאה ומטמאה לאחרים."
+ },
+ "aseh-100": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות היולדת טמאה כנידה."
+ },
+ "aseh-101": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות המצורע טמא ומטמא."
+ },
+ "aseh-102": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות בגד מנוגע טמא ומטמא."
+ },
+ "aseh-103": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "להיות בית מנוגע מטמא."
+ },
+ "aseh-104": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להיות הזב מטמא."
+ },
+ "aseh-105": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להיות שכבת זרע מטמאה."
+ },
+ "aseh-106": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להיות זבה מטמאה."
+ },
+ "aseh-107": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להיות המת מטמא."
+ },
+ "aseh-108": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.917,
+  "mamre_entry": "להיות מי נידה מטמאין לאדם טהור, ומטהרין מטומאת מת בלבד. וכל אלו הדינין של טמאות אלו, רוב משפט כל טומאה וטומאה מהן מבואר "
+ },
+ "aseh-109": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.821,
+  "mamre_entry": "להיות הטהרה מכל הטמאות בטבילה במי מקוה, שנאמר \"ורחץ במים את כל בשרו\" (ויקרא טו,טז); כך למדו מפי השמועה שרחיצה זו במים שכ"
+ },
+ "aseh-110": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.833,
+  "mamre_entry": "להיות הטהרה מן הצרעת בין צרעת אדם בין צרעת בית בעץ ארז ואיזוב ושני תולעת ושתי ציפורים ומים חיים, שנאמר \"זאת תהיה תורת המ"
+ },
+ "aseh-111": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.5,
+  "mamre_entry": "להיות המצורע מגלח כל שיערו, שנאמר \"והיה ביום השביעי יגלח את כל שיערו\" (ויקרא יד,ט)."
+ },
+ "aseh-112": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.542,
+  "mamre_entry": "להיות המצורע ידוע לכול בדברים האמורים בו, \"בגדיו יהיו פרומים וראשו יהיה פרוע, ועל שפם, יעטה; וטמא טמא, יקרא\" (ויקרא יג,מ"
+ },
+ "aseh-113": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 0.692,
+  "mamre_entry": "לעשות פרה אדומה להיות אפרה מוכן, שנאמר \"והייתה לעדת בני ישראל\" (במדבר יט,ט)."
+ },
+ "aseh-114": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 0.714,
+  "mamre_entry": "להיות מעריך אדם נותן דמים הקצובין בפרשה, שנאמר \"איש, כי יפליא נדר\" (ויקרא כז,ב)."
+ },
+ "aseh-115": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 0.769,
+  "mamre_entry": "להיות מעריך בהמה טמאה נותן דמיה, שנאמר \"והעמיד את הבהמה\" (ויקרא כז,יא)."
+ },
+ "aseh-116": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 0.667,
+  "mamre_entry": "להיות מעריך ביתו נותן כערך הכוהן, שנאמר \"ואיש, כי יקדיש את ביתו\" (ויקרא כז,יד)."
+ },
+ "aseh-117": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 0.429,
+  "mamre_entry": "ליתן מקדיש שדהו ערכה האמור בתורה, שנאמר \"ואם משדה אחוזתו\" (ויקרא כז,טז)."
+ },
+ "aseh-118": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 0.229,
+  "mamre_entry": "להוסיף המועל או אוכל תרומה חומש על הקרן ולהחזירו, שנאמר \"ואת אשר חטא מן הקודש ישלם\" (ויקרא ה,טז)."
+ },
+ "aseh-119": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.64,
+  "mamre_entry": "להיות נטע רבעי קודש, שנאמר \"יהיה, כל פרייו--קודש הילולים\" (ויקרא יט,כד)."
+ },
+ "aseh-120": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להניח פיאה."
+ },
+ "aseh-121": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להניח לקט."
+ },
+ "aseh-122": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להניח עומר השכחה."
+ },
+ "aseh-123": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להניח עוללות בכרם."
+ },
+ "aseh-124": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.8,
+  "mamre_entry": "להניח פרט הכרם. לפי שבכל אלו נאמר \"לעני ולגר תעזוב אותם\" (ויקרא יט,י; ויקרא כג,כב); וזו היא מצות עשה שלהם."
+ },
+ "aseh-125": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.769,
+  "mamre_entry": "להביא ביכורים לבית הבחירה, שנאמר \"ראשית, ביכורי אדמתך\" (שמות כג,יט; שמות לד,כו)."
+ },
+ "aseh-126": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.6,
+  "mamre_entry": "להפריש תרומה גדולה לכוהן, שנאמר \"ראשית דגנך . . .\" (דברים יח,ד)."
+ },
+ "aseh-127": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.632,
+  "mamre_entry": "להפריש מעשר דגן ללויים, שנאמר \"וכל מעשר הארץ\" (ויקרא כז,ל)."
+ },
+ "aseh-128": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.789,
+  "mamre_entry": "להפריש מעשר שני להיאכל לבעליו בירושלים, שנאמר \"עשר תעשר, את כל תבואת זרעך\" (דברים יד,כב); מפי השמועה למדו שזה הוא מעשר ש"
+ },
+ "aseh-129": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.743,
+  "mamre_entry": "להיות הלויים מפרישין מעשר מן המעשר שלקחו מישראל ונותנין אותו לכוהנים, שנאמר \"ואל הלויים תדבר\" (במדבר יח,כו)."
+ },
+ "aseh-130": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.615,
+  "mamre_entry": "להפריש מעשר עני תחת מעשר שני בשלישית ובשישית בשבוע, שנאמר \"מקצה שלוש שנים, תוציא את כל מעשר תבואתך\" (דברים יד,כח)."
+ },
+ "aseh-131": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להתוודות וידוי מעשר, שנאמר \"ואמרת לפני ה' אלוהיך ביערתי הקודש\" (דברים כו,יג)."
+ },
+ "aseh-132": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לקרות על הביכורים, שנאמר \"וענית ואמרת לפני ה' אלוהיך\" (דברים כו,ה)."
+ },
+ "aseh-133": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.947,
+  "mamre_entry": "להפריש חלה לכוהן, שנאמר \"ראשית, עריסותיכם--חלה, תרימו\" (במדבר טו,כ)."
+ },
+ "aseh-134": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להשמיט קרקע, שנאמר \"והשביעית תשמטנה ונטשתה\" (שמות כג,יא)."
+ },
+ "aseh-135": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לשבות מעבודת הארץ, שנאמר \"בחריש ובקציר, תשבות\" (שמות לד,כא)."
+ },
+ "aseh-136": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לקדש שנת יובל בשביתה כשמיטה, שנאמר \"וקידשתם, את שנת החמישים\" (ויקרא כה,י)."
+ },
+ "aseh-137": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לתקוע בשופר בשנת היובל, שנאמר \"והעברת שופר תרועה\" (ויקרא כה,ט)."
+ },
+ "aseh-138": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.923,
+  "mamre_entry": "ליתן גאולה לארץ בשנת יובל, שנאמר \"ובכול, ארץ אחוזתכם, גאולה, תיתנו לארץ\" (ויקרא כה,כד)."
+ },
+ "aseh-139": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.848,
+  "mamre_entry": "להיות גאולת בתי ערי חומה עד שנה, שנאמר \"ואיש, כי ימכור בית מושב עיר חומה\" (ויקרא כה,כט)."
+ },
+ "aseh-140": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.957,
+  "mamre_entry": "למנות שני יובל שנים ושמיטים, שנאמר \"וספרת לך, שבע שבתות שנים\" (ויקרא כה,ח)."
+ },
+ "aseh-141": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "להשמיט כספים בשביעית, שנאמר \"שמוט כל בעל משה ידו\" (דברים טו,ב)."
+ },
+ "aseh-142": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לנגוש לנוכרי, שנאמר \"את הנוכרי, תיגוש; ואשר יהיה לך\" (דברים טו,ג)."
+ },
+ "aseh-143": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "ליתן מן הבהמה לכוהן הזרוע והלחיים והקיבה, שנאמר \"ונתן, לכוהן, הזרוע\" (דברים יח,ג)."
+ },
+ "aseh-144": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "ליתן ראשית הגז לכוהן, שנאמר \"וראשית גז צאנך--תיתן לו\" (דברים יח,ד)."
+ },
+ "aseh-145": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.933,
+  "mamre_entry": "לדון בדיני חרמים, מהם לה' ומהם לכוהן, שנאמר \"אך כל חרם . . .\" (ויקרא כז,כח)."
+ },
+ "aseh-146": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 0.933,
+  "mamre_entry": "לשחוט בהמה חיה ועוף ואחר כך יאכל בשרן, שנאמר \"וזבחת מבקרך ומצאנך\" (דברים יב,כא)."
+ },
+ "aseh-147": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לכסות דם חיה ועוף, שנאמר \"ושפך, את דמו, וכיסהו, בעפר\" (ויקרא יז,יג)."
+ },
+ "aseh-148": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לשלח הקן, שנאמר \"שלח תשלח את האם, ואת הבנים תיקח לך\" (דברים כב,ז)."
+ },
+ "aseh-149": {
+  "mamre_hilchos_idx": 47,
+  "mamre_hilchos": "עבודת יום הכיפורים",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "לבדוק בסימני בהמה, שנאמר \"זאת החיה אשר תאכלו\" (ויקרא יא,ב)."
+ },
+ "aseh-150": {
+  "mamre_hilchos_idx": 48,
+  "mamre_hilchos": "מעילה",
+  "mamre_sefer": 8,
+  "score": 0.97,
+  "mamre_entry": "לבדוק בסימני העוף עד שיבדיל בין טמא שבו לטהור שבו, שנאמר \"כל ציפור טהורה, תאכלו\" (דברים יד,יא)."
+ },
+ "aseh-151": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לבדוק בסימני חגבים לידע טהור מן הטמא, שנאמר \"אשר לו כרעיים\" (ויקרא יא,כא)."
+ },
+ "aseh-152": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לבדוק בסימני דגים, שנאמר \"את זה, תאכלו, מכול, אשר במים\" (ויקרא יא,ט; דברים יד,ט)."
+ },
+ "aseh-153": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.933,
+  "mamre_entry": "לקדש חודשים ולחשוב שנים וחודשים בבית דין בלבד, שנאמר \"החודש הזה לכם, ראש חודשים\" (שמות יב,ב)."
+ },
+ "aseh-154": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות בשבת, שנאמר \"וביום השביעי תשבות\" (שמות כג,יב; שמות לד,כא)."
+ },
+ "aseh-155": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לקדש שבת, שנאמר \"זכור את יום השבת, לקדשו\" (שמות כ,ז)."
+ },
+ "aseh-156": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לבער חמץ, שנאמר \"ביום הראשון, תשביתו שאור מבתיכם\" (שמות יב,טו)."
+ },
+ "aseh-157": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לספר ביציאת מצריים בלילה הראשון של חג המצות, שנאמר \"והגדת לבנך\" (שמות יג,ח)."
+ },
+ "aseh-158": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לאכול מצה בליל זה, שנאמר \"בערב, תאכלו, מצות\" (שמות יב,יח)."
+ },
+ "aseh-159": {
+  "mamre_hilchos_idx": 51,
+  "mamre_hilchos": "בכורות",
+  "mamre_sefer": 9,
+  "score": 0.917,
+  "mamre_entry": "לשבות בראשון של פסח, שנאמר \"ביום הראשון, מקרא קודש\" (שמות יב,טז)."
+ },
+ "aseh-160": {
+  "mamre_hilchos_idx": 51,
+  "mamre_hilchos": "בכורות",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות בשביעי בו, שנאמר \"וביום השביעי, מקרא קודש\" (שמות יב,טז; במדבר כח,כה)."
+ },
+ "aseh-161": {
+  "mamre_hilchos_idx": 52,
+  "mamre_hilchos": "שגגות",
+  "mamre_sefer": 9,
+  "score": 0.929,
+  "mamre_entry": "לספור מקצירת העומר תשעה וארבעים יום, שנאמר \"וספרתם לכם, ממוחרת השבת\" (ויקרא כג,טו)."
+ },
+ "aseh-162": {
+  "mamre_hilchos_idx": 52,
+  "mamre_hilchos": "שגגות",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות ביום חמישים, שנאמר \"וקראתם בעצם היום הזה, מקרא קודש\" (ויקרא כג,כא)."
+ },
+ "aseh-163": {
+  "mamre_hilchos_idx": 52,
+  "mamre_hilchos": "שגגות",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות בראשון של חודש השביעי, שנאמר \"באחד לחודש, יהיה לכם שבתון\" (ויקרא כג,כד)."
+ },
+ "aseh-164": {
+  "mamre_hilchos_idx": 52,
+  "mamre_hilchos": "שגגות",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "להתענות בעשירי בו, שנאמר \"ובעשור לחודש תענו את נפשותיכם\" (ראה ויקרא טז,כט; במדבר כט,ז)."
+ },
+ "aseh-165": {
+  "mamre_hilchos_idx": 52,
+  "mamre_hilchos": "שגגות",
+  "mamre_sefer": 9,
+  "score": 0.818,
+  "mamre_entry": "לשבות ביום הצום, שנאמר \"שבת שבתון הוא לכם\" (ויקרא כג,לב)."
+ },
+ "aseh-166": {
+  "mamre_hilchos_idx": 53,
+  "mamre_hilchos": "מחוסרי כפרה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות בראשון של חג הסוכות, שנאמר \"ביום הראשון, מקרא קודש\" (ויקרא כג,לה)."
+ },
+ "aseh-167": {
+  "mamre_hilchos_idx": 53,
+  "mamre_hilchos": "מחוסרי כפרה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשבות בשמיני של חג, שנאמר \"וביום השמיני מקרא קודש\" (ראה ויקרא כג,לו)."
+ },
+ "aseh-168": {
+  "mamre_hilchos_idx": 53,
+  "mamre_hilchos": "מחוסרי כפרה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לישב בסוכה שבעת ימים, שנאמר \"בסוכות תשבו, שבעת ימים\" (ויקרא כג,מב)."
+ },
+ "aseh-169": {
+  "mamre_hilchos_idx": 53,
+  "mamre_hilchos": "מחוסרי כפרה",
+  "mamre_sefer": 9,
+  "score": 0.923,
+  "mamre_entry": "ליטול לולב, שנאמר \"ולקחתם לכם ביום הראשון, פרי עץ הדר\" (ויקרא כג,מ)."
+ },
+ "aseh-170": {
+  "mamre_hilchos_idx": 54,
+  "mamre_hilchos": "תמורה",
+  "mamre_sefer": 9,
+  "score": 1.0,
+  "mamre_entry": "לשמוע קול שופר בראש השנה, שנאמר \"יום תרועה, יהיה לכם\" (במדבר כט,א)."
+ },
+ "aseh-171": {
+  "mamre_hilchos_idx": 55,
+  "mamre_hilchos": "טומאת מת",
+  "mamre_sefer": 10,
+  "score": 0.889,
+  "mamre_entry": "ליתן מחצית השקל בכל שנה, שנאמר \"זה ייתנו, כל העובר\" (שמות ל,יג)."
+ },
+ "aseh-172": {
+  "mamre_hilchos_idx": 56,
+  "mamre_hilchos": "פרה אדומה",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לשמוע מכל נביא שיהיה בכל דור ודור אם לא יוסיף ולא יגרע, שנאמר \"אליו, תשמעון\" (דברים יח,טו)."
+ },
+ "aseh-173": {
+  "mamre_hilchos_idx": 56,
+  "mamre_hilchos": "פרה אדומה",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "למנות מלך, שנאמר \"שום תשים עליך מלך\" (דברים יז,טו)."
+ },
+ "aseh-174": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לשמוע מכל בית דין הגדול שיעמדו להם לישראל, שנאמר \"ועל המשפט אשר יאמרו לך--תעשה\" (דברים יז,יא)."
+ },
+ "aseh-175": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לנטות אחרי רבים אם תהיה מחלוקת בין הסנהדרין בדינין, שנאמר \"אחרי רבים--להטות\" (שמות כג,ב)."
+ },
+ "aseh-176": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "למנות שופטים ושוטרים בכל קהל וקהל מישראל, שנאמר \"שופטים ושוטרים, תיתן לך\" (דברים טז,יח)."
+ },
+ "aseh-177": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "להשוות בין בעלי דינין בשעה שעומדין בדין, שנאמר \"בצדק, תשפוט עמיתך\" (ויקרא יט,טו)."
+ },
+ "aseh-178": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "להעיד בבית דין למי שיש לו עדות, שנאמר \"והוא עד, או ראה או ידע\" (ויקרא ה,א)."
+ },
+ "aseh-179": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לחקור העדים הרבה, שנאמר \"ודרשת וחקרת ושאלת, היטב\" (דברים יג,טו)."
+ },
+ "aseh-180": {
+  "mamre_hilchos_idx": 58,
+  "mamre_hilchos": "מטמאי משכב ומושב",
+  "mamre_sefer": 10,
+  "score": 0.833,
+  "mamre_entry": "לעשות לעדים זוממים כמו שדימו לעשות, שנאמר \"ועשיתם לו, כאשר זמם\" (דברים יט,יט)."
+ },
+ "aseh-181": {
+  "mamre_hilchos_idx": 58,
+  "mamre_hilchos": "מטמאי משכב ומושב",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לערוף את העגלה כמצותה, שנאמר \"וערפו שם את העגלה, בנחל\" (דברים כא,ד)."
+ },
+ "aseh-182": {
+  "mamre_hilchos_idx": 58,
+  "mamre_hilchos": "מטמאי משכב ומושב",
+  "mamre_sefer": 10,
+  "score": 0.88,
+  "mamre_entry": "להכין שש ערי מקלט, שנאמר \"תכין לך, הדרך, ושילשת את גבול ארצך\" (דברים יט,ג)."
+ },
+ "aseh-183": {
+  "mamre_hilchos_idx": 58,
+  "mamre_hilchos": "מטמאי משכב ומושב",
+  "mamre_sefer": 10,
+  "score": 0.909,
+  "mamre_entry": "לתת ללויים ערים לשבת, וגם הם קולטות, שנאמר \"ונתנו ללויים . . . ערים\" (במדבר לה,ב)."
+ },
+ "aseh-184": {
+  "mamre_hilchos_idx": 59,
+  "mamre_hilchos": "שאר אבות הטמאות",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לעשות מעקה, שנאמר \"ועשית מעקה לגגך\" (דברים כב,ח)."
+ },
+ "aseh-185": {
+  "mamre_hilchos_idx": 59,
+  "mamre_hilchos": "שאר אבות הטמאות",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לאבד עבודה זרה וכל משמשיה, שנאמר \"אבד תאבדון את כל המקומות\" (דברים יב,ב)."
+ },
+ "aseh-186": {
+  "mamre_hilchos_idx": 59,
+  "mamre_hilchos": "שאר אבות הטמאות",
+  "mamre_sefer": 10,
+  "score": 0.929,
+  "mamre_entry": "להרוג אנשי עיר הנידחת ולשרוף את העיר, שנאמר \"ושרפת באש . . .\" (דברים יג,יז)."
+ },
+ "aseh-187": {
+  "mamre_hilchos_idx": 60,
+  "mamre_hilchos": "טומאת אוכלין",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "לאבד שבעה עממים מארץ ישראל, שנאמר \"החרם תחרימם\" (דברים כ,יז)."
+ },
+ "aseh-188": {
+  "mamre_hilchos_idx": 62,
+  "mamre_hilchos": "מקוות",
+  "mamre_sefer": 10,
+  "score": 1.0,
+  "mamre_entry": "להכרית זרעו של עמלק, שנאמר \"תמחה את זכר עמלק\" (דברים כה,יט)."
+ },
+ "aseh-189": {
+  "mamre_hilchos_idx": 63,
+  "mamre_hilchos": "נזקי ממון",
+  "mamre_sefer": 11,
+  "score": 0.897,
+  "mamre_entry": "לזכור מה שעשה עמלק תמיד, שנאמר \"זכור, את אשר עשה לך עמלק\" (דברים כה,יז)."
+ },
+ "aseh-190": {
+  "mamre_hilchos_idx": 63,
+  "mamre_hilchos": "נזקי ממון",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "לעשות במלחמת הרשות כמשפט הכתוב בתורה, שנאמר \"כי תקרב אל עיר\" (דברים כ,י)."
+ },
+ "aseh-191": {
+  "mamre_hilchos_idx": 63,
+  "mamre_hilchos": "נזקי ממון",
+  "mamre_sefer": 11,
+  "score": 0.909,
+  "mamre_entry": "למשוח כוהן למלחמה, שנאמר \"והיה, כקורבכם אל המלחמה; וניגש הכוהן\" (דברים כ,ב)."
+ },
+ "aseh-192": {
+  "mamre_hilchos_idx": 63,
+  "mamre_hilchos": "נזקי ממון",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להתקין יד במחנה, שנאמר \"ויד תהיה לך, מחוץ למחנה\" (דברים כג,יג)."
+ },
+ "aseh-193": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להתקין יתד, שנאמר \"ויתד תהיה לך, על אזנך\" (דברים כג,יד)."
+ },
+ "aseh-194": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להשיב את הגזל, שנאמר \"והשיב את הגזילה אשר גזל\" (ויקרא ה,כג)."
+ },
+ "aseh-195": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "ליתן צדקה, שנאמר \"פתוח תפתח את ידך\" (דברים טו,ח; דברים טו,יא)."
+ },
+ "aseh-196": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 0.923,
+  "mamre_entry": "להעניק לעבד עברי, שנאמר \"הענק תעניק, לו\" (דברים טו,יד); וכן לאמה עברייה."
+ },
+ "aseh-197": {
+  "mamre_hilchos_idx": 66,
+  "mamre_hilchos": "חובל ומזיק",
+  "mamre_sefer": 11,
+  "score": 0.976,
+  "mamre_entry": "להלוות לעני, שנאמר \"אם כסף תלווה את עמי, את העני\" (שמות כב,כד); \"אם\" זה אינו רשות אלא מצוה, שנאמר \"והעבט, תעביטנו\" (דברי"
+ },
+ "aseh-198": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להלוות לנוכרי בריבית, שנאמר \"לנוכרי תשיך\" (דברים כג,כא); מפי השמועה למדו שזו מצות עשה."
+ },
+ "aseh-199": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להשיב המשכון לבעליו, שנאמר \"השב תשיב לו את העבוט\" (דברים כד,יג)."
+ },
+ "aseh-200": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "ליתן שכר שכיר בזמנו, שנאמר \"ביומו תיתן שכרו\" (דברים כד,טו)."
+ },
+ "aseh-201": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להיות השכיר אוכל בזמן שכירותו, שנאמר \"כי תבוא בכרם ריעך . . . כי תבוא בקמת ריעך\" (דברים כג,כה-כו)."
+ },
+ "aseh-202": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "לעזוב מעל חברו או מעל בהמתו, שנאמר \"עזוב תעזוב, עימו\" (שמות כג,ה)."
+ },
+ "aseh-203": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להקים המשא על הבהמה, שנאמר \"הקם תקים, עימו\" (דברים כב,ד)."
+ },
+ "aseh-204": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "להשיב האבידה, שנאמר \"השב תשיבם, לאחיך\" (דברים כב,א)."
+ },
+ "aseh-205": {
+  "mamre_hilchos_idx": 68,
+  "mamre_hilchos": "מכירה",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "להוכיח החוטא, שנאמר \"הוכח תוכיח את עמיתך\" (ויקרא יט,יז)."
+ },
+ "aseh-206": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 0.72,
+  "mamre_entry": "לאהוב כל אדם מבני ברית, שנאמר \"ואהבת לריעך כמוך\" (ויקרא יט,יח)."
+ },
+ "aseh-207": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "לאהוב את הגר, שנאמר \"ואהבתם, את הגר\" (דברים י,יט)."
+ },
+ "aseh-208": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "לצדק מאזניים עם המשקלות, שנאמר \"מאזני צדק אבני צדק\" (ויקרא יט,לו)."
+ },
+ "aseh-209": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "לכבד החכמים, שנאמר \"מפני שיבה תקום\" (ויקרא יט,לב)."
+ },
+ "aseh-210": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 0.538,
+  "mamre_entry": "לכבד אב ואם, שנאמר \"כבד את אביך, ואת אימך\" (שמות כ,יא; דברים ה,טו)."
+ },
+ "aseh-211": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 0.6,
+  "mamre_entry": "ליראה מאב ואם, שנאמר \"איש אימו ואביו תיראו\" (ויקרא יט,ג)."
+ },
+ "aseh-212": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "לפרות ולרבות, שנאמר \"פרו ורבו\" (בראשית ט,ז)."
+ },
+ "aseh-213": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 0.857,
+  "mamre_entry": "לבעול בקידושין, שנאמר \"כי ייקח איש, אישה; ובא אליה\" (דברים כב,יג; וראה דברים כד,א)."
+ },
+ "aseh-214": {
+  "mamre_hilchos_idx": 74,
+  "mamre_hilchos": "שאלה ופיקדון",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "לשמח חתן את אשתו שנה, שנאמר \"נקי יהיה לביתו, שנה אחת\" (דברים כד,ה)."
+ },
+ "aseh-215": {
+  "mamre_hilchos_idx": 74,
+  "mamre_hilchos": "שאלה ופיקדון",
+  "mamre_sefer": 13,
+  "score": 0.818,
+  "mamre_entry": "למול את הבן, שנאמר \"וביום, השמיני, יימול, בשר עורלתו\" (ויקרא יב,ג)."
+ },
+ "aseh-216": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "לייבם אשת אח, שנאמר \"יבמה יבוא עליה\" (דברים כה,ה)."
+ },
+ "aseh-217": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 0.875,
+  "mamre_entry": "לחלוץ ליבם, שנאמר \"וחלצה נעלו\" (דברים כה,ט)."
+ },
+ "aseh-218": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 0.9,
+  "mamre_entry": "לישא אונס את אנוסתו, שנאמר \"ולו תהיה לאישה\" (דברים כב,כט)."
+ },
+ "aseh-219": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "לישב מוציא שם רע עם אשתו כל ימיו, שנאמר \"ולו תהיה לאישה\" (דברים כב,יט)."
+ },
+ "aseh-220": {
+  "mamre_hilchos_idx": 76,
+  "mamre_hilchos": "טוען ונטען",
+  "mamre_sefer": 13,
+  "score": 0.929,
+  "mamre_entry": "לדון במפתה בחמישים שקל עם שאר דיניו, שנאמר \"כי יפתה איש\" (שמות כב,טו)."
+ },
+ "aseh-221": {
+  "mamre_hilchos_idx": 77,
+  "mamre_hilchos": "נחלות",
+  "mamre_sefer": 13,
+  "score": 0.909,
+  "mamre_entry": "לעשות ליפת תואר ככתוב, שנאמר \"וראית, בשביה\" (דברים כא,יא)."
+ },
+ "aseh-222": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לגרש בשטר, שנאמר \"וכתב לה ספר כריתות ונתן בידה\" (דברים כד,א; דברים כד,ג)."
+ },
+ "aseh-223": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 0.917,
+  "mamre_entry": "לעשות לסוטה כתורתה, שנאמר \"ועשה לה הכוהן, את כל התורה הזאת\" (במדבר ה,ל)."
+ },
+ "aseh-224": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להלקות הרשעים, שנאמר \"והפילו השופט והכהו\" (דברים כה,ב)."
+ },
+ "aseh-225": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 0.88,
+  "mamre_entry": "להגלות רוצח בשגגה, שנאמר \"וישב שם, עד מות הכוהן\" (ראה במדבר לה,כה)."
+ },
+ "aseh-226": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להיות בית דין הורגין בסיף, שנאמר \"נקום, יינקם\" (שמות כא,כ)."
+ },
+ "aseh-227": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להיות בית דין הורגין בחנק, שנאמר \"מות יומת הנואף, והנואפת\" (ויקרא כ,י)."
+ },
+ "aseh-228": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להיות בית דין שורפין באש, שנאמר \"באש ישרפו אותו, ואתהן\" (ויקרא כ,יד)."
+ },
+ "aseh-229": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להיות בית דין סוקלין באבנים, שנאמר \"וסקלתם אותם\" (דברים כב,כד)."
+ },
+ "aseh-230": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לתלות מי שנתחייב תלייה, שנאמר \"ותלית אותו, על עץ\" (דברים כא,כב)."
+ },
+ "aseh-231": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לקבור הנהרג ביומו, שנאמר \"כי קבור תקברנו ביום ההוא\" (דברים כא,כג)."
+ },
+ "aseh-232": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בעבד עברי כהלכותיו, שנאמר \"כי תקנה עבד עברי\" (שמות כא,ב)."
+ },
+ "aseh-233": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לייעד אמה עברייה, שנאמר \"אשר לו יעדה . . . ואם לבנו, ייעדנה\" (שמות כא,ח-ט)."
+ },
+ "aseh-234": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לפדות אמה עברייה, שנאמר \"והפדה\" (שמות כא,ח)."
+ },
+ "aseh-235": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לעבוד בעבד כנעני לעולם, שנאמר \"לעולם, בהם תעבודו\" (ויקרא כה,מו)."
+ },
+ "aseh-236": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 0.96,
+  "mamre_entry": "להיות החובל משלם ממון, שנאמר \"וכי יריבון אנשים--והכה\" (שמות כא,יח)."
+ },
+ "aseh-237": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 0.923,
+  "mamre_entry": "לדון בנזקי בהמה, שנאמר \"כי ייגוף שור איש את שור ריעהו\" (שמות כא,לה)."
+ },
+ "aseh-238": {
+  "mamre_hilchos_idx": 81,
+  "mamre_hilchos": "אבל",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בנזקי הבור, שנאמר \"כי יפתח איש בור\" (שמות כא,לג)."
+ },
+ "aseh-239": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.919,
+  "mamre_entry": "לדון בגנב בתשלומין או במיתה, שנאמר \"וכי יגנוב\" (ראה שמות כא,לז), \"אם במחתרת\" (שמות כב,א), \"וגונב איש\" (שמות כא,טז)."
+ },
+ "aseh-240": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בנזקי הבער, שנאמר \"כי יבער איש, שדה או כרם\" (שמות כב,ד)."
+ },
+ "aseh-241": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בנזקי האש, שנאמר \"כי תצא אש ומצאה קוצים\" (שמות כב,ה)."
+ },
+ "aseh-242": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בדין שומר חינם, שנאמר \"כי ייתן איש אל ריעהו כסף או כלים\" (שמות כב,ו)."
+ },
+ "aseh-243": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בדין נושא שכר ושוכר, שנאמר \"כי ייתן איש אל ריעהו חמור או שור\" (שמות כב,ט)."
+ },
+ "aseh-244": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בדין השואל, שנאמר \"וכי ישאל איש מעם ריעהו\" (שמות כב,יג)."
+ },
+ "aseh-245": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.957,
+  "mamre_entry": "לדון בדין מקח וממכר, שנאמר \"וכי תמכרו ממכר\" (ויקרא כה,יד)."
+ },
+ "aseh-246": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "לדון בדין טוען וכופר, שנאמר \"על כל דבר פשע\" (שמות כב,ח)."
+ },
+ "aseh-247": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "להציל הנרדף ואפילו בנפש הרודף, שנאמר \"וקצותה, את כפה\" (דברים כה,יב)."
+ },
+ "aseh-248": {
+  "mamre_hilchos_idx": 81,
+  "mamre_hilchos": "אבל",
+  "mamre_sefer": 14,
+  "score": 0.348,
+  "mamre_entry": "לדון בנזקי הבור, שנאמר \"כי יפתח איש בור\" (שמות כא,לג)."
+ },
+ "lo-saaseh-1": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.95,
+  "mamre_entry": "מצוה ראשונה ממצוות לא תעשה, שלא לעלות במחשבה שיש שם אלוה זולתי ה', שנאמר \"לא יהיה לך אלוהים אחרים\" (שמות כ,ב; דברים ה,ו)"
+ },
+ "lo-saaseh-2": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.909,
+  "mamre_entry": "שלא לעשות פסל, לא יעשה בידו ולא יעשו לו אחרים, שנאמר \"לא תעשה לך פסל, וכל תמונה\" (שמות כ,ג; וראה דברים ה,ז)."
+ },
+ "lo-saaseh-3": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות עבודה זרה ואפילו לאחרים, שנאמר \"ואלוהי מסכה, לא תעשו לכם\" (ויקרא יט,ד)."
+ },
+ "lo-saaseh-4": {
+  "mamre_hilchos_idx": 0,
+  "mamre_hilchos": "יסודי התורה",
+  "mamre_sefer": 1,
+  "score": 0.941,
+  "mamre_entry": "שלא לעשות צורות לנואי, ואף על פי שאין עובדין אותן, שנאמר \"לא תעשון, איתי: אלוהי כסף\" (שמות כ,יט)."
+ },
+ "lo-saaseh-5": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.941,
+  "mamre_entry": "שלא להשתחוות לעבודה זרה, אף על פי שאין דרך עבודתה בהשתחוויה, שנאמר \"לא תשתחווה להם\" (שמות כ,ד; דברים ה,ח)."
+ },
+ "lo-saaseh-6": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 0.867,
+  "mamre_entry": "שלא לעבוד עבודה זרה בדברים שדרכה להיעבד בהן, שנאמר \"ולא תועבדם\" (שמות כ,ד; שמות כג,כד; דברים ה,ח)."
+ },
+ "lo-saaseh-7": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להעביר למולך, שנאמר \"ומזרעך לא תיתן, להעביר למולך\" (ויקרא יח,כא)."
+ },
+ "lo-saaseh-8": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מעשה אוב, שנאמר \"אל תפנו אל האובות\" (ויקרא יט,לא)."
+ },
+ "lo-saaseh-9": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מעשה יידעוני, שנאמר \"ואל היידעונים\" (ויקרא יט,לא)."
+ },
+ "lo-saaseh-10": {
+  "mamre_hilchos_idx": 1,
+  "mamre_hilchos": "דעות",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לפנות אחר עבודה זרה, שנאמר \"אל תפנו, אל האלילים\" (ויקרא יט,ד)."
+ },
+ "lo-saaseh-11": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להקים מצבה, שנאמר \"ולא תקים לך, מצבה\" (דברים טז,כב)."
+ },
+ "lo-saaseh-12": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ליתן אבן משכית, שנאמר \"ואבן משכית לא תיתנו בארצכם\" (ויקרא כו,א)."
+ },
+ "lo-saaseh-13": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ליטע אילן במקדש, שנאמר \"לא תיטע לך אשרה, כל עץ\" (דברים טז,כא)."
+ },
+ "lo-saaseh-14": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.923,
+  "mamre_entry": "שלא לישבע בעבודה זרה לעובדיה, ולא משביעין אותן בה, שנאמר \"ושם אלוהים אחרים לא תזכירו\" (שמות כג,יג)."
+ },
+ "lo-saaseh-15": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להדיח בני ישראל אחר עבודה זרה, שנאמר \"לא יישמע על פיך\" (שמות כג,יג); זו אזהרה למדיח."
+ },
+ "lo-saaseh-16": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.938,
+  "mamre_entry": "שלא להסית אדם מישראל אחר עבודה זרה, שנאמר במסית \"ולא יוסיפו לעשות, כדבר הרע\" (דברים יג,יב)."
+ },
+ "lo-saaseh-17": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לאהוב המסית, שנאמר \"לא תאבה לו\" (דברים יג,ט)."
+ },
+ "lo-saaseh-18": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לעזוב השנאה למסית, שנאמר \"ולא תשמע אליו\" (דברים יג,ט)."
+ },
+ "lo-saaseh-19": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להציל המסית אלא עומד על דמו, שנאמר \"לא תחוס עינך עליו\" (דברים יג,ט)."
+ },
+ "lo-saaseh-20": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ילמד המוסת זכות על המסית, שנאמר \"לא תחמול\" (דברים יג,ט)."
+ },
+ "lo-saaseh-21": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ישתוק המוסת מללמד חובה על המסית, אם ידע לו חובה, שנאמר \"ולא תכסה עליו\" (דברים יג,ט)."
+ },
+ "lo-saaseh-22": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ליהנות בציפויי נעבד, שנאמר \"לא תחמוד כסף וזהב עליהם\" (דברים ז,כה)."
+ },
+ "lo-saaseh-23": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לבנות עיר הנידחת לכמות שהייתה, שנאמר \"לא תיבנה עוד\" (דברים יג,יז)."
+ },
+ "lo-saaseh-24": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ליהנות בממון עיר הנידחת, שנאמר \"ולא ידבק בידך מאומה, מן החרם\" (דברים יג,יח)."
+ },
+ "lo-saaseh-25": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ליהנות בעבודה זרה, ובכל משמשיה ובתקרובת שלה וביין שנתנסך לה, שנאמר \"ולא תביא תועבה אל ביתך\" (דברים ז,כו)."
+ },
+ "lo-saaseh-26": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.88,
+  "mamre_entry": "שלא להתנבא בשמה, שנאמר \"ואשר ידבר, בשם אלוהים אחרים--ומת, הנביא ההוא\" (דברים יח,כ)."
+ },
+ "lo-saaseh-27": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להתנבא בשקר, שנאמר \"אשר יזיד לדבר דבר בשמי, את אשר לא ציוויתיו לדבר\" (דברים יח,כ)."
+ },
+ "lo-saaseh-28": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לשמוע למתנבא בשם עבודה זרה, שנאמר \"לא תשמע, אל דברי הנביא\" (דברים יג,ד)."
+ },
+ "lo-saaseh-29": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא נימנע מהריגת נביא השקר ולא נירא ממנו, שנאמר \"לא תגור ממנו\" (דברים יח,כב)."
+ },
+ "lo-saaseh-30": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ללכת בחוקות עובדי עבודה זרה ולא במנהגותם, שנאמר \"ולא תלכו בחוקות הגוי\" (ויקרא כ,כג)."
+ },
+ "lo-saaseh-31": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לקסום, שנאמר \"לא יימצא בך . . . קוסם קסמים\" (דברים יח,י)."
+ },
+ "lo-saaseh-32": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לעונן, שנאמר \"לא תעוננו\" (ויקרא יט,כו)."
+ },
+ "lo-saaseh-33": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לנחש, שנאמר \"לא תנחשו\" (ויקרא יט,כו)."
+ },
+ "lo-saaseh-34": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לכשף, שנאמר \"לא יימצא בך . . . ומכשף\" (דברים יח,י)."
+ },
+ "lo-saaseh-35": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לחבור חבר, שנאמר \"וחובר, חבר\" (דברים יח,יא)."
+ },
+ "lo-saaseh-36": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לשאול באוב, שנאמר \"ושואל אוב\" (דברים יח,יא)."
+ },
+ "lo-saaseh-37": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לשאול ביידעוני, שנאמר \"ושואל אוב ויידעוני\" (דברים יח,יא)."
+ },
+ "lo-saaseh-38": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לשאול בחלום מן המתים, שנאמר \"ודורש אל המתים\" (דברים יח,יא)."
+ },
+ "lo-saaseh-39": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא תעדה אישה עדי איש, שנאמר \"לא יהיה כלי גבר על אישה\" (דברים כב,ה)."
+ },
+ "lo-saaseh-40": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא יעדה איש עדי אישה, שנאמר \"ולא ילבש גבר שמלת אישה\" (דברים כב,ה), מפני שזה היה מנהג עובדי עבודה זרה וכן מפורש בספרי עב"
+ },
+ "lo-saaseh-41": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לכתוב בגוף כעובדי עבודה זרה, שנאמר \"וכתובת קעקע, לא תיתנו בכם\" (ויקרא יט,כח)."
+ },
+ "lo-saaseh-42": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא ללבוש שעטנז כמו שלובשין כומרי עבודה זרה, שנאמר \"לא תלבש שעטנז\" (דברים כב,יא)."
+ },
+ "lo-saaseh-43": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.903,
+  "mamre_entry": "שלא להקיף פיאת ראש ככומרי עבודה זרה, שנאמר \"לא תקיפו, פאת ראשכם\" (ויקרא יט,כז)."
+ },
+ "lo-saaseh-44": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להשחית כל הזקן כעובדי עבודה זרה, שנאמר \"ולא תשחית, את פאת זקנך\" (ויקרא יט,כז)."
+ },
+ "lo-saaseh-45": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להתגודד כעובדי עבודה זרה, שנאמר \"לא תתגודדו\" (דברים יד,א); וגדידה ושריטה אחת היא."
+ },
+ "lo-saaseh-46": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לשכון בארץ מצריים לעולם, שנאמר \"לא תוסיפון לשוב בדרך הזה, עוד\" (דברים יז,טז)."
+ },
+ "lo-saaseh-47": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.867,
+  "mamre_entry": "שלא לתור אחר מחשבות הלב וראיית העיניים, שנאמר \"ולא תתורו אחרי לבבכם, ואחרי עיניכם\" (במדבר טו,לט)."
+ },
+ "lo-saaseh-48": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לכרות ברית לשבעה עממין, שנאמר \"לא תכרות להם ברית\" (דברים ז,ב)."
+ },
+ "lo-saaseh-49": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.917,
+  "mamre_entry": "שלא להחיות אדם משבעה עממין, שנאמר \"לא תחייה, כל נשמה\" (דברים כ,טז)."
+ },
+ "lo-saaseh-50": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא לחון על עובדי עבודה זרה, שנאמר \"ולא תחונם\" (דברים ז,ב)."
+ },
+ "lo-saaseh-51": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להושיב עובדי עבודה זרה בארצנו, שנאמר \"לא יישבו בארצך\" (שמות כג,לג)."
+ },
+ "lo-saaseh-52": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להתחתן בעובדי עבודה זרה, שנאמר \"ולא תתחתן, בם\" (דברים ז,ג)."
+ },
+ "lo-saaseh-53": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.96,
+  "mamre_entry": "שלא יישא עמוני ומואבי בת ישראל לעולם, שנאמר \"לא יבוא עמוני ומואבי\" (דברים כג,ד)."
+ },
+ "lo-saaseh-54": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להרחיק זרע עשיו מן הקהל אלא עד שלושה דורות, שנאמר \"לא תתעב אדומי\" (דברים כג,ח)."
+ },
+ "lo-saaseh-55": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להרחיק מצרי מלבוא בקהל אלא עד שלושה דורות, שנאמר \"לא תתעב מצרי\" (דברים כג,ח)."
+ },
+ "lo-saaseh-56": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.941,
+  "mamre_entry": "שלא לקרוא שלום לעמון ומואב בתחילה בשעת מלחמה כשאר הגויים, שנאמר \"לא תדרוש שלומם, וטובתם\" (דברים כג,ז)."
+ },
+ "lo-saaseh-57": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 1.0,
+  "mamre_entry": "שלא להשחית אילני מאכל, וכן כל שיש בו השחתה אסור, שנאמר \"לא תשחית את עצה\" (דברים כ,יט)."
+ },
+ "lo-saaseh-58": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.914,
+  "mamre_entry": "שלא ייראו אנשי המלחמה ולא יפחדו מן אויביהם בשעת מלחמה, שנאמר \"לא תערוץ, מפניהם\" (דברים ז,כא), \"לא, תיראום\" (דברים ג,כב)."
+ },
+ "lo-saaseh-59": {
+  "mamre_hilchos_idx": 3,
+  "mamre_hilchos": "עבודה זרה וחוקות הגויים",
+  "mamre_sefer": 1,
+  "score": 0.929,
+  "mamre_entry": "שלא יסור מלבבנו מעשה עמלק הרע שעשה לנו, שנאמר \"לא, תשכח\" (דברים כה,יט)."
+ },
+ "lo-saaseh-60": {
+  "mamre_hilchos_idx": 11,
+  "mamre_hilchos": "שבת",
+  "mamre_sefer": 3,
+  "score": 1.0,
+  "mamre_entry": "שאנו מוזהרין על ברכת השם, שנאמר \"אלוהים, לא תקלל\" (שמות כב,כז), ונאמר בעונש \"ונוקב שם ה' מות יומת\" (ויקרא כד,טז). וזה הכ"
+ },
+ "lo-saaseh-61": {
+  "mamre_hilchos_idx": 11,
+  "mamre_hilchos": "שבת",
+  "mamre_sefer": 3,
+  "score": 0.692,
+  "mamre_entry": "שלא לעבור על שבועת ביטוי, שנאמר \"ולא תישבעו בשמי, לשקר\" (ויקרא יט,יב)."
+ },
+ "lo-saaseh-62": {
+  "mamre_hilchos_idx": 11,
+  "mamre_hilchos": "שבת",
+  "mamre_sefer": 3,
+  "score": 0.435,
+  "mamre_entry": "שלא לישבע לשוא, שנאמר \"לא תישא את שם ה' אלוהיך, לשוא\" (שמות כ,ו; דברים ה,י)."
+ },
+ "lo-saaseh-63": {
+  "mamre_hilchos_idx": 13,
+  "mamre_hilchos": "שביתת עשור",
+  "mamre_sefer": 3,
+  "score": 0.733,
+  "mamre_entry": "שלא לחלל את שם הקדוש ברוך הוא, שנאמר \"ולא תחללו, את שם קודשי\" (ויקרא כב,לב)."
+ },
+ "lo-saaseh-64": {
+  "mamre_hilchos_idx": 13,
+  "mamre_hilchos": "שביתת עשור",
+  "mamre_sefer": 3,
+  "score": 0.667,
+  "mamre_entry": "שלא לנסות את דבר ה', שנאמר \"לא תנסו, את ה' אלוהיכם\" (דברים ו,טז)."
+ },
+ "lo-saaseh-65": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.667,
+  "mamre_entry": "שלא לאבד בית המקדש, או בתי כנסייות, ובתי מדרשות; וכן אין מוחקין את השמות המקודשין, ואין מאבדין את כתבי הקודש, שנאמר \"אבד"
+ },
+ "lo-saaseh-66": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.692,
+  "mamre_entry": "שלא ילין הצלוב על העץ, שנאמר \"לא תלין נבלתו על העץ\" (דברים כא,כג)."
+ },
+ "lo-saaseh-67": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.609,
+  "mamre_entry": "שלא להשבית שמירה סביב למקדש, שנאמר \"ושמרתם, את משמרת הקודש\" (במדבר יח,ה)."
+ },
+ "lo-saaseh-68": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.5,
+  "mamre_entry": "שלא ייכנס כוהן להיכל בכל עת, שנאמר \"ואל יבוא בכל עת אל הקודש\" (ויקרא טז,ב)."
+ },
+ "lo-saaseh-69": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.606,
+  "mamre_entry": "שלא ייכנס בעל מום מן המזבח ולפנים להיכל, שנאמר \"אך אל הפרוכת לא יבוא\" (ויקרא כא,כג)."
+ },
+ "lo-saaseh-70": {
+  "mamre_hilchos_idx": 14,
+  "mamre_hilchos": "שביתת יום טוב",
+  "mamre_sefer": 3,
+  "score": 0.64,
+  "mamre_entry": "שלא יעבוד בעל מום, שנאמר \"אשר יהיה בו מום--לא יקרב\" (ויקרא כא,יז)."
+ },
+ "lo-saaseh-71": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.581,
+  "mamre_entry": "שלא יעבוד בעל מום עובר, שנאמר \"כל איש אשר בו מום, לא יקרב\" (ויקרא כא,יח)."
+ },
+ "lo-saaseh-72": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.39,
+  "mamre_entry": "שלא יתעסקו הלויים בעבודת הכוהנים ולא כוהנים בעבודת הלויים, שנאמר \"אך אל כלי הקודש ואל המזבח לא יקרבו . . . גם הם גם אתם\""
+ },
+ "lo-saaseh-73": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.465,
+  "mamre_entry": "שלא ייכנס למקדש ולא יורה בתורה שתוי יין, שנאמר \"יין ושיכר אל תשת . . . בבואכם . . . ולהורות, את בני ישראל\" (ויקרא י,ט-יא"
+ },
+ "lo-saaseh-74": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.636,
+  "mamre_entry": "שלא יעבוד הזר במקדש, שנאמר \"וזר, לא יקרב אליכם\" (במדבר יח,ד)."
+ },
+ "lo-saaseh-75": {
+  "mamre_hilchos_idx": 15,
+  "mamre_hilchos": "חמץ ומצה",
+  "mamre_sefer": 3,
+  "score": 0.545,
+  "mamre_entry": "שלא יעבוד כוהן טמא, שנאמר \"ויינזרו מקודשי בני ישראל\" (ויקרא כב,ב)."
+ },
+ "lo-saaseh-76": {
+  "mamre_hilchos_idx": 21,
+  "mamre_hilchos": "אישות",
+  "mamre_sefer": 4,
+  "score": 0.714,
+  "mamre_entry": "שלא יעבוד כוהן טבול יום עד שיעריב שמשו, שנאמר \"ולא יחללו, שם אלוהיהם\" (ויקרא כא,ו)."
+ },
+ "lo-saaseh-77": {
+  "mamre_hilchos_idx": 21,
+  "mamre_hilchos": "אישות",
+  "mamre_sefer": 4,
+  "score": 0.615,
+  "mamre_entry": "שלא ייכנס טמא לעזרה, שנאמר \"ולא יטמאו את מחניהם\" (במדבר ה,ג); זה מחנה שכינה."
+ },
+ "lo-saaseh-78": {
+  "mamre_hilchos_idx": 22,
+  "mamre_hilchos": "גירושין",
+  "mamre_sefer": 4,
+  "score": 0.65,
+  "mamre_entry": "שלא ייכנס טמא למחנה לוייה, שכנגדו לדורות הר הבית, שנאמר \"לא יבוא אל תוך המחנה\" (דברים כג,יא); זה מחנה לוייה."
+ },
+ "lo-saaseh-79": {
+  "mamre_hilchos_idx": 23,
+  "mamre_hilchos": "ייבום וחליצה",
+  "mamre_sefer": 4,
+  "score": 0.696,
+  "mamre_entry": "שלא לבנות אבני מזבח גזית, שנאמר \"לא תבנה אתהן גזית\" (שמות כ,כא)."
+ },
+ "lo-saaseh-80": {
+  "mamre_hilchos_idx": 24,
+  "mamre_hilchos": "נערה בתולה",
+  "mamre_sefer": 4,
+  "score": 0.609,
+  "mamre_entry": "שלא לפסוע על המזבח, שנאמר \"ולא תעלה במעלות, על מזבחי\" (שמות כ,כב)."
+ },
+ "lo-saaseh-81": {
+  "mamre_hilchos_idx": 24,
+  "mamre_hilchos": "נערה בתולה",
+  "mamre_sefer": 4,
+  "score": 1.0,
+  "mamre_entry": "שלא לכבות אש המזבח, שנאמר \"אש, תמיד תוקד על המזבח--לא תכבה\" (ויקרא ו,ו)."
+ },
+ "lo-saaseh-82": {
+  "mamre_hilchos_idx": 25,
+  "mamre_hilchos": "סוטה",
+  "mamre_sefer": 4,
+  "score": 1.0,
+  "mamre_entry": "שלא להקטיר ולהקריב במזבח הזהב, שנאמר \"לא תעלו עליו קטורת זרה\" (שמות ל,ט)."
+ },
+ "lo-saaseh-83": {
+  "mamre_hilchos_idx": 25,
+  "mamre_hilchos": "סוטה",
+  "mamre_sefer": 4,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות במתכונת שמן המשחה, שנאמר \"ובמתכונתו, לא תעשו\" (שמות ל,לב)."
+ },
+ "lo-saaseh-84": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לסוך בשמן המשחה זר, שנאמר \"על בשר אדם, לא ייסך\" (שמות ל,לב)."
+ },
+ "lo-saaseh-85": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.957,
+  "mamre_entry": "שלא לעשות במתכונת הקטורת, שנאמר \"ובמתכונתה, לא תעשו לכם\" (ראה שמות ל,לז)."
+ },
+ "lo-saaseh-86": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.727,
+  "mamre_entry": "שלא להוציא בדי הארון, שנאמר \"לא יסורו, ממנו\" (שמות כה,טו)."
+ },
+ "lo-saaseh-87": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא ייזח החושן מעל האיפוד, שנאמר \"ולא ייזח החושן, מעל האיפוד\" (שמות כח,כח; שמות לט,כא)."
+ },
+ "lo-saaseh-88": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקרע המעיל, שנאמר \"כפי תחרא יהיה לו--לא ייקרע\" (שמות כח,לב)."
+ },
+ "lo-saaseh-89": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להעלות קודשים בחוץ, שנאמר \"הישמר לך, פן תעלה עולותיך\" (דברים יב,יג)."
+ },
+ "lo-saaseh-90": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.974,
+  "mamre_entry": "שלא לשחוט קודשים בחוץ, שנאמר \"אשר ישחט שור או כשב . . . ואל פתח אוהל מועד, לא הביאו . . . ונכרת\" (ויקרא יז,ג-ד)."
+ },
+ "lo-saaseh-91": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להקדיש בעלי מומין למזבח, שנאמר \"כול אשר בו מום, לא תקריבו\" (ויקרא כב,כ); זה הוא איסור הקדשו."
+ },
+ "lo-saaseh-92": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לשחוט בעלי מומין לשם קרבן, שנאמר \"לא תקריבו אלה, לה'\" (ויקרא כב,כב)."
+ },
+ "lo-saaseh-93": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לזרוק דם בעלי מומין לגבי המזבח, שנאמר בבעלי מומין \"לא תקריבו לה'\" (ויקרא כב,כד); וזה הוא איסור זריקת דמו."
+ },
+ "lo-saaseh-94": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.923,
+  "mamre_entry": "שלא להקטיר אימורי בעלי מומין, שנאמר \"ואישה, לא תיתנו מהם על המזבח\" (ויקרא כב,כב)."
+ },
+ "lo-saaseh-95": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.973,
+  "mamre_entry": "שלא להקריב בעל מום עובר, שנאמר \"לא תזבח לה' אלוהיך שור ושה, אשר יהיה בו מום\" (דברים יז,א); זה מום עובר."
+ },
+ "lo-saaseh-96": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להקריב בעל מום מיד הגויים, שנאמר \"ומיד בן נכר, לא תקריבו\" (ויקרא כב,כה)."
+ },
+ "lo-saaseh-97": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.857,
+  "mamre_entry": "שלא ליתן מום בקודשים, שנאמר \"כל מום לא יהיה בו\" (ויקרא כב,כא); כלומר, אל תיתן בו מום."
+ },
+ "lo-saaseh-98": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.571,
+  "mamre_entry": "שלא להקריב שאור או דבש, שנאמר \"כי כל שאור וכל דבש, לא תקטירו\" (ויקרא ב,יא)."
+ },
+ "lo-saaseh-99": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להקריב תפל, שנאמר \"ולא תשבית מלח ברית אלוהיך\" (ויקרא ב,יג)."
+ },
+ "lo-saaseh-100": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להקריב אתנן ומחיר, שנאמר \"לא תביא אתנן זונה ומחיר כלב\" (דברים כג,יט)."
+ },
+ "lo-saaseh-101": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לשחוט אותו ואת בנו, שנאמר \"אותו ואת בנו, לא תשחטו ביום אחד\" (ויקרא כב,כח)."
+ },
+ "lo-saaseh-102": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא ליתן זית במנחת חוטא, שנאמר \"לא ישים עליה שמן\" (ויקרא ה,יא)."
+ },
+ "lo-saaseh-103": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא ליתן עליה לבונה, שנאמר \"ולא ייתן עליה לבונה\" (ויקרא ה,יא)."
+ },
+ "lo-saaseh-104": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.87,
+  "mamre_entry": "שלא ליתן זית במנחת סוטה, שנאמר \"לא ייצוק עליו שמן\" (במדבר ה,טו)."
+ },
+ "lo-saaseh-105": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.941,
+  "mamre_entry": "שלא ליתן עליו לבונה, שנאמר \"ולא ייתן עליו לבונה\" (במדבר ה,טו)."
+ },
+ "lo-saaseh-106": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.833,
+  "mamre_entry": "שלא להמיר, שנאמר \"לא יחליפנו, ולא ימיר אותו טוב ברע\" (ויקרא כז,י)."
+ },
+ "lo-saaseh-107": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.971,
+  "mamre_entry": "שלא לשנות הקודשים מקרבן לקרבן, שנאמר בבכור \"לא יקדיש איש, אותו\" (ויקרא כז,כו); כלומר, לא יקדישנו לקרבן אחר."
+ },
+ "lo-saaseh-108": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לפדות בכור בהמה טהורה, שנאמר \"אך בכור שור . . . לא תפדה\" (במדבר יח,יז)."
+ },
+ "lo-saaseh-109": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא למכור מעשר בהמה, שנאמר \"לא ייגאל\" (ויקרא כז,לג)."
+ },
+ "lo-saaseh-110": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.909,
+  "mamre_entry": "שלא למכור שדה החרם, שנאמר \"כל חרם . . . לא יימכר\" (ויקרא כז,כח)."
+ },
+ "lo-saaseh-111": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לפדות שדה החרם, שנאמר \"לא ייגאל\" (ויקרא כז,כח)."
+ },
+ "lo-saaseh-112": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.88,
+  "mamre_entry": "שלא יבדיל בחטאת העוף, שנאמר \"ומלק את ראשו ממול עורפו, ולא יבדיל\" (ויקרא ה,ח)."
+ },
+ "lo-saaseh-113": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבוד בקודשים, שנאמר \"לא תעבוד בבכור שורך\" (דברים טו,יט)."
+ },
+ "lo-saaseh-114": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.917,
+  "mamre_entry": "שלא לגזוז את הקודשים, שנאמר \"לא תגוז בכור צאנך\" (דברים טו,יט)."
+ },
+ "lo-saaseh-115": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא ישחוט הפסח והחמץ קיים, שנאמר \"לא תשחט על חמץ, דם זבחי\" (שמות לד,כה)."
+ },
+ "lo-saaseh-116": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.938,
+  "mamre_entry": "שלא להניח אימורי הפסח עד שייפסלו בלינה, שנאמר \"ולא ילין חלב חגי, עד בוקר\" (שמות כג,יח)."
+ },
+ "lo-saaseh-117": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.917,
+  "mamre_entry": "שלא להותיר מבשר הפסח, שנאמר \"לא תותירו ממנו, עד בוקר\" (שמות יב,י)."
+ },
+ "lo-saaseh-118": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להותיר מחגיגת ארבעה עשר ליום השלישי, שנאמר \"ולא ילין מן הבשר . . .\" (דברים טז,ד); מפי השמועה למדו שבבשר חגיגת ארבעה "
+ },
+ "lo-saaseh-119": {
+  "mamre_hilchos_idx": 26,
+  "mamre_hilchos": "איסורי ביאה",
+  "mamre_sefer": 5,
+  "score": 0.889,
+  "mamre_entry": "שלא להותיר מבשר פסח שני עד בוקר, שנאמר \"לא ישאירו ממנו עד בוקר\" (במדבר ט,יב)."
+ },
+ "lo-saaseh-120": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להותיר מבשר התודה עד בוקר, שנאמר \"ולא תותירו ממנו עד בוקר\" (ראה ויקרא כב,ל); והוא הדין לשאר הקודשים, שאין מניחין אות"
+ },
+ "lo-saaseh-121": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לשבור עצם בפסח, שנאמר \"ועצם, לא תשברו בו\" (שמות יב,מו)."
+ },
+ "lo-saaseh-122": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.96,
+  "mamre_entry": "שלא לשבור עצם בפסח, שנאמר \"ועצם, לא תשברו בו\" (שמות יב,מו)."
+ },
+ "lo-saaseh-123": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להוציא מבשר הפסח מן החבורה, שנאמר \"לא תוציא מן הבית\" (שמות יב,מו)."
+ },
+ "lo-saaseh-124": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.947,
+  "mamre_entry": "שלא לעשות שיירי מנחות חמץ, שנאמר \"לא תיאפה חמץ\" (ויקרא ו,י)."
+ },
+ "lo-saaseh-125": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.963,
+  "mamre_entry": "שלא לאכול בשר הפסח נא ומבושל, שנאמר \"אל תאכלו ממנו נא, ובשל מבושל\" (שמות יב,ט)."
+ },
+ "lo-saaseh-126": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להאכיל בשר הפסח לגר תושב, שנאמר \"תושב ושכיר, לא יאכל בו\" (שמות יב,מה)."
+ },
+ "lo-saaseh-127": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל הערל בשר הפסח, שנאמר \"כל ערל, לא יאכל בו\" (שמות יב,מח)."
+ },
+ "lo-saaseh-128": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא להאכיל בשר הפסח לישראל שנשתמד, שנאמר \"כל בן נכר, לא יאכל בו\" (שמות יב,מג); כלומר, ישראל שנלווה לבני נכר ועבד עבודה ז"
+ },
+ "lo-saaseh-129": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.97,
+  "mamre_entry": "שלא יאכל אדם שנטמא קודשים, שנאמר \"והנפש אשר תאכל בשר, מזבח השלמים אשר לה', וטומאתו, עליו--ונכרתה\" (ויקרא ז,כ)."
+ },
+ "lo-saaseh-130": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מן הקודשים שנטמאו, שנאמר \"והבשר אשר ייגע בכל טמא, לא ייאכל\" (ויקרא ז,יט)."
+ },
+ "lo-saaseh-131": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול נותר, שנאמר \"ואוכליו עוונו יישא . . . ונכרתה הנפש ההיא, מעמיה\" (ויקרא יט,ח)."
+ },
+ "lo-saaseh-132": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול פיגול, שנאמר \"המקריב אותו לא ייחשב לו, פיגול יהיה; והנפש האוכלת ממנו, עוונה תישא\" (ויקרא ז,יח); והוא בכרת."
+ },
+ "lo-saaseh-133": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל זר תרומות, שנאמר \"וכל זר, לא יאכל קודש\" (ויקרא כב,י)."
+ },
+ "lo-saaseh-134": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל אפילו תושב כוהן ושכירו תרומה, שנאמר \"תושב כוהן ושכיר, לא יאכל קודש\" (ויקרא כב,י)."
+ },
+ "lo-saaseh-135": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל ערל תרומה, והוא הדין לשאר קודשים. ודבר זה לימדו הכתוב מן הפסח בגזירה שווה, ואינו בפירוש מן התורה; ומפי השמועה ל"
+ },
+ "lo-saaseh-136": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל כוהן טמא תרומה, שנאמר \"איש מזרעך . . . בקודשים לא יאכל\" (ראה ויקרא כא,יז; ויקרא כב,ד)."
+ },
+ "lo-saaseh-137": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.927,
+  "mamre_entry": "שלא תאכל חללה קודש, לא תרומות ולא חזה ושוק, שנאמר \"ובת כוהן--כי תהיה, לאיש זר: היא, בתרומת הקודשים לא תאכל\" (ויקרא כב,יב"
+ },
+ "lo-saaseh-138": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא תיאכל מנחת כוהן, שנאמר \"וכל מנחת כוהן כליל תהיה, לא תיאכל\" (ויקרא ו,טז)."
+ },
+ "lo-saaseh-139": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 0.933,
+  "mamre_entry": "שלא לאכול בשר חטאות הנעשות בפנים, שנאמר \"וכל חטאת אשר יובא מדמה . . . לא תיאכל\" (ויקרא ו,כג)."
+ },
+ "lo-saaseh-140": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול פסולי המוקדשין שהוטל בהם מום בכוונה, שנאמר \"לא תאכל, כל תועבה\" (דברים יד,ג); למדנו מפי השמועה שבפסולי המוקדשין"
+ },
+ "lo-saaseh-141": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מעשר שני של דגן חוץ לירושלים, שנאמר \"לא תוכל לאכול בשעריך, מעשר דגנך\" (דברים יב,יז)."
+ },
+ "lo-saaseh-142": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מעשר שני של תירוש חוץ לירושלים, שנאמר \"תירושך\" (דברים יב,יז)."
+ },
+ "lo-saaseh-143": {
+  "mamre_hilchos_idx": 27,
+  "mamre_hilchos": "מאכלות אסורות",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מעשר שני של יצהר חוץ לירושלים, שנאמר \"ויצהרך\" (דברים יב,יז)."
+ },
+ "lo-saaseh-144": {
+  "mamre_hilchos_idx": 28,
+  "mamre_hilchos": "שחיטה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול בכור תמים חוץ לירושלים, שנאמר \"לא תוכל . . . ובכורות\" (דברים יב,יז)."
+ },
+ "lo-saaseh-145": {
+  "mamre_hilchos_idx": 28,
+  "mamre_hilchos": "שחיטה",
+  "mamre_sefer": 5,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכלו הכוהנים חטאת ואשם חוץ לעזרה, שנאמר \"לא תוכל . . . בקרך, וצאנך\" (דברים יב,יז); מפי השמועה למדו שלא בא הכתוב אלא"
+ },
+ "lo-saaseh-146": {
+  "mamre_hilchos_idx": 29,
+  "mamre_hilchos": "שבועות",
+  "mamre_sefer": 6,
+  "score": 0.967,
+  "mamre_entry": "שלא לאכול בשר העולה, שנאמר \"לא תוכל . . . ונדריך אשר תידור\" (ראה דברים יב,יז); כלומר, לא תוכל לאכול נדריך אשר תידור. וזו"
+ },
+ "lo-saaseh-147": {
+  "mamre_hilchos_idx": 29,
+  "mamre_hilchos": "שבועות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול בשר קודשים קלים קודם זריקת דמים, שנאמר \"לא תוכל . . . ונדבותיך\" (דברים יב,יז); כלומר, לא תוכל לאכול נדבותיך עד"
+ },
+ "lo-saaseh-148": {
+  "mamre_hilchos_idx": 29,
+  "mamre_hilchos": "שבועות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל זר בשר קודשי קודשים, שנאמר \"וזר לא יאכל, כי קודש הם\" (שמות כט,לג)."
+ },
+ "lo-saaseh-149": {
+  "mamre_hilchos_idx": 29,
+  "mamre_hilchos": "שבועות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל כוהן ביכורים קודם הנחה בעזרה, שנאמר \"לא תוכל . . . ותרומת ידך\" (דברים יב,יז); אלו הביכורים."
+ },
+ "lo-saaseh-150": {
+  "mamre_hilchos_idx": 30,
+  "mamre_hilchos": "נדרים",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מעשר שני בטומאה ואפילו בירושלים עד שייפדה, שנאמר \"לא ביערתי ממנו בטמא\" (דברים כו,יד)."
+ },
+ "lo-saaseh-151": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מעשר שני באנינות, שנאמר \"לא אכלתי באוני ממנו\" (דברים כו,יד)."
+ },
+ "lo-saaseh-152": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא להוציא דמי מעשר שני בשאר דברים שאין בהם אכילה ושתייה, שנאמר \"ולא נתתי ממנו, למת\" (דברים כו,יד); וכל שהוא חוץ לצורכי "
+ },
+ "lo-saaseh-153": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 0.949,
+  "mamre_entry": "שלא לאכול טבל; והטבל הוא הדבר שגידוליו מן הארץ החייב בתרומות ומעשרות, שלא הוציאו ממנו תרומת ה': שנאמר \"ולא יחללו, את קוד"
+ },
+ "lo-saaseh-154": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא להקדים תרומה לביכורים, ולא מעשר ראשון לתרומה, ולא מעשר שני לראשון, אלא מוציאין על הסדר: ביכורים תחילה, ואחר כך תרומה"
+ },
+ "lo-saaseh-155": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לאחר הנדרים והנדבות שנדר ושנדב, שנאמר \"לא תאחר לשלמו\" (דברים כג,כב)."
+ },
+ "lo-saaseh-156": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לעלות לחג בלא קרבן, שנאמר \"ולא ייראו פניי, ריקם\" (שמות כג,טו)."
+ },
+ "lo-saaseh-157": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבור על דברים שאסר אדם על נפשו, שנאמר \"לא יחל, דברו\" (במדבר ל,ג)."
+ },
+ "lo-saaseh-158": {
+  "mamre_hilchos_idx": 31,
+  "mamre_hilchos": "נזירות",
+  "mamre_sefer": 6,
+  "score": 0.952,
+  "mamre_entry": "שלא ייקח כוהן זונה, שנאמר \"אישה זונה . . . לא ייקחו\" (ויקרא כא,ז)."
+ },
+ "lo-saaseh-159": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקח כוהן חללה, שנאמר \"וחללה לא ייקחו\" (ויקרא כא,ז)."
+ },
+ "lo-saaseh-160": {
+  "mamre_hilchos_idx": 32,
+  "mamre_hilchos": "ערכין וחרמין",
+  "mamre_sefer": 6,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקח כוהן גרושה, שנאמר \"ואישה גרושה מאישה לא ייקחו\" (ויקרא כא,ז)."
+ },
+ "lo-saaseh-161": {
+  "mamre_hilchos_idx": 33,
+  "mamre_hilchos": "כלאיים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקח כוהן גדול אלמנה, שנאמר \"אלמנה וגרושה וחללה זונה, את אלה לא ייקח\" (ויקרא כא,יד)."
+ },
+ "lo-saaseh-162": {
+  "mamre_hilchos_idx": 33,
+  "mamre_hilchos": "כלאיים",
+  "mamre_sefer": 7,
+  "score": 0.913,
+  "mamre_entry": "שלא יבעול כוהן גדול אלמנה, ואפילו בלא קידושין, מפני שמחללה, שנאמר \"ולא יחלל זרעו, בעמיו\" (ויקרא כא,טו); הרי הוא מוזהר של"
+ },
+ "lo-saaseh-163": {
+  "mamre_hilchos_idx": 33,
+  "mamre_hilchos": "כלאיים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייכנס כוהן למקדש פרוע ראש, שנאמר \"ראשיכם אל תפרעו\" (ויקרא י,ו)."
+ },
+ "lo-saaseh-164": {
+  "mamre_hilchos_idx": 33,
+  "mamre_hilchos": "כלאיים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייכנס כוהן למקדש קרוע בגדים, שנאמר \"ובגדיכם לא תפרומו\" (ויקרא י,ו)."
+ },
+ "lo-saaseh-165": {
+  "mamre_hilchos_idx": 33,
+  "mamre_hilchos": "כלאיים",
+  "mamre_sefer": 7,
+  "score": 0.929,
+  "mamre_entry": "שלא ייצא כוהן מן העזרה בשעת העבודה, שנאמר \"ומפתח אוהל מועד לא תצאו\" (ויקרא י,ז)."
+ },
+ "lo-saaseh-166": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייטמא כוהן הדיוט לשאר מתים, שנאמר \"לנפש לא ייטמא בעמיו\" (ויקרא כא,א)."
+ },
+ "lo-saaseh-167": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייטמא כוהן גדול ואפילו לקרוביו, שנאמר \"לאביו ולאימו, לא ייטמא\" (ויקרא כא,יא)."
+ },
+ "lo-saaseh-168": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייכנס כוהן גדול עם מת, שנאמר \"ועל כל נפשות מת, לא יבוא\" (ויקרא כא,יא); כך למדו מפי השמועה, שהוא חייב בבל יבוא וחייב "
+ },
+ "lo-saaseh-169": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקח כל שבט לוי חלק בארץ, שנאמר \"ונחלה לא יהיה לו\" (דברים יח,ב)."
+ },
+ "lo-saaseh-170": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 0.971,
+  "mamre_entry": "שלא ייקח כל שבט לוי חלק בביזה בשעת כיבוש הארץ, שנאמר \"לא יהיה לכוהנים הלויים\" (דברים יח,א)."
+ },
+ "lo-saaseh-171": {
+  "mamre_hilchos_idx": 34,
+  "mamre_hilchos": "מתנות עניים",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות קורחה על מת, שנאמר \"לא תשימו קורחה בין עיניכם--למת\" (דברים יד,א)."
+ },
+ "lo-saaseh-172": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול בהמה טמאה, שנאמר \"אך את זה, לא תאכלו, ממעלי הגרה\" (ויקרא יא,ד; דברים יד,ז)."
+ },
+ "lo-saaseh-173": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול דג טמא, שנאמר \"ושקץ, יהיו לכם; מבשרם לא תאכלו\" (ויקרא יא,יא)."
+ },
+ "lo-saaseh-174": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול עוף טמא, שנאמר \"ואת אלה תשקצו מן העוף, לא ייאכלו\" (ויקרא יא,יג)."
+ },
+ "lo-saaseh-175": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 0.923,
+  "mamre_entry": "שלא לאכול שרץ העוף, שנאמר \"כול שרץ העוף, טמא הוא לכם: לא, ייאכלו\" (דברים יד,יט)."
+ },
+ "lo-saaseh-176": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול שרץ הארץ, שנאמר \"וכל השרץ, השורץ על הארץ--שקץ הוא, לא ייאכל\" (ויקרא יא,מא)."
+ },
+ "lo-saaseh-177": {
+  "mamre_hilchos_idx": 35,
+  "mamre_hilchos": "תרומות",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול רמש הארץ, שנאמר \"ולא תטמאו את נפשותיכם, בכל השרץ הרומש על הארץ\" (ויקרא יא,מד)."
+ },
+ "lo-saaseh-178": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול תולעת הפירות כשתצא לאוויר, שנאמר \"לכל השרץ, השורץ על הארץ--לא תאכלום\" (ויקרא יא,מב)."
+ },
+ "lo-saaseh-179": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 0.966,
+  "mamre_entry": "שלא לאכול שרץ המים, שנאמר \"אל תשקצו, את נפשותיכם, בכל השרץ, השורץ\" (ויקרא יא,מג)."
+ },
+ "lo-saaseh-180": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול מתה, שנאמר \"לא תאכלו כל נבילה\" (דברים יד,כא)."
+ },
+ "lo-saaseh-181": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול טריפה, שנאמר \"ובשר בשדה טריפה לא תאכלו\" (שמות כב,ל)."
+ },
+ "lo-saaseh-182": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול אבר מן החי, שנאמר \"לא תאכל הנפש, עם הבשר\" (דברים יב,כג)."
+ },
+ "lo-saaseh-183": {
+  "mamre_hilchos_idx": 37,
+  "mamre_hilchos": "מעשר שני ונטע רבעי",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול גיד הנשה, שנאמר \"על כן לא יאכלו בני ישראל את גיד הנשה\" (בראשית לב,לג)."
+ },
+ "lo-saaseh-184": {
+  "mamre_hilchos_idx": 38,
+  "mamre_hilchos": "ביכורים עם שאר מתנות כהונה שבגבולין",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול דם, שנאמר \"וכל דם, לא תאכלו\" (ויקרא ג,יז; ויקרא ז,כו)."
+ },
+ "lo-saaseh-185": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול חלב, שנאמר \"כל חלב שור וכשב, ועז--לא תאכלו\" (ויקרא ז,כג)."
+ },
+ "lo-saaseh-186": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לבשל בשר בחלב, שנאמר \"לא תבשל גדי, בחלב אימו\" (שמות כג,יט; שמות לד,כו; דברים יד,כא)."
+ },
+ "lo-saaseh-187": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול בשר בחלב, שנאמר \"לא תבשל גדי, בחלב אימו\" פעם שנייה (שמות לד,כו); כך למדו מפי השמועה, שאחד לאיסור בישול ואחד לא"
+ },
+ "lo-saaseh-188": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול בשר שור הנסקל, שנאמר \"ולא ייאכל את בשרו\" (שמות כא,כח)."
+ },
+ "lo-saaseh-189": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול פת תבואה חדשה קודם הפסח, שנאמר \"ולחם . . . לא תאכלו\" (ויקרא כג,יד)."
+ },
+ "lo-saaseh-190": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול קלי מן החדש, שנאמר \"וקלי . . . לא תאכלו\" (ויקרא כג,יד)."
+ },
+ "lo-saaseh-191": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול כרמל מתבואה חדשה, שנאמר \"וכרמל לא תאכלו\" (ויקרא כג,יד)."
+ },
+ "lo-saaseh-192": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול עורלה, שנאמר \"שלוש שנים, יהיה לכם ערלים--לא ייאכל\" (ויקרא יט,כג)."
+ },
+ "lo-saaseh-193": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול כלאי הכרם, שנאמר \"פן תקדש, המלאה הזרע אשר תזרע, ותבואת, הכרם\" (דברים כב,ט); זה הוא איסור אכילה."
+ },
+ "lo-saaseh-194": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לשתות יין נסך, שנאמר \"אשר חלב זבחימו יאכלו, ישתו יין נסיכם\" (דברים לב,לח)."
+ },
+ "lo-saaseh-195": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול ולשתות דרך זולל וסובא, שנאמר \"בננו זה . . . זולל, וסובא\" (דברים כא,כ)."
+ },
+ "lo-saaseh-196": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול ביום הצום, שנאמר \"כי כל הנפש אשר לא תעונה\" (ויקרא כג,כט)."
+ },
+ "lo-saaseh-197": {
+  "mamre_hilchos_idx": 39,
+  "mamre_hilchos": "שמיטה ויובל",
+  "mamre_sefer": 7,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול חמץ בפסח, שנאמר \"לא ייאכל, חמץ\" (שמות יג,ג)."
+ },
+ "lo-saaseh-198": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול תערובת חמץ, שנאמר \"כל מחמצת, לא תאכלו\" (שמות יב,כ)."
+ },
+ "lo-saaseh-199": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לאכול חמץ אחר חצות יום ארבעה עשר, שנאמר \"לא תאכל עליו חמץ\" (דברים טז,ג)."
+ },
+ "lo-saaseh-200": {
+  "mamre_hilchos_idx": 40,
+  "mamre_hilchos": "בית הבחירה",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ייראה חמץ, שנאמר \"לא ייראה לך חמץ\" (שמות יג,ז)."
+ },
+ "lo-saaseh-201": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יימצא חמץ, שנאמר \"שאור, לא יימצא בבתיכם\" (שמות יב,יט)."
+ },
+ "lo-saaseh-202": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ישתה הנזיר יין, ולא דבר שנתערב בו יין וטעמו כטעם יין, שנאמר \"וכל משרת ענבים\" (במדבר ו,ג); ואפילו החמיץ היין או דבר ש"
+ },
+ "lo-saaseh-203": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל ענבים לחים, שנאמר \"וענבים לחים . . . לא יאכל\" (במדבר ו,ג)."
+ },
+ "lo-saaseh-204": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל ענבים יבשים, שנאמר \"ויבשים לא יאכל\" (במדבר ו,ג)."
+ },
+ "lo-saaseh-205": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יאכל חרצנים, שנאמר \"מחרצנים . . . לא יאכל\" (במדבר ו,ד)."
+ },
+ "lo-saaseh-206": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 0.875,
+  "mamre_entry": "שלא יאכל זוגים, שנאמר \"ועד זג--לא יאכל\" (במדבר ו,ד)."
+ },
+ "lo-saaseh-207": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ייטמא הנזיר למת, שנאמר \"לאביו ולאימו . . . לא ייטמא להם, במותם\" (במדבר ו,ז)."
+ },
+ "lo-saaseh-208": {
+  "mamre_hilchos_idx": 41,
+  "mamre_hilchos": "כלי המקדש והעובדים בו",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ייכנס באוהל המת, שנאמר \"על נפש מת, לא יבוא\" (במדבר ו,ו)."
+ },
+ "lo-saaseh-209": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יגלח הנזיר, שנאמר \"תער לא יעבור על ראשו\" (במדבר ו,ה)."
+ },
+ "lo-saaseh-210": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לקצור כל השדה, שנאמר \"לא תכלה פאת שדך בקוצרך\" (ויקרא כג,כב)."
+ },
+ "lo-saaseh-211": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ללקוט השיבולים הנופלות בשעת קצירה, שנאמר \"ולקט קצירך, לא תלקט\" (ויקרא יט,ט; ויקרא כג,כב)."
+ },
+ "lo-saaseh-212": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לבצור עוללות הכרם, שנאמר \"וכרמך לא תעולל\" (ויקרא יט,י)."
+ },
+ "lo-saaseh-213": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ללקוט פרט הכרם, שנאמר \"ופרט כרמך לא תלקט\" (ויקרא יט,י)."
+ },
+ "lo-saaseh-214": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ליקח עומר השכחה, שנאמר \"לא תשוב לקחתו\" (דברים כד,יט); וכן לכל האילנות יש שכחה, שנאמר \"לא תפאר אחריך\" (דברים כד,כ)."
+ },
+ "lo-saaseh-215": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לזרוע כלאי זרעים, שנאמר \"שדך לא תזרע כלאיים\" (ויקרא יט,יט)."
+ },
+ "lo-saaseh-216": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לזרוע תבואה או ירק בכרם, שנאמר \"לא תזרע כרמך, כלאיים\" (דברים כב,ט)."
+ },
+ "lo-saaseh-217": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 0.889,
+  "mamre_entry": "שלא להרביע בהמה מין עם שאינו מינו, שנאמר \"בהמתך לא תרביע כלאיים\" (ויקרא יט,יט)."
+ },
+ "lo-saaseh-218": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יעשה מלאכה בשני מיני בהמה כאחד, שנאמר \"לא תחרוש בשור ובחמור, יחדיו\" (דברים כב,י)."
+ },
+ "lo-saaseh-219": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לחסום בהמה בשעת מלאכה בדבר שאוכלת ממנו ונהנית, שנאמר \"לא תחסום שור, בדישו\" (דברים כה,ד)."
+ },
+ "lo-saaseh-220": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבוד אדמה בשביעית, שנאמר \"שדך לא תזרע\" (ויקרא כה,ד)."
+ },
+ "lo-saaseh-221": {
+  "mamre_hilchos_idx": 42,
+  "mamre_hilchos": "ביאת המקדש",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבוד אילן בשביעית, שנאמר \"וכרמך לא תזמור\" (ויקרא כה,ד)."
+ },
+ "lo-saaseh-222": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לקצור ספיחי שביעית כדרך שקוצרין בשאר השנים, שנאמר \"את ספיח קצירך לא תקצור\" (ויקרא כה,ה)."
+ },
+ "lo-saaseh-223": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לאסוף פירות האילן בשביעית כדרך שאוספין בכל שנה ושנה, שנאמר \"ואת עינבי נזיריך לא תבצור\" (ויקרא כה,ה)."
+ },
+ "lo-saaseh-224": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבוד בשנת יובל בין אדמה בין אילן, שנאמר בה \"לא תזרעו\" (ויקרא כה,יא)."
+ },
+ "lo-saaseh-225": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לקצור ספיחי יובל כשאר השנים, שנאמר בו \"לא תקצרו את ספיחיה\" (ויקרא כה,יא)."
+ },
+ "lo-saaseh-226": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לאסוף פירות יובל כאסיפת שאר השנים, שנאמר בו \"ולא תבצרו את נזיריה\" (ויקרא כה,יא)."
+ },
+ "lo-saaseh-227": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא למכור שדה בארץ ישראל לצמיתות, שנאמר \"והארץ, לא תימכר לצמיתות\" (ויקרא כה,כג)."
+ },
+ "lo-saaseh-228": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לשנות מגרשי הלויים ושדותיהם, שנאמר \"ושדה מגרש עריהם, לא יימכר\" (ויקרא כה,לד); מפי השמועה למדו שזו אזהרה שלא ישתנה."
+ },
+ "lo-saaseh-229": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 0.913,
+  "mamre_entry": "שלא לעזוב הלויים, שנאמר \"הישמר לך, פן תעזוב את הלוי\" (דברים יב,יט), אלא נותנין להם מתנותיהם ומשמחין אותן בהן בכל רגל ורג"
+ },
+ "lo-saaseh-230": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יתבע הלוואה שעברה עליה שביעית, שנאמר \"לא ייגוש את ריעהו ואת אחיו\" (דברים טו,ב)."
+ },
+ "lo-saaseh-231": {
+  "mamre_hilchos_idx": 43,
+  "mamre_hilchos": "איסורי מזבח",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יימנע מלהלוות לעני מפני השמיטה, שנאמר \"הישמר לך פן יהיה דבר . . .\" (דברים טו,ט). זה הכלל--כל מקום שנאמר הישמר או פן "
+ },
+ "lo-saaseh-232": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.968,
+  "mamre_entry": "שלא להימנע מלהחיות לעני ומליתן לו מה שהוא צריך, שנאמר \"לא תאמץ את לבבך . . .\" (דברים טו,ז); נמצא הנותן צדקה עושה מצות עש"
+ },
+ "lo-saaseh-233": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לשלח עבד עברי ריקם כשייצא חופשי, שנאמר \"לא תשלחנו, ריקם\" (דברים טו,יג)."
+ },
+ "lo-saaseh-234": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יתבע העני בחובו כשיידע שהוא עני, ולא יצר לו, שנאמר \"לא תהיה לו, כנושה\" (שמות כב,כד)."
+ },
+ "lo-saaseh-235": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.966,
+  "mamre_entry": "שלא להלוות בריבית לישראל, שנאמר \"את כספך--לא תיתן לו, בנשך; ובמרבית\" (ויקרא כה,לז)."
+ },
+ "lo-saaseh-236": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ללוות בריבית, שנאמר \"לא תשיך לאחיך\" (דברים כג,כ); כך למדו מפי השמועה, שזו אזהרה ללווה שלא יינשך למלווה."
+ },
+ "lo-saaseh-237": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא להשית יד בין לווה ומלווה בריבית, ולא להיות ערב, ולא עד, ולא לכתוב שטר ביניהם, שנאמר \"לא תשימון עליו, נשך\" (שמות כב,כ"
+ },
+ "lo-saaseh-238": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.952,
+  "mamre_entry": "שלא לאחר פעולת שכיר, שנאמר \"לא תלין פעולת שכיר\" (ויקרא יט,יג)."
+ },
+ "lo-saaseh-239": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא ימשכן בעל חוב בזרוע, שנאמר \"לא תבוא אל ביתו, לעבוט עבוטו\" (דברים כד,י)."
+ },
+ "lo-saaseh-240": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא למנוע העבוט מבעליו העני בעת שהוא צריך לו, שנאמר \"לא תשכב, בעבוטו\" (דברים כד,יב); כלומר, לא תשכב ועבוטו עימך, אלא תשי"
+ },
+ "lo-saaseh-241": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא למשכן האלמנה, שנאמר \"ולא תחבול, בגד אלמנה\" (דברים כד,יז)."
+ },
+ "lo-saaseh-242": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 0.929,
+  "mamre_entry": "שלא לחבול כלים שעושין בהן אוכל נפש, שנאמר \"לא יחבול ריחיים, ורכב\" (דברים כד,ו)."
+ },
+ "lo-saaseh-243": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לגנוב נפש מישראל, שנאמר \"לא תגנוב\" (שמות כ,יב; דברים ה,טז); זה גונב נפש."
+ },
+ "lo-saaseh-244": {
+  "mamre_hilchos_idx": 44,
+  "mamre_hilchos": "מעשה הקרבנות",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לגנוב ממון, שנאמר \"לא, תגנובו\" (ויקרא יט,יא); זו היא גניבת ממון."
+ },
+ "lo-saaseh-245": {
+  "mamre_hilchos_idx": 45,
+  "mamre_hilchos": "תמידין ומוספין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לגזול, שנאמר \"לא תגזול\" (ויקרא יט,יג)."
+ },
+ "lo-saaseh-246": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 0.952,
+  "mamre_entry": "שלא להסיג גבולות, שנאמר \"לא תסיג גבול ריעך\" (דברים יט,יד)."
+ },
+ "lo-saaseh-247": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשוק, שנאמר \"לא תעשוק את ריעך\" (ויקרא יט,יג)."
+ },
+ "lo-saaseh-248": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לכחש בממון חברו, שנאמר \"לא תכחשו\" (ויקרא יט,יא)."
+ },
+ "lo-saaseh-249": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא לישבע על כפירת ממון חברו, שנאמר \"לא תשקרו\" (ויקרא יט,יא); כלומר, לא תישבע על שקר בממון שיש לחברך בידך."
+ },
+ "lo-saaseh-250": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 1.0,
+  "mamre_entry": "שלא יונה במקח וממכר, שנאמר \"אל תונו, איש את אחיו\" (ויקרא כה,יד)."
+ },
+ "lo-saaseh-251": {
+  "mamre_hilchos_idx": 46,
+  "mamre_hilchos": "פסולי המוקדשין",
+  "mamre_sefer": 8,
+  "score": 0.938,
+  "mamre_entry": "שלא יונה בדברים, שנאמר \"ולא תונו איש את עמיתו, ויראת מאלוהיך\" (ויקרא כה,יז); זו אונאת דברים."
+ },
+ "lo-saaseh-252": {
+  "mamre_hilchos_idx": 48,
+  "mamre_hilchos": "מעילה",
+  "mamre_sefer": 8,
+  "score": 0.727,
+  "mamre_entry": "שלא להונות את הגר בדברים, שנאמר \"וגר לא תונה\" (שמות כב,כ)."
+ },
+ "lo-saaseh-253": {
+  "mamre_hilchos_idx": 48,
+  "mamre_hilchos": "מעילה",
+  "mamre_sefer": 8,
+  "score": 0.818,
+  "mamre_entry": "שלא להונות את הגר במקח וממכר, שנאמר \"ולא תלחצנו\" (שמות כב,כ)."
+ },
+ "lo-saaseh-254": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.727,
+  "mamre_entry": "שלא להחזיר עבד שברח לארץ ישראל לאדוניו שבחוצה לארץ, שנאמר \"לא תסגיר עבד, אל אדוניו\" (דברים כג,טז)."
+ },
+ "lo-saaseh-255": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.533,
+  "mamre_entry": "שלא להונות עבד זה, שנאמר \"עימך יישב בקרבך . . . בטוב לו; לא, תוננו\" (דברים כג,יז)."
+ },
+ "lo-saaseh-256": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.615,
+  "mamre_entry": "שלא לענות יתום ואלמנה, שנאמר \"כל אלמנה ויתום, לא תענון\" (שמות כב,כא)."
+ },
+ "lo-saaseh-257": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.643,
+  "mamre_entry": "שלא לעבוד בעבד עברי עבודת עבד, שנאמר \"לא תעבוד בו, עבודת עבד\" (ויקרא כה,לט)."
+ },
+ "lo-saaseh-258": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.72,
+  "mamre_entry": "שלא למכור אותו ממכרת עבדים, שנאמר \"לא יימכרו, ממכרת עבד\" (ויקרא כה,מב)."
+ },
+ "lo-saaseh-259": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.692,
+  "mamre_entry": "שלא לעבוד בעבד עברי בפרך, שנאמר \"לא תרדה בו, בפרך\" (ויקרא כה,מג; ויקרא כה,מו)."
+ },
+ "lo-saaseh-260": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.727,
+  "mamre_entry": "שלא להניח הגוי לעבוד בעבד עברי הנמכר לו בפרך, שנאמר \"לא ירדנו בפרך, לעיניך\" (ויקרא כה,נג)."
+ },
+ "lo-saaseh-261": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.615,
+  "mamre_entry": "שלא למכור אמה עברייה לאחר, שנאמר \"לא ימשול למוכרה, בבגדו בה\" (שמות כא,ח)."
+ },
+ "lo-saaseh-262": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.75,
+  "mamre_entry": "שלא למנוע מאמה עברייה היעודה שאר כסות ועונה, שנאמר \"שארה כסותה ועונתה, לא יגרע\" (שמות כא,י); והוא הדין לשאר הנשים."
+ },
+ "lo-saaseh-263": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.96,
+  "mamre_entry": "שלא למכור אשת יפת תואר, שנאמר \"ומכור לא תמכרנה, בכסף\" (דברים כא,יד)."
+ },
+ "lo-saaseh-264": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.769,
+  "mamre_entry": "שלא לכבוש אשת יפת תואר שפחה, שנאמר \"לא תתעמר בה\" (דברים כא,יד)."
+ },
+ "lo-saaseh-265": {
+  "mamre_hilchos_idx": 49,
+  "mamre_hilchos": "קרבן פסח",
+  "mamre_sefer": 9,
+  "score": 0.5,
+  "mamre_entry": "שלא לחמוד, שנאמר \"לא תחמוד אשת ריעך\" (שמות כ,יג; דברים ה,יז)."
+ },
+ "lo-saaseh-266": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 0.556,
+  "mamre_entry": "שלא להתאוות, שנאמר \"לא תתאווה בית ריעך\" (דברים ה,יז)."
+ },
+ "lo-saaseh-267": {
+  "mamre_hilchos_idx": 50,
+  "mamre_hilchos": "חגיגה",
+  "mamre_sefer": 9,
+  "score": 0.8,
+  "mamre_entry": "שלא יאכל השכיר שלא בשעת מלאכה מן המחובר שהוא עושה בו, שנאמר \"וחרמש לא תניף\" (דברים כג,כו)."
+ },
+ "lo-saaseh-268": {
+  "mamre_hilchos_idx": 51,
+  "mamre_hilchos": "בכורות",
+  "mamre_sefer": 9,
+  "score": 0.625,
+  "mamre_entry": "שלא ייקח השכיר יתר על אכילתו, שנאמר \"ואכלת ענבים כנפשך שובעך; ואל כלייך, לא תיתן\" (דברים כג,כה)."
+ },
+ "lo-saaseh-269": {
+  "mamre_hilchos_idx": 51,
+  "mamre_hilchos": "בכורות",
+  "mamre_sefer": 9,
+  "score": 0.7,
+  "mamre_entry": "שלא יתעלם מן האבידה, שנאמר \"לא תוכל, להתעלם\" (דברים כב,ג)."
+ },
+ "lo-saaseh-270": {
+  "mamre_hilchos_idx": 51,
+  "mamre_hilchos": "בכורות",
+  "mamre_sefer": 9,
+  "score": 0.688,
+  "mamre_entry": "שלא להניח הבהמה רובצת תחת משאה בדרך, שנאמר \"לא תראה חמור שונאך\" (ראה שמות כג,ה; דברים כב,ד)."
+ },
+ "lo-saaseh-271": {
+  "mamre_hilchos_idx": 54,
+  "mamre_hilchos": "תמורה",
+  "mamre_sefer": 9,
+  "score": 0.718,
+  "mamre_entry": "שלא לעשות עוול במידה, שנאמר \"לא תעשו עוול, במשפט, במידה\" (ויקרא יט,לה); מפי השמועה למדו שהכתוב מזהיר, לא תעשו עוול במשפט"
+ },
+ "lo-saaseh-272": {
+  "mamre_hilchos_idx": 54,
+  "mamre_hilchos": "תמורה",
+  "mamre_sefer": 9,
+  "score": 0.688,
+  "mamre_entry": "שלא להיות אצלנו איפה ואיפה אבן ואבן, שנאמר \"לא יהיה לך בביתך, איפה ואיפה\" (דברים כה,יד)."
+ },
+ "lo-saaseh-273": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 0.636,
+  "mamre_entry": "שלא לעוול המשפט, שנאמר \"לא תעשו עוול, במשפט\" (ויקרא יט,טו)."
+ },
+ "lo-saaseh-274": {
+  "mamre_hilchos_idx": 57,
+  "mamre_hilchos": "טומאת צרעת",
+  "mamre_sefer": 10,
+  "score": 0.667,
+  "mamre_entry": "שלא ליקח שוחד, שנאמר \"ושוחד, לא תיקח\" (שמות כג,ח)."
+ },
+ "lo-saaseh-275": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 0.696,
+  "mamre_entry": "שלא לכבד גדול בדין, שנאמר \"ולא תהדר פני גדול\" (ויקרא יט,טו)."
+ },
+ "lo-saaseh-276": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 0.692,
+  "mamre_entry": "שלא יירא הדיין בדין מאדם רע, שנאמר \"לא תגורו מפני איש\" (דברים א,יז)."
+ },
+ "lo-saaseh-277": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 0.667,
+  "mamre_entry": "שלא לרחם על עני בדין, שנאמר \"ודל, לא תהדר בריבו\" (שמות כג,ג)."
+ },
+ "lo-saaseh-278": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 0.8,
+  "mamre_entry": "שלא להטות משפט אדם חוטא, שנאמר \"לא תטה משפט אביונך\" (שמות כג,ו); למדו מפי השמועה, שזה אביון במצוות."
+ },
+ "lo-saaseh-279": {
+  "mamre_hilchos_idx": 64,
+  "mamre_hilchos": "גניבה",
+  "mamre_sefer": 11,
+  "score": 0.769,
+  "mamre_entry": "שלא לרחם על המזיק בדיני קנסות, שנאמר \"לא תחוס, עינך\" (דברים יט,כא)."
+ },
+ "lo-saaseh-280": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 0.667,
+  "mamre_entry": "שלא להטות משפט גרים ויתומים, שנאמר \"לא תטה, משפט גר יתום\" (דברים כד,יז)."
+ },
+ "lo-saaseh-281": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 0.733,
+  "mamre_entry": "שלא לשמוע מאחד מבעלי דינין ואין חברו עימו, שנאמר \"לא תישא, שמע שוא\" (שמות כג,א)."
+ },
+ "lo-saaseh-282": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 0.8,
+  "mamre_entry": "שלא לנטות אחרי רבים בדיני נפשות, אם היו המחייבין יתר על המזכין אחד, שנאמר \"לא תהיה אחרי רבים, לרעות\" (שמות כג,ב)."
+ },
+ "lo-saaseh-283": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 1.0,
+  "mamre_entry": "שלא ילמד חובה מי שלימד זכות תחילה בדיני נפשות, שנאמר \"לא תענה על ריב, לנטות\" (שמות כג,ב)."
+ },
+ "lo-saaseh-284": {
+  "mamre_hilchos_idx": 65,
+  "mamre_hilchos": "גזילה ואבידה",
+  "mamre_sefer": 11,
+  "score": 0.762,
+  "mamre_entry": "שלא למנות בדיינין אדם שאינו חכם בדיני תורה, אף על פי שהוא חכם בחכמות אחרות, שנאמר \"לא תכירו פנים במשפט\" (דברים א,יז)."
+ },
+ "lo-saaseh-285": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.545,
+  "mamre_entry": "שלא להעיד בשקר, שנאמר \"לא תענה בריעך עד שקר\" (שמות כ,יב)."
+ },
+ "lo-saaseh-286": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.467,
+  "mamre_entry": "שלא יעיד בעל עבירה, שנאמר \"אל תשת ידך עם רשע, להיות עד חמס\" (שמות כג,א)."
+ },
+ "lo-saaseh-287": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.837,
+  "mamre_entry": "שלא יעיד קרוב, שנאמר \"לא יומתו אבות על בנים\" (דברים כד,טז); מפי השמועה למדו שלא יומתו אבות בעדות בנים, והוא הדין לשאר הק"
+ },
+ "lo-saaseh-288": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.733,
+  "mamre_entry": "שלא לכרות הדין על פי עד אחד, שנאמר \"לא יקום עד אחד באיש\" (דברים יט,טו)."
+ },
+ "lo-saaseh-289": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.8,
+  "mamre_entry": "שלא להרוג נקי, שנאמר \"לא תרצח\" (שמות כ,יב; דברים ה,טז)."
+ },
+ "lo-saaseh-290": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.789,
+  "mamre_entry": "שלא לחתוך הדין באומד הדעת, עד שיראו שני עדים גופו של דבר, שנאמר \"ונקי וצדיק אל תהרוג\" (שמות כג,ז)."
+ },
+ "lo-saaseh-291": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.688,
+  "mamre_entry": "שלא יורה העד בדין שהעיד בו בדיני נפשות, שנאמר \"ועד אחד, לא יענה בנפש\" (במדבר לה,ל)."
+ },
+ "lo-saaseh-292": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.611,
+  "mamre_entry": "שלא להרוג מחוייב הריגה קודם שיעמוד בדין, שנאמר \"ולא ימות הרוצח, עד עומדו לפני העדה\" (במדבר לה,יב)."
+ },
+ "lo-saaseh-293": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.75,
+  "mamre_entry": "שלא לחוס על הרודף, אלא הורגין אותו קודם שיגיע לנרדף ויהרגנו או יגלה ערוותו, שנאמר \"וקצותה, את כפה: לא תחוס, עינך\" (דברים"
+ },
+ "lo-saaseh-294": {
+  "mamre_hilchos_idx": 67,
+  "mamre_hilchos": "רוצח ושמירת נפש",
+  "mamre_sefer": 11,
+  "score": 0.636,
+  "mamre_entry": "שלא לענוש האנוס, שנאמר \"ולנערה לא תעשה דבר\" (דברים כב,כו)."
+ },
+ "lo-saaseh-295": {
+  "mamre_hilchos_idx": 68,
+  "mamre_hilchos": "מכירה",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא ליקח כופר מן הרוצח, שנאמר \"ולא תקחו כופר לנפש רוצח\" (במדבר לה,לא)."
+ },
+ "lo-saaseh-296": {
+  "mamre_hilchos_idx": 68,
+  "mamre_hilchos": "מכירה",
+  "mamre_sefer": 12,
+  "score": 0.606,
+  "mamre_entry": "שלא ליקח כופר בגלות רוצח בשגגה, שנאמר \"ולא תקחו כופר, לנוס אל עיר מקלטו\" (במדבר לה,לב)."
+ },
+ "lo-saaseh-297": {
+  "mamre_hilchos_idx": 68,
+  "mamre_hilchos": "מכירה",
+  "mamre_sefer": 12,
+  "score": 0.64,
+  "mamre_entry": "שלא לעמוד על הדם, שנאמר \"לא תעמוד על דם ריעך\" (ויקרא יט,טז)."
+ },
+ "lo-saaseh-298": {
+  "mamre_hilchos_idx": 68,
+  "mamre_hilchos": "מכירה",
+  "mamre_sefer": 12,
+  "score": 0.6,
+  "mamre_entry": "שלא להניח מכשול, שנאמר \"ולא תשים דמים בביתך\" (דברים כב,ח)."
+ },
+ "lo-saaseh-299": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 0.615,
+  "mamre_entry": "שלא להכשיל תם בדרך, שנאמר \"ולפני עיוור, לא תיתן מכשול\" (ויקרא יט,יד)."
+ },
+ "lo-saaseh-300": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא להוסיף במלקות המחוייב מלקות, שנאמר \"לא יוסיף: פן יוסיף\" (דברים כה,ג)."
+ },
+ "lo-saaseh-301": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא לרגל, שנאמר \"לא תלך רכיל בעמיך\" (ויקרא יט,טז)."
+ },
+ "lo-saaseh-302": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 0.583,
+  "mamre_entry": "שלא לשנוא בלב, שנאמר \"לא תשנא את אחיך, בלבבך\" (ויקרא יט,יז)."
+ },
+ "lo-saaseh-303": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא להלבין פני אדם מישראל, שנאמר \"הוכח תוכיח את עמיתך, ולא תישא עליו חטא\" (ויקרא יט,יז)."
+ },
+ "lo-saaseh-304": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא לנקום, שנאמר \"לא תיקום\" (ויקרא יט,יח)."
+ },
+ "lo-saaseh-305": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 0.875,
+  "mamre_entry": "שלא לנטור, שנאמר \"ולא תיטור\" (ויקרא יט,יח)."
+ },
+ "lo-saaseh-306": {
+  "mamre_hilchos_idx": 72,
+  "mamre_hilchos": "עבדים",
+  "mamre_sefer": 12,
+  "score": 1.0,
+  "mamre_entry": "שלא ליקח אם על הבנים, שנאמר \"לא תיקח האם, על הבנים\" (דברים כב,ו)."
+ },
+ "lo-saaseh-307": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלח שיער הנתק, שנאמר \"ואת הנתק, לא יגלח\" (ויקרא יג,לג)."
+ },
+ "lo-saaseh-308": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לתלוש סימני צרעת, שנאמר \"הישמר בנגע הצרעת\" (דברים כד,ח)."
+ },
+ "lo-saaseh-309": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לעבוד ולזרוע בנחל איתן, שנאמר \"אשר לא ייעבד בו, ולא ייזרע\" (דברים כא,ד)."
+ },
+ "lo-saaseh-310": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא להחיות מכשף, שנאמר \"מכשפה, לא תחייה\" (שמות כב,יז)."
+ },
+ "lo-saaseh-311": {
+  "mamre_hilchos_idx": 73,
+  "mamre_hilchos": "שכירות",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא יתחייב חתן בדבר מצורכי רבים כל שנתו, כגון צבא ושמירת החומה וכיוצא בהן, שנאמר \"לא ייצא בצבא, ולא יעבור עליו לכל דבר\" "
+ },
+ "lo-saaseh-312": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא להמרות על פי בית דין, שנאמר \"לא תסור, מכל הדבר\" (ראה דברים יז,יא)."
+ },
+ "lo-saaseh-313": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא להוסיף על מצוות התורה, בין תורה שבכתב בין בפירושה שקיבלו על פה, שנאמר \"את כל הדבר, אשר אנוכי מצווה אתכם--אותו תשמרו,"
+ },
+ "lo-saaseh-314": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לגרוע מכל מצוות התורה, שנאמר \"ולא תגרע ממנו\" (דברים יג,א)."
+ },
+ "lo-saaseh-315": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לקלל הדיין, שנאמר \"אלוהים, לא תקלל\" (שמות כב,כז)."
+ },
+ "lo-saaseh-316": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לקלל הנשיא, והוא המלך או ראש ישיבת ארץ ישראל, שנאמר \"ונשיא בעמך, לא תאור\" (שמות כב,כז)."
+ },
+ "lo-saaseh-317": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לקלל אחד משאר ישראל, שנאמר \"לא תקלל חירש\" (ויקרא יט,יד)."
+ },
+ "lo-saaseh-318": {
+  "mamre_hilchos_idx": 75,
+  "mamre_hilchos": "מלווה ולווה",
+  "mamre_sefer": 13,
+  "score": 1.0,
+  "mamre_entry": "שלא לקלל אב ואם, שנאמר \"ומקלל אביו ואימו, מות יומת\" (שמות כא,יז)."
+ },
+ "lo-saaseh-319": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא להכות אב ואם, שנאמר \"ומכה אביו ואימו, מות יומת\" (שמות כא,טו)."
+ },
+ "lo-saaseh-320": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה בשבת, שנאמר \"לא תעשה כל מלאכה\" (שמות כ,ט; דברים ה,יג)."
+ },
+ "lo-saaseh-321": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא להלך חוץ לתחום מדינה כהולכי דרכים בשבת, שנאמר \"אל ייצא איש ממקומו\" (שמות טז,כט)."
+ },
+ "lo-saaseh-322": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לענוש בשבת, שנאמר \"לא תבערו אש, בכול מושבותיכם\" (שמות לה,ג)."
+ },
+ "lo-saaseh-323": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה בראשון של פסח, שנאמר \"כל מלאכה, לא ייעשה בהם\" (שמות יב,טז)."
+ },
+ "lo-saaseh-324": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה בשביעי של פסח, שנאמר \"כל מלאכה, לא ייעשה בהם\" (שמות יב,טז)."
+ },
+ "lo-saaseh-325": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה בחג השבועות, שנאמר בו \"כל מלאכת עבודה, לא תעשו\" (ויקרא כג,כא; במדבר כח,כו)."
+ },
+ "lo-saaseh-326": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה באחד לחודש השביעי, שנאמר בו \"כל מלאכת עבודה, לא תעשו\" (ויקרא כג,כה; במדבר כט,א)."
+ },
+ "lo-saaseh-327": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה ביום הכיפורים, שנאמר בו \"כל מלאכה לא תעשו\" (ויקרא טז,כט; ויקרא כג,כח; ויקרא כג,לא; במדבר כט,ז)."
+ },
+ "lo-saaseh-328": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 0.974,
+  "mamre_entry": "שלא לעשות מלאכה בראשון של חג, שנאמר בו \"כל מלאכת עבודה, לא תעשו\" (ויקרא כג,לה; במדבר כט,יב)."
+ },
+ "lo-saaseh-329": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לעשות מלאכה ביום שמיני של חג, שנאמר בו \"כל מלאכת עבודה, לא תעשו\" (ויקרא כג,לו; במדבר כט,לה)."
+ },
+ "lo-saaseh-330": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אם, שנאמר \"אימך היא, לא תגלה ערוותה\" (ויקרא יח,ז)."
+ },
+ "lo-saaseh-331": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אשת אב, שנאמר \"ערוות אשת אביך, לא תגלה\" (ויקרא יח,ח)."
+ },
+ "lo-saaseh-332": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אחות, שנאמר \"ערוות אחותך . . . לא תגלה\" (ויקרא יח,ט)."
+ },
+ "lo-saaseh-333": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 0.976,
+  "mamre_entry": "שלא לגלות ערוות אחות מן האב ומן האם, שנאמר \"ערוות בת אשת אביך . . . אחותך היא--לא תגלה, ערוותה\" (ויקרא יח,יא)."
+ },
+ "lo-saaseh-334": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות בת הבן, שנאמר \"ערוות בת בנך\" (ויקרא יח,י)."
+ },
+ "lo-saaseh-335": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות בת הבת, שנאמר \"או בת בתך, לא תגלה ערוותן\" (ויקרא יח,י)."
+ },
+ "lo-saaseh-336": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות הבת; ולמה לא נתפרשה בתורה, מפני שאסר בת הבת שתק מן הבת, ומפי השמועה למדו שאיסור הבת מגופי תורה, כשאר ערי"
+ },
+ "lo-saaseh-337": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אישה ובתה, שנאמר \"ערוות אישה ובתה, לא תגלה\" (ויקרא יח,יז)."
+ },
+ "lo-saaseh-338": {
+  "mamre_hilchos_idx": 78,
+  "mamre_hilchos": "סנהדרין והעונשין המסורין להם",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אישה ובת בנה, שנאמר \"את בת בנה\" (ויקרא יח,יז)."
+ },
+ "lo-saaseh-339": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אישה ובת בתה, שנאמר \"ואת בת בתה, לא תיקח\" (ויקרא יח,יז)."
+ },
+ "lo-saaseh-340": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אחות האב, שנאמר \"ערוות אחות אביך, לא תגלה\" (ויקרא יח,יב)."
+ },
+ "lo-saaseh-341": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אחות האם, שנאמר \"ערוות אחות אימך, לא תגלה\" (ויקרא יח,יג)."
+ },
+ "lo-saaseh-342": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אשת אחי האב, שנאמר \"אל אשתו לא תקרב, דודתך היא\" (ויקרא יח,יד)."
+ },
+ "lo-saaseh-343": {
+  "mamre_hilchos_idx": 79,
+  "mamre_hilchos": "עדות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אשת הבן, שנאמר \"ערוות כלתך, לא תגלה\" (ויקרא יח,טו)."
+ },
+ "lo-saaseh-344": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אשת אח, שנאמר \"ערוות אשת אחיך, לא תגלה\" (ויקרא יח,טז)."
+ },
+ "lo-saaseh-345": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אחות אישה, שנאמר \"ואישה אל אחותה, לא תיקח\" (ויקרא יח,יח)."
+ },
+ "lo-saaseh-346": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות נידה, שנאמר \"ואל אישה, בנידת טומאתה--לא תקרב\" (ויקרא יח,יט)."
+ },
+ "lo-saaseh-347": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אשת איש, שנאמר \"ואל אשת, עמיתך--לא תיתן שכובתך\" (ויקרא יח,כ)."
+ },
+ "lo-saaseh-348": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 0.923,
+  "mamre_entry": "שלא לשכב עם בהמה, שנאמר \"ובכל בהמה לא תיתן שכובתך\" (ויקרא יח,כג)."
+ },
+ "lo-saaseh-349": {
+  "mamre_hilchos_idx": 80,
+  "mamre_hilchos": "ממרים",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא תביא אישה בהמה עליה, שנאמר \"ואישה, לא תעמוד לפני בהמה לרבעה\" (ויקרא יח,כג)."
+ },
+ "lo-saaseh-350": {
+  "mamre_hilchos_idx": 81,
+  "mamre_hilchos": "אבל",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לשכב עם זכר, שנאמר \"ואת זכר--לא תשכב\" (ויקרא יח,כב)."
+ },
+ "lo-saaseh-351": {
+  "mamre_hilchos_idx": 81,
+  "mamre_hilchos": "אבל",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות האב עצמו, שנאמר \"ערוות אביך . . . לא תגלה\" (ויקרא יח,ז)."
+ },
+ "lo-saaseh-352": {
+  "mamre_hilchos_idx": 81,
+  "mamre_hilchos": "אבל",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא לגלות ערוות אחי האב עצמו, שנאמר \"ערוות אחי אביך, לא תגלה\" (ויקרא יח,יד)."
+ },
+ "lo-saaseh-353": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.967,
+  "mamre_entry": "שלא ליקרב לעריות בדברים המביאים לידי גילוי ערווה, כגון חיבוק ונישוק ורמיזה וקפיצה, שנאמר \"אל כל שאר בשרו, לא תקרבו לגלות"
+ },
+ "lo-saaseh-354": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא יישא ממזר בת ישראל, שנאמר \"לא יבוא ממזר, בקהל ה'\" (דברים כג,ג)."
+ },
+ "lo-saaseh-355": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא תהיה קדשה, והיא הנבעלת בלא כתובה וקידושין, שנאמר \"לא תהיה קדשה\" (דברים כג,יח)."
+ },
+ "lo-saaseh-356": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.875,
+  "mamre_entry": "שלא יחזיר המגרש גרושתו אחר שנישאת לאחר, שנאמר \"לא יוכל בעלה הראשון . . .\" (דברים כד,ד)."
+ },
+ "lo-saaseh-357": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא תינשא היבמה לאחר חוץ מיבמה, שנאמר \"לא תהיה אשת המת\" (דברים כה,ה)."
+ },
+ "lo-saaseh-358": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא יגרש האונס אנוסתו, שנאמר \"לא יוכל שלחה, כל ימיו\" (דברים כב,כט)."
+ },
+ "lo-saaseh-359": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא יגרש מוציא שם רע את אשתו, שנאמר בו \"לא יוכל לשלחה כל ימיו\" (דברים כב,יט)."
+ },
+ "lo-saaseh-360": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא ייקח סריס בת ישראל, שנאמר \"לא יבוא פצוע דכא\" (דברים כג,ב)."
+ },
+ "lo-saaseh-361": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.941,
+  "mamre_entry": "שלא לסרס זכר מכל המינים, לא אדם ולא בהמה חיה ועוף, שנאמר \"ובארצכם, לא תעשו\" (ויקרא כב,כד)."
+ },
+ "lo-saaseh-362": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא למנות על ישראל איש מקהל גרים, שנאמר \"לא תוכל לתת עליך איש נוכרי\" (דברים יז,טו)."
+ },
+ "lo-saaseh-363": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 1.0,
+  "mamre_entry": "שלא ירבה המלך סוסים, שנאמר \"לא ירבה לו סוסים\" (דברים יז,טז)."
+ },
+ "lo-saaseh-364": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.889,
+  "mamre_entry": "שלא ירבה המלך נשים, שנאמר \"ולא ירבה לו נשים\" (דברים יז,יז)."
+ },
+ "lo-saaseh-365": {
+  "mamre_hilchos_idx": 82,
+  "mamre_hilchos": "מלכים ומלחמות",
+  "mamre_sefer": 14,
+  "score": 0.727,
+  "mamre_entry": "שלא ירבה המלך סוסים, שנאמר \"לא ירבה לו סוסים\" (דברים יז,טז)."
+ }
+}
