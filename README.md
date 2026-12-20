@@ -121,9 +121,10 @@ Torah information here is held to a verification standard:
 
 ## Running the verifiers
 
-Python 3, no dependencies. One setup step first — the frozen Sefaria link
-graph (~57 MB) is stored split under `step1/sources/links-parts/`; merge it
-once after cloning:
+Python 3, no dependencies. One setup step first — two oversize frozen
+sources (the ~57 MB Sefaria link graph and the ~6 MB Sefer HaChinuch
+text) are stored split under `step1/sources/links-parts/` and
+`step1/sources/chinuch-parts/`; merge them once after cloning:
 
 ```bash
 python3 step1/sources/join_links.py
