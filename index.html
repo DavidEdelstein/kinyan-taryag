@@ -307,6 +307,22 @@ summary .he-name{float:none}
 .cal-open{background:none;border:0;padding:0;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:1px;color:inherit}
 .playerbar{display:flex;align-items:center;gap:12px;background:var(--panel2);border:1px dashed var(--line);border-radius:14px;padding:12px 14px;margin:12px 0}
 .playerbar .play{width:42px;height:42px;border-radius:50%;background:var(--muted);color:var(--panel);display:flex;align-items:center;justify-content:center;flex:none}
+/* Compact custom Rosner player: full-width block, never a flex row of native controls */
+.rosner-player{width:100%;max-width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0 2px;color:var(--ink);overflow:hidden}
+.rosner-player audio{display:none}
+.rp-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 10px}
+.rp-head b{font-family:var(--serif);font-size:1rem;color:var(--heading);white-space:nowrap}
+.rp-head span{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.rp-main{display:grid;grid-template-columns:46px 42px 42px minmax(74px,1fr) 64px;align-items:center;gap:7px;width:100%}
+.rp-btn{height:42px;min-height:42px;border:1px solid var(--line);background:var(--panel);color:var(--heading);font-weight:800;display:flex;align-items:center;justify-content:center;padding:0}
+.rp-play{width:46px;height:46px;min-height:46px;border-radius:50%;background:var(--goldbtn);border-color:var(--goldbtn);color:var(--goldbtnink);font-size:1rem;line-height:1}
+.rp-skip{border-radius:999px;font-size:.78rem;white-space:nowrap}
+.rp-times{text-align:center;font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--muted);white-space:nowrap;min-width:0}
+.rp-speed{width:64px;height:38px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font:inherit;font-size:.82rem;font-weight:700;padding:0 4px}
+.rp-seek{display:block;width:100%;max-width:100%;height:28px;margin:8px 0 0;accent-color:var(--gold);cursor:pointer}
+.rp-credit{margin:4px 0 0!important;font-size:.76rem!important;line-height:1.45!important;color:var(--muted)}
+.rp-credit a{white-space:nowrap}
+@media(max-width:380px){.rosner-player{padding:11px 12px}.rp-main{grid-template-columns:44px 40px 40px minmax(68px,1fr) 60px;gap:5px}.rp-play{width:44px;height:44px;min-height:44px}.rp-speed{width:60px}}
 .clockic{color:var(--gold);display:inline-flex;vertical-align:-4px;margin-right:6px}
 .clockic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
 .seder-head{background:var(--header);color:var(--headerink);border-radius:14px;padding:12px 16px;margin:18px 0 10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
@@ -685,7 +701,7 @@ details .body .siman-he{direction:rtl;text-align:right;font-family:var(--serif);
   <input type="file" id="importFile" accept=".json,.txt,application/json,text/plain" hidden></div></div>
   <div class="panel"><h3>Feedback, additions, and mistakes</h3><p>This is an ongoing project, and it gets better with your eyes on it. Additions, corrections, and mistakes you spot are all welcome, by email.</p><p><a class="mailbtn" href="mailto:yitzedelstein@gmail.com?subject=Kinyan%20Taryag%20feedback">Email feedback</a></p><p>yitzedelstein@gmail.com</p></div>
   <div class="panel"><h3>Offline</h3><div class="whyline">The installed app works offline after the first load.<details class="why"><summary aria-label="More about offline">?</summary><span class="fold-body">Load it once with a connection, then the app, cards, and your progress are available offline. New updates arrive when you are back online.</span></details></div></div>
-  <div class="matrix-note whyline">Prepared by Yitzchak Edelstein · Kinyan Taryag, build <b id="buildNo">v4.9</b> · Feedback: <a href="mailto:yitzedelstein@gmail.com">yitzedelstein@gmail.com</a>.<details class="why"><summary aria-label="About this build">?</summary><span class="fold-body">Encoded PWA, build v4.9: the first week carries full units; later days show their addresses until their units are produced.</span></details></div>
+  <div class="matrix-note whyline">Prepared by Yitzchak Edelstein · Kinyan Taryag, build <b id="buildNo">v5.0</b> · Feedback: <a href="mailto:yitzedelstein@gmail.com">yitzedelstein@gmail.com</a>.<details class="why"><summary aria-label="About this build">?</summary><span class="fold-body">Encoded PWA, build v5.0: the first week carries full units; later days show their addresses until their units are produced.</span></details></div>
 </section>
 
 <section class="view" id="v-matrix">
@@ -920,7 +936,50 @@ $("openMonth").onclick=function(){show("calendar");setMonth(monthOf(sel))};
 $("cyclePointer").onclick=function(){show("more");window.scrollTo(0,0)};
 function refHe(ref){var p=ref.split(" ");return (BOOKHE[p[0]]||p[0])+" "+p.slice(1).join(" ")}
 function rosnerBtn(n){return '<button class="chipbtn" data-rosner="'+n+'">&#9654; Rosner shiur</button>'}
-function rosnerPlayerHTML(n){if(!ROSNER_AUDIO[n])return "";return '<div class="playerbar rosner-visible"><h3 style="margin:0 0 8px">Rabbi Rosner shiur, Chinuch '+n+'</h3><audio controls preload="metadata" style="width:100%;display:block" src="'+ROSNER_AUDIO[n]+'"></audio><p style="margin:8px 0 0">Streaming from OU Torah. Rabbi Shalom Rosner, Sefer HaMitzvos series, courtesy OU. <a href="'+ROSNER_KNOWN[n]+'" target="_blank" rel="noopener">OU source page</a> · <a href="'+ROSNER_AUDIO[n]+'" download>Download from OU</a></p></div>'}
+function rosnerPlayerHTML(n){if(!ROSNER_AUDIO[n])return "";
+ return '<div class="rosner-player" data-rosner-player="'+n+'">'
+ +'<div class="rp-head"><b>Rabbi Rosner shiur</b><span>Chinuch '+n+'</span></div>'
+ +'<audio preload="metadata" src="'+ROSNER_AUDIO[n]+'"></audio>'
+ +'<div class="rp-main">'
+ +'<button type="button" class="rp-btn rp-play" data-rp-action="play" aria-label="Play Rabbi Rosner shiur, Chinuch '+n+'">&#9654;</button>'
+ +'<button type="button" class="rp-btn rp-skip" data-rp-action="back" aria-label="Back 15 seconds">&#8634;15</button>'
+ +'<button type="button" class="rp-btn rp-skip" data-rp-action="forward" aria-label="Forward 15 seconds">15&#8635;</button>'
+ +'<div class="rp-times"><span class="rp-cur">0:00</span> / <span class="rp-dur">--:--</span></div>'
+ +'<select class="rp-speed" aria-label="Playback speed"><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option></select>'
+ +'</div>'
+ +'<input class="rp-seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek in Rabbi Rosner shiur, Chinuch '+n+'">'
+ +'<p class="rp-credit">Rabbi Shalom Rosner, Sefer HaMitzvos series. Streaming courtesy OU Torah. <a href="'+ROSNER_KNOWN[n]+'" target="_blank" rel="noopener">OU source</a> · <a href="'+ROSNER_AUDIO[n]+'" download>Download from OU</a></p>'
+ +'</div>'}
+function rpFmt(sec){if(!isFinite(sec)||sec<0)return"--:--";sec=Math.floor(sec);var m=Math.floor(sec/60),r=sec%60;return m+":"+(r<10?"0":"")+r}
+function rpSync(audio){var box=audio.closest(".rosner-player");if(!box)return;
+ var play=box.querySelector(".rp-play"),cur=box.querySelector(".rp-cur"),dur=box.querySelector(".rp-dur"),seek=box.querySelector(".rp-seek");
+ play.innerHTML=audio.paused?"&#9654;":"&#10074;&#10074;";
+ play.setAttribute("aria-label",(audio.paused?"Play":"Pause")+" Rabbi Rosner shiur, Chinuch "+box.dataset.rosnerPlayer);
+ cur.textContent=rpFmt(audio.currentTime);dur.textContent=rpFmt(audio.duration);
+ if(isFinite(audio.duration)&&audio.duration>0&&document.activeElement!==seek)seek.value=Math.round(audio.currentTime/audio.duration*1000)}
+document.addEventListener("click",function(e){
+ var btn=e.target.closest(".rosner-player [data-rp-action]");if(!btn)return;
+ var box=btn.closest(".rosner-player"),audio=box.querySelector("audio"),act=btn.dataset.rpAction;
+ if(act==="play"){
+  if(audio.paused){document.querySelectorAll(".rosner-player audio").forEach(function(a){if(a!==audio)a.pause()});
+   var pr=audio.play();if(pr&&pr.catch)pr.catch(function(){rpSync(audio)})}
+  else audio.pause();
+ }else if(act==="back"){audio.currentTime=Math.max(0,audio.currentTime-15);rpSync(audio)}
+ else if(act==="forward"){var end=isFinite(audio.duration)?audio.duration:audio.currentTime+15;audio.currentTime=Math.min(end,audio.currentTime+15);rpSync(audio)}
+});
+document.addEventListener("input",function(e){
+ if(!e.target.classList||!e.target.classList.contains("rp-seek"))return;
+ var box=e.target.closest(".rosner-player"),audio=box.querySelector("audio");
+ if(isFinite(audio.duration)&&audio.duration>0){audio.currentTime=(+e.target.value/1000)*audio.duration;
+  box.querySelector(".rp-cur").textContent=rpFmt(audio.currentTime)}
+});
+document.addEventListener("change",function(e){
+ if(!e.target.classList||!e.target.classList.contains("rp-speed"))return;
+ var audio=e.target.closest(".rosner-player").querySelector("audio");audio.playbackRate=+e.target.value;
+});
+["loadedmetadata","durationchange","timeupdate","play","pause","ended"].forEach(function(ev){
+ document.addEventListener(ev,function(e){if(e.target&&e.target.tagName==="AUDIO"&&e.target.closest(".rosner-player"))rpSync(e.target)},true);
+});
 function mnemonicHe(u){if(u.n===1)return "פְּרִיָּה וּרְבִיָּה";if(u.n===2)return "מִילָה";
  return u.titleHe.replace(/^מִצְוַת\s*/,"").replace(/^מצות\s*/,"");}
 function mnemonicHTML(u){return '<span class="mnemonic"><i>MNEMONIC</i><span class="he">'+mnemonicHe(u)+'</span><span class="dotsep">·</span>'+esc(u.mnemonic)+'</span>'}
@@ -1271,9 +1330,9 @@ function rosnerHTML(n){
  var known=ROSNER_KNOWN[n];
  return '<h3>Rabbi Rosner on Chinuch '+n+'</h3>'
   +'<p>'+esc(TILES[n-1][1])+'. Rabbi Shalom Rosner\'s Sefer HaMitzvos series on OU Torah covers all 613 mitzvos in Chinuch order, about twenty minutes each.</p>'
-  +(ROSNER_AUDIO[n]?'<div class="playerbar"><audio controls preload="none" style="width:100%" src="'+ROSNER_AUDIO[n]+'"></audio><p style="margin:8px 0 0">Streaming from OU Torah. Rabbi Shalom Rosner, Sefer HaMitzvos series, courtesy OU. <a href="'+ROSNER_AUDIO[n]+'" download>Download from OU</a></p></div>'
+  +(ROSNER_AUDIO[n]?rosnerPlayerHTML(n)
    :'<div class="playerbar"><span class="play">&#9654;</span><p style="margin:0">In-app player for this mitzvah is not wired yet. Chinuch 1 and 2 are streaming now as the test; the rest join as their OU links are verified. Shiurim stream from OU, never stored in the app.</p></div>')
-  +(known?'<p><a href="'+known+'" target="_blank" rel="noopener">Listen to this shiur on OU Torah &#8594;</a></p>'
+  +((known&&!ROSNER_AUDIO[n])?'<p><a href="'+known+'" target="_blank" rel="noopener">Listen to this shiur on OU Torah &#8594;</a></p>'
    :'<p>The direct link for this mitzvah is not wired yet in this preview, so we will not guess a URL. The series itself is on OU Torah.</p>'
     +'<p><a href="https://www.ou.org/many-mitzvos-learn-day/" target="_blank" rel="noopener">About the series on OU &#8594;</a></p>');
 }
