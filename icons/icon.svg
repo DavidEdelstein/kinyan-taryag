@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0E2242"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="#D9A93B" stroke-width="10"/>
+  <text x="256" y="268" text-anchor="middle" font-family="Frank Ruhl Libre, Georgia, serif" font-weight="900" font-size="190" fill="#F5ECD2">תרי״ג</text>
+  <text x="256" y="372" text-anchor="middle" font-family="Heebo, Arial, sans-serif" font-weight="700" font-size="54" letter-spacing="6" fill="#D9A93B">613</text>
+  <circle cx="196" cy="424" r="10" fill="#D9A93B"/>
+  <circle cx="256" cy="424" r="10" fill="#F5ECD2"/>
+  <circle cx="316" cy="424" r="10" fill="#D9A93B"/>
+</svg>
