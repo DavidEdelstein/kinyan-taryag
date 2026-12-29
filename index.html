@@ -685,7 +685,7 @@ details .body .siman-he{direction:rtl;text-align:right;font-family:var(--serif);
   <input type="file" id="importFile" accept=".json,.txt,application/json,text/plain" hidden></div></div>
   <div class="panel"><h3>Feedback, additions, and mistakes</h3><p>This is an ongoing project, and it gets better with your eyes on it. Additions, corrections, and mistakes you spot are all welcome, by email.</p><p><a class="mailbtn" href="mailto:yitzedelstein@gmail.com?subject=Kinyan%20Taryag%20feedback">Email feedback</a></p><p>yitzedelstein@gmail.com</p></div>
   <div class="panel"><h3>Offline</h3><div class="whyline">The installed app works offline after the first load.<details class="why"><summary aria-label="More about offline">?</summary><span class="fold-body">Load it once with a connection, then the app, cards, and your progress are available offline. New updates arrive when you are back online.</span></details></div></div>
-  <div class="matrix-note whyline">Prepared by Yitzchak Edelstein · Kinyan Taryag, build <b id="buildNo">v4.8</b> · Feedback: <a href="mailto:yitzedelstein@gmail.com">yitzedelstein@gmail.com</a>.<details class="why"><summary aria-label="About this build">?</summary><span class="fold-body">Encoded PWA, build v4.8: the first week carries full units; later days show their addresses until their units are produced.</span></details></div>
+  <div class="matrix-note whyline">Prepared by Yitzchak Edelstein · Kinyan Taryag, build <b id="buildNo">v4.9</b> · Feedback: <a href="mailto:yitzedelstein@gmail.com">yitzedelstein@gmail.com</a>.<details class="why"><summary aria-label="About this build">?</summary><span class="fold-body">Encoded PWA, build v4.9: the first week carries full units; later days show their addresses until their units are produced.</span></details></div>
 </section>
 
 <section class="view" id="v-matrix">
@@ -920,6 +920,7 @@ $("openMonth").onclick=function(){show("calendar");setMonth(monthOf(sel))};
 $("cyclePointer").onclick=function(){show("more");window.scrollTo(0,0)};
 function refHe(ref){var p=ref.split(" ");return (BOOKHE[p[0]]||p[0])+" "+p.slice(1).join(" ")}
 function rosnerBtn(n){return '<button class="chipbtn" data-rosner="'+n+'">&#9654; Rosner shiur</button>'}
+function rosnerPlayerHTML(n){if(!ROSNER_AUDIO[n])return "";return '<div class="playerbar rosner-visible"><h3 style="margin:0 0 8px">Rabbi Rosner shiur, Chinuch '+n+'</h3><audio controls preload="metadata" style="width:100%;display:block" src="'+ROSNER_AUDIO[n]+'"></audio><p style="margin:8px 0 0">Streaming from OU Torah. Rabbi Shalom Rosner, Sefer HaMitzvos series, courtesy OU. <a href="'+ROSNER_KNOWN[n]+'" target="_blank" rel="noopener">OU source page</a> · <a href="'+ROSNER_AUDIO[n]+'" download>Download from OU</a></p></div>'}
 function mnemonicHe(u){if(u.n===1)return "פְּרִיָּה וּרְבִיָּה";if(u.n===2)return "מִילָה";
  return u.titleHe.replace(/^מִצְוַת\s*/,"").replace(/^מצות\s*/,"");}
 function mnemonicHTML(u){return '<span class="mnemonic"><i>MNEMONIC</i><span class="he">'+mnemonicHe(u)+'</span><span class="dotsep">·</span>'+esc(u.mnemonic)+'</span>'}
@@ -950,7 +951,7 @@ function cardHTML(u,detail){
   +'<div class="essence"><p class="essence-label">Essence</p><p>'+esc(u.essence)+'</p></div>'
   +mnemonicHTML(u)
   +(detail?'<p class="orient">'+esc(u.orient).replace(/Sefer HaMitzvos [^·]+/,"<b>$&</b>")+'</p>':"")
-  +'<div class="card-foot">'+rosnerBtn(u.n)
+  +rosnerPlayerHTML(u.n)+'<div class="card-foot">'+(ROSNER_AUDIO[u.n]?"":rosnerBtn(u.n))
   +(detail?"":'<button class="chipbtn solid" data-open="'+u.n+'">See more: the full mitzvah &#8594;</button>')
   +'<button class="chipbtn" data-share="'+u.n+'">Share card image</button></div></div></article>'}
 function placeholderHTML(n,detail){
@@ -1333,7 +1334,7 @@ function openDetail(n,origin){
   +'<details><summary>Where it sits</summary><div class="body"><p>'+esc(u.orient)+'</p>'
   +'<p><button class="chipbtn" data-tile="'+(n-1)+'">See it in the Matrix map &#8594;</button></p></div></details>'
   +'<details><summary>Counters’ note</summary><div class="body"><p>'+esc(u.counters)+'</p></div></details>'
-  +'<div class="skill"><div class="rowflex"><div><h3>Shiur</h3><p>Rabbi Shalom Rosner on this mitzvah.</p></div>'+rosnerBtn(n)+'</div></div>'
+  +'<div class="skill"><h3>Shiur</h3><p>Rabbi Shalom Rosner on this mitzvah.</p>'+(ROSNER_AUDIO[n]?rosnerPlayerHTML(n):rosnerBtn(n))+'</div>'
   +'<div class="skill"><div class="rowflex"><div><h3>Skill check</h3><p>The daily questions, on the home screen.</p></div><button class="btn" id="detailSkill">Go to it</button></div></div>'
   +prevNextHTML(n);
  show("detail");window.scrollTo(0,0);
