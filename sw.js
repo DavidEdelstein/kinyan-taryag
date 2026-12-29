@@ -1,7 +1,7 @@
-/* Kinyan Taryag service worker — build v4.7
+/* Kinyan Taryag service worker — build v4.8
    Precaches the app shell so the installed PWA works fully offline.
    Bump CACHE on every release so phones never mix cached builds. */
-var CACHE = "kinyan-taryag-v4.7";
+var CACHE = "kinyan-taryag-v4.8";
 var ASSETS = [
   "./",
   "./index.html",
